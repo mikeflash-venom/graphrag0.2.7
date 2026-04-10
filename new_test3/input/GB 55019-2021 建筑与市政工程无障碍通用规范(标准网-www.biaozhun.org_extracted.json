@@ -1,0 +1,3991 @@
+{
+  "1.0.1": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "保障无障碍环境建设中无障碍设施的建设和运行维护",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "依据国家相关法律法规",
+        "strictness": "应"
+      }
+    }
+  ],
+  "1.0.2": [
+    {
+      "object": "新建、改建和扩建的市政和建筑工程",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "属于",
+        "value": "需要设置无障碍设施的工程",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "无障碍设施的建设和运行维护",
+      "attribute": "执行要求",
+      "constraint": {
+        "operator": "必须执行",
+        "value": "本规范",
+        "strictness": "应"
+      }
+    }
+  ],
+  "1.0.3": [
+    {
+      "object": "无障碍环境建设",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应遵循",
+        "value": "广泛受益",
+        "strictness": "应",
+        "condition": "根据国务院《无障碍环境建设条例》第三条规定"
+      }
+    },
+    {
+      "object": "无障碍设施",
+      "attribute": "安全性",
+      "constraint": {
+        "operator": "应",
+        "value": "避免造成使用时的人身伤害",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "无障碍设施地面",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "坚固、平整、防滑、不积水",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "无障碍设施",
+      "attribute": "系统性",
+      "constraint": {
+        "operator": "应保证",
+        "value": "项目内设施之间及新建与衔接设施之间",
+        "strictness": "应",
+        "condition": "解决建设中不系统的问题"
+      }
+    },
+    {
+      "object": "无障碍设施",
+      "attribute": "分类",
+      "constraint": {
+        "operator": "应分为",
+        "value": [
+          "无障碍通行设施",
+          "无障碍服务设施",
+          "无障碍信息交流设施"
+        ],
+        "strictness": "应",
+        "condition": "根据国务院《无障碍环境建设条例》及国外标准对标"
+      }
+    },
+    {
+      "object": "无障碍信息交流设施",
+      "attribute": "建设要求",
+      "constraint": {
+        "operator": "应做到",
+        "value": "与时俱进且因地制宜",
+        "strictness": "应",
+        "condition": "信息技术发展迅速且各地发展水平不同"
+      }
+    },
+    {
+      "object": "文物保护单位",
+      "attribute": "无障碍设施设置",
+      "constraint": {
+        "operator": "可设置",
+        "value": "临时性无障碍设施",
+        "strictness": "可",
+        "condition": "无法设置固定无障碍设施时"
+      }
+    }
+  ],
+  "1.0.4": [
+    {
+      "object": "工程建设强制性规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "以工程建设活动结果为导向的技术规定",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "工程建设强制性规范",
+      "attribute": "规定重点",
+      "constraint": {
+        "operator": "突出",
+        "value": [
+          "规模",
+          "布局",
+          "功能",
+          "性能",
+          "关键技术措施"
+        ],
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "关键技术措施",
+      "attribute": "性质",
+      "constraint": {
+        "operator": "具有",
+        "value": "指令性",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "工程技术人员",
+      "attribute": "技术措施执行",
+      "constraint": {
+        "operator": "应",
+        "value": "按照规范要求执行",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "判定主体",
+      "attribute": "责任",
+      "constraint": {
+        "operator": "应",
+        "value": "为工程建设的相关责任主体",
+        "strictness": "应",
+        "condition": "依据《中华人民共和国建筑法》《建设工程质量管理条例》等法律法规"
+      }
+    },
+    {
+      "object": "各方主体",
+      "attribute": "执行条件",
+      "constraint": {
+        "operator": "应",
+        "value": "执行强制性工程建设规范",
+        "strictness": "应",
+        "condition": "作为落实责任的必要条件和底线条件"
+      }
+    },
+    {
+      "object": "新技术应用",
+      "attribute": "论证要求",
+      "constraint": {
+        "operator": "应",
+        "value": "进行论证",
+        "strictness": "应",
+        "condition": "当拟采用的新技术在强制性规范或推荐性标准中没有相关规定时"
+      }
+    },
+    {
+      "object": "新技术应用",
+      "attribute": "质量与安全要求",
+      "constraint": {
+        "operator": "应",
+        "value": "确保建设工程质量和安全",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "新技术应用",
+      "attribute": "基本要求",
+      "constraint": {
+        "operator": "应",
+        "value": "满足环境保护、卫生健康、经济社会管理、能源资源节约与合理利用等要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "无障碍设施的建设和运行维护",
+      "attribute": "合规性判定原则",
+      "constraint": {
+        "operator": "应",
+        "value": "以本规范第1.0.3条为原则",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.1.1": [
+    {
+      "object": "本规范",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "保障无障碍通行",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "城市开敞空间",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "包括城市道路、公共绿地、城市广场等建筑红线以外的城市室外环境",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "无障碍通行流线",
+      "attribute": "构成",
+      "constraint": {
+        "operator": "应",
+        "value": "由无障碍通行设施构成",
+        "strictness": "应",
+        "condition": "以方便各类有需要的人群通行为主要目的"
+      }
+    },
+    {
+      "object": "无障碍通道、轮椅坡道、无障碍出入口等设施",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "服务行动障碍者为主，同时兼顾各类有需要的人群",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "门、楼梯、台阶和扶手",
+      "attribute": "要求",
+      "constraint": {
+        "operator": "应",
+        "value": "侧重无障碍方面的要求，同时满足其他方面要求",
+        "strictness": "应",
+        "condition": "保证安全性和适用性"
+      }
+    },
+    {
+      "object": "无障碍通行流线有高差处",
+      "attribute": "处理方式",
+      "constraint": {
+        "operator": "需",
+        "value": "使用轮椅坡道、缘石坡道、无障碍电梯或升降平台处理",
+        "strictness": "应",
+        "condition": "楼梯和台阶不是能够方便所有行动障碍者通行的设施"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应",
+        "value": "参照国外标准增加要求",
+        "strictness": "应",
+        "condition": "现行标准未明确此要求"
+      }
+    }
+  ],
+  "2.1.2": [
+    {
+      "object": "标识物、垃圾桶、座椅、灯柱、隔离墩等设施",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "保证足够的无障碍通行净宽，同时避免通行中的磕碰、刮划等危险",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "地灯、地面布线（线槽）",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "不应",
+        "value": "存在",
+        "strictness": "不应",
+        "unit": null,
+        "condition": "影响轮椅和童车的通行"
+      }
+    },
+    {
+      "object": "标牌、电话、灭火器等物体",
+      "attribute": "距地面高度",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 600,
+        "strictness": "不应",
+        "unit": "mm",
+        "condition": "固定在无障碍通道、轮椅坡道、楼梯的墙或柱面上"
+      }
+    },
+    {
+      "object": "设计",
+      "attribute": "设置方式",
+      "constraint": {
+        "operator": "应",
+        "value": "将物体放在凹进的空间里",
+        "strictness": "应",
+        "unit": null,
+        "condition": "避免对视觉障碍者造成伤害"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "距地面高度定义",
+      "constraint": {
+        "operator": "应",
+        "value": "指距地面完成面的高度",
+        "strictness": "应",
+        "unit": null,
+        "condition": "本条及本规范其他条文中的距地面高度"
+      }
+    }
+  ],
+  "2.1.3": [
+    {
+      "object": "无障碍通行流线",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "避开地形险要的地段",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "有观赏游览需求的山地、水面、下沉广场等容易发生跌落、倾覆、侧翻事故的地段",
+      "attribute": "安全防护设施设置",
+      "constraint": {
+        "operator": "应",
+        "value": "设置护栏、挡台等形式的安全防护设施",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "有观赏游览需求的山地、水面、下沉广场等容易发生跌落、倾覆、侧翻事故的地段",
+      "attribute": "警示线设置",
+      "constraint": {
+        "operator": "应",
+        "value": "设置可以起到提示作用的警示线",
+        "strictness": "应",
+        "condition": "必要时"
+      }
+    }
+  ],
+  "2.1.4": [
+    {
+      "object": "本条",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应符合",
+        "value": "安全性要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本条",
+      "attribute": "编制依据",
+      "constraint": {
+        "operator": "综合",
+        "value": "现行标准条文",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "无障碍通道",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应符合",
+        "value": "本规范相关要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.2.1": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "功能性和安全性要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "无障碍通道",
+      "attribute": "功能",
+      "constraint": {
+        "operator": "应",
+        "value": "解决高差问题",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "缘石坡道",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "针对路缘石的高差设置",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "轮椅坡道",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "针对其他高差设置",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "轮椅坡道和缘石坡道",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应符合",
+        "value": "本规范第2.3节和第2.10节的规定",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本条",
+      "attribute": "沿用标准",
+      "constraint": {
+        "operator": "应",
+        "value": "沿用现行标准条文",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.2.2": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "不适用于",
+        "value": "客房和住房的居室套内及户内走廊",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "无障碍通道、轮椅坡道等无障碍通行设施",
+      "attribute": "通行净宽定义",
+      "constraint": {
+        "operator": "应为",
+        "value": "两侧墙面外表皮或固定障碍物之间的水平净距离",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "门扇",
+      "attribute": "通行净宽定义",
+      "constraint": {
+        "operator": "应为",
+        "value": "开启扇内侧边缘之间或门框内缘与开启门扇内侧边缘之间的水平净距离",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "扶手",
+      "attribute": "通行净宽定义",
+      "constraint": {
+        "operator": "应为",
+        "value": "扶手截面内侧之间的水平净距离",
+        "strictness": "应",
+        "condition": "当设置扶手时"
+      }
+    },
+    {
+      "object": "通道",
+      "attribute": "通行净宽",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 1.2,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "容纳一辆轮椅和一个人侧身通行"
+      }
+    },
+    {
+      "object": "通道",
+      "attribute": "通行净宽",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 1.8,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "容纳两辆轮椅正面相对通行"
+      }
+    },
+    {
+      "object": "人员密集的公共场所",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "主要指",
+        "value": "营业厅、观众厅、礼堂、电影院、剧院和体育场馆的观众厅，公共娱乐场所中出入大厅、舞厅，候机（车、船）厅及医院的门诊大厅等面积较大、同一时间聚集人数较多的场所",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本条",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "符合",
+        "value": "参考国外标准并根据实际情况调整",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.2.3": [
+    {
+      "object": "门洞、检票口、结算口",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "设乘轮椅者能够通行的通道",
+        "strictness": "应",
+        "condition": "当设置门洞或检票口、结算口时"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应",
+        "value": "沿用现行标准条文",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.2.4": [
+    {
+      "object": "井盖、算子",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "避免设置孔洞",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "井盖、算子",
+      "attribute": "孔洞尺寸",
+      "constraint": {
+        "operator": "应",
+        "value": "限定宽度、直径和走向",
+        "strictness": "应",
+        "condition": "无法避免设置孔洞时"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "符合",
+        "value": "根据实际情况和国外标准调整",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.2.5": [
+    {
+      "object": "自动扶梯、楼梯的下部及室内外低矮空间",
+      "attribute": "头部障碍的处理",
+      "constraint": {
+        "operator": "应采取",
+        "value": "悬挂活动警示牌、地面围挡等方式",
+        "strictness": "应",
+        "condition": "当空间能够进入时"
+      }
+    },
+    {
+      "object": "安全阻挡措施",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应避免",
+        "value": "自身带来伤害",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "符合",
+        "value": "整合调整后的安全性要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.3.1": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "建筑室内外使用的手动和电动轮椅",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "轮椅坡道",
+      "attribute": "坡度",
+      "constraint": {
+        "operator": "应符合",
+        "value": "依据手动和电动轮椅性能指标确定的要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "轮椅坡道",
+      "attribute": "坡度",
+      "constraint": {
+        "operator": "应",
+        "value": "更缓趋势",
+        "strictness": "应",
+        "condition": "根据通用设计要求"
+      }
+    },
+    {
+      "object": "轮椅坡道",
+      "attribute": "提升高度",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 750,
+        "strictness": "不应",
+        "unit": "mm",
+        "condition": "坡度为1:12时"
+      }
+    },
+    {
+      "object": "轮椅坡道",
+      "attribute": "水平长度",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 9,
+        "strictness": "不应",
+        "unit": "m",
+        "condition": "坡度为1:12时"
+      }
+    },
+    {
+      "object": "轮椅坡道",
+      "attribute": "休息平台设置",
+      "constraint": {
+        "operator": "应设",
+        "value": "休息平台",
+        "strictness": "应",
+        "condition": "提升高度超过750mm或水平长度超过9m时"
+      }
+    }
+  ],
+  "2.3.2": [
+    {
+      "object": "轮椅坡道",
+      "attribute": "宽度",
+      "constraint": {
+        "operator": "<=",
+        "value": 1.2,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "普通机动轮椅"
+      }
+    },
+    {
+      "object": "轮椅坡道",
+      "attribute": "宽度",
+      "constraint": {
+        "operator": "<=",
+        "value": 780,
+        "strictness": "应",
+        "unit": "mm",
+        "condition": "电动和手动轮椅"
+      }
+    },
+    {
+      "object": "本条",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "不应适用于",
+        "value": "客房和住房、居室的套内和户内坡道",
+        "strictness": "不应"
+      }
+    }
+  ],
+  "2.3.3": [
+    {
+      "object": "轮椅坡道平台",
+      "attribute": "长度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 1.5,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "轮椅坡道的起点、终点和休息平台"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "不适用于",
+        "value": "客房和住房、居住的套内和户内坡道",
+        "strictness": "不应"
+      }
+    }
+  ],
+  "2.3.4": [
+    {
+      "object": "轮椅坡道",
+      "attribute": "高度",
+      "constraint": {
+        "operator": "不大于",
+        "value": 300,
+        "strictness": "可",
+        "unit": "mm"
+      }
+    },
+    {
+      "object": "轮椅坡道",
+      "attribute": "坡度",
+      "constraint": {
+        "operator": "不大于",
+        "value": "1:20",
+        "strictness": "可"
+      }
+    },
+    {
+      "object": "轮椅坡道",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "设置两侧扶手",
+        "strictness": "应",
+        "condition": "条件允许时"
+      }
+    },
+    {
+      "object": "本条",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "符合",
+        "value": "安全性要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.3.5": [
+    {
+      "object": "轮椅坡道的临空侧",
+      "attribute": "安全阻挡措施",
+      "constraint": {
+        "operator": "应",
+        "value": "采取至少一种",
+        "strictness": "应",
+        "condition": "沿用现行标准条文"
+      }
+    },
+    {
+      "object": "坡道面和平台面",
+      "attribute": "扩宽",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 300,
+        "unit": "mm",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "安全挡台",
+      "attribute": "高度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 50,
+        "unit": "mm",
+        "strictness": "应",
+        "condition": "设置于坡道和平台边缘"
+      }
+    },
+    {
+      "object": "斜向栏杆",
+      "attribute": "距离坡道面和平台面",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 100,
+        "unit": "mm",
+        "strictness": "应",
+        "condition": "设置于坡道和平台"
+      }
+    }
+  ],
+  "2.4.1": [
+    {
+      "object": "无障碍出入口",
+      "attribute": "类型",
+      "constraint": {
+        "operator": "应",
+        "value": "优先选用平坡出入口",
+        "strictness": "应",
+        "condition": "特别是大型公共建筑中"
+      }
+    },
+    {
+      "object": "平坡出入口",
+      "attribute": "地面坡度",
+      "constraint": {
+        "operator": "不应大于",
+        "value": [
+          1,
+          20
+        ],
+        "strictness": "不应",
+        "unit": "比例",
+        "condition": "当坡度不大于1:20时需符合第2.3节要求"
+      }
+    },
+    {
+      "object": "出入口",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "同时设置台阶和轮椅坡道",
+        "strictness": "应",
+        "condition": "当轮椅坡道坡度大于1:20时"
+      }
+    },
+    {
+      "object": "建筑出入口",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "同时设置台阶和升降平台",
+        "strictness": "应",
+        "condition": "场地条件有限且无法修建轮椅坡道时"
+      }
+    },
+    {
+      "object": "新建建筑及有条件的改造工程",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "不应",
+        "value": "采用台阶和升降平台组合",
+        "strictness": "不应",
+        "condition": "进行无障碍改造时"
+      }
+    }
+  ],
+  "2.4.2": [
+    {
+      "object": "无障碍出入口平台",
+      "attribute": "深度",
+      "constraint": {
+        "operator": "应满足",
+        "value": "轮椅的回转和通行，并考虑其他人通行的安全和便利",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "入口上方雨篷",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "有效防止上空坠物",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "入口上方雨篷",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "在雨雪天气为出入的人群提供过渡空间",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本条",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应",
+        "value": "现行标准条文",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.4.3": [
+    {
+      "object": "闸机",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "设轮椅能够通行的通道",
+        "strictness": "应",
+        "condition": "当出入口设置闸机时"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "符合",
+        "value": "现行标准条文调整后的规定",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.5.1": [
+    {
+      "object": "门",
+      "attribute": "综合性能要求",
+      "constraint": {
+        "operator": "应",
+        "value": "满足无障碍要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "门",
+      "attribute": "位置",
+      "constraint": {
+        "operator": "应",
+        "value": "位于无障碍通行流线上",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "门",
+      "attribute": "所属设施",
+      "constraint": {
+        "operator": "应",
+        "value": "无障碍电梯、无障碍厕所等有内部使用空间的无障碍设施",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "门",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "其他有无障碍需求的房间和空间",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "门",
+      "attribute": "使用便利性",
+      "constraint": {
+        "operator": "应",
+        "value": "方便包括乘轮椅者在内的残疾人和老年人的使用",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.5.2": [
+    {
+      "object": "旋转门",
+      "attribute": "无障碍功能要求",
+      "constraint": {
+        "operator": "应",
+        "value": "无法满足",
+        "strictness": "不应",
+        "condition": "在无障碍通道处"
+      }
+    },
+    {
+      "object": "平开门或自动门",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "在无障碍通道处的旋转门旁同时设置",
+        "strictness": "应",
+        "condition": "当无障碍通道设置旋转门时"
+      }
+    }
+  ],
+  "2.5.3": [
+    {
+      "object": "门",
+      "attribute": "门槛和挡块的设置",
+      "constraint": {
+        "operator": "不应设置",
+        "value": "门槛和挡块",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "门",
+      "attribute": "门内外地面高差",
+      "constraint": {
+        "operator": "应尽量做到",
+        "value": "水平",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "斜面",
+      "attribute": "纵向坡度",
+      "constraint": {
+        "operator": "不应",
+        "value": "过陡",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应符合",
+        "value": "功能性和安全性要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.5.4": [
+    {
+      "object": "门",
+      "attribute": "开启后的通行净宽",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 800,
+        "strictness": "应",
+        "unit": "mm",
+        "condition": "既有建筑改造或改建的建筑"
+      }
+    },
+    {
+      "object": "门",
+      "attribute": "开启后的通行净宽",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 900,
+        "strictness": "应",
+        "unit": "mm",
+        "condition": "新建或扩建的建筑"
+      }
+    },
+    {
+      "object": "门扇里侧的执手",
+      "attribute": "操作方式",
+      "constraint": {
+        "operator": "应",
+        "value": "杠杆式门执手",
+        "strictness": "应",
+        "condition": "便于单手握拳操作，不需要紧抓、捏、旋转等动作"
+      }
+    },
+    {
+      "object": "手动门",
+      "attribute": "启闭力",
+      "constraint": {
+        "operator": "执行",
+        "value": "相关标准规范的试验方法",
+        "strictness": "应",
+        "condition": "考虑上肢力量差的人群使用"
+      }
+    }
+  ],
+  "2.5.5": [
+    {
+      "object": "公共场所的门",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "优先考虑采用自动门系统",
+        "strictness": "应",
+        "condition": "便于残疾人、老年人、推童车者使用"
+      }
+    },
+    {
+      "object": "自动门",
+      "attribute": "安全性",
+      "constraint": {
+        "operator": "应考虑",
+        "value": "安全性",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "自动门",
+      "attribute": "通行宽度",
+      "constraint": {
+        "operator": "应考虑",
+        "value": "通行的宽度",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "手动启闭装置",
+      "attribute": "安装高度",
+      "constraint": {
+        "operator": "应考虑",
+        "value": "安装高度",
+        "strictness": "应",
+        "condition": "当设置手动启闭装置时"
+      }
+    },
+    {
+      "object": "手动启闭装置",
+      "attribute": "类型",
+      "constraint": {
+        "operator": "应包括",
+        "value": [
+          "按钮",
+          "刷卡",
+          "密码锁"
+        ],
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "参考国外标准并进行调整",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.5.6": [
+    {
+      "object": "玻璃门",
+      "attribute": "选用材料或防护措施",
+      "constraint": {
+        "operator": "应",
+        "value": "安全玻璃或防护措施",
+        "strictness": "应",
+        "condition": "防止玻璃门破碎带来的伤害"
+      }
+    },
+    {
+      "object": "防撞提示措施",
+      "attribute": "颜色设置",
+      "constraint": {
+        "operator": "应考虑",
+        "value": "背景光线条件变化",
+        "strictness": "应",
+        "condition": "使人易于察觉"
+      }
+    },
+    {
+      "object": "防撞提示措施",
+      "attribute": "宽度",
+      "constraint": {
+        "operator": "应覆盖",
+        "value": "完整的玻璃宽度",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "防撞提示措施",
+      "attribute": "设置高度",
+      "constraint": {
+        "operator": "应设置",
+        "value": "方便识别",
+        "strictness": "应",
+        "condition": "人坐姿和站姿均能识别"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "符合",
+        "value": "调整后的现行标准",
+        "strictness": "应",
+        "condition": "根据近些年实际情况和国外标准要求"
+      }
+    }
+  ],
+  "2.5.7": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "不应适用于",
+        "value": "客房和住房、居室的套内和户内门",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "门",
+      "attribute": "间距",
+      "constraint": {
+        "operator": "应",
+        "value": "考虑乘轮椅者、推童车者等开关门和通过所需的空间",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "门扇摆动的空间",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "应",
+        "value": "门扇从关闭到完全开启所占用的空间",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应",
+        "value": "根据实际情况和国外标准调整后的现行标准条文",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.5.8": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "考虑行动障碍人群移动缓慢的特点",
+        "strictness": "应",
+        "condition": "涉及行动障碍人群的设施设计"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应",
+        "value": "参照国外标准增加要求",
+        "strictness": "应",
+        "condition": "基于近些年实际情况且我国现行标准未明确"
+      }
+    }
+  ],
+  "2.5.9": [
+    {
+      "object": "观察窗",
+      "attribute": "高度",
+      "constraint": {
+        "operator": "应",
+        "value": "满足乘轮椅者以及身高矮小者的视野要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "符合功能性和安全性要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.6.1": [
+    {
+      "object": "候梯厅",
+      "attribute": "深度净尺寸",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 1.5,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "空间相对局促时"
+      }
+    },
+    {
+      "object": "候梯厅",
+      "attribute": "深度净尺寸",
+      "constraint": {
+        "operator": "应为",
+        "value": 1.8,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "一般情况"
+      }
+    },
+    {
+      "object": "呼叫按钮",
+      "attribute": "设置位置",
+      "constraint": {
+        "operator": "应",
+        "value": "距离墙面有一定距离",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "盲文标志",
+      "attribute": "设置位置",
+      "constraint": {
+        "operator": "不应",
+        "value": "设置在按钮上",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "盲文",
+      "attribute": "符合标准",
+      "constraint": {
+        "operator": "应符合",
+        "value": "《国家通用盲文方案》的有关规定",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "提示盲道",
+      "attribute": "设置位置",
+      "constraint": {
+        "operator": "应",
+        "value": "避开进出电梯的主要通路",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "显示装置",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应设置",
+        "value": "用于提示听觉障碍者电梯停靠楼层和运行信息",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "抵达音响",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应设置",
+        "value": "用于提示视觉障碍者电梯停靠楼层",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.6.2": [
+    {
+      "object": "无障碍电梯轿厢",
+      "attribute": "深度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 1.4,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "条件受限情况下满足乘轮椅者基本使用"
+      }
+    },
+    {
+      "object": "无障碍电梯轿厢",
+      "attribute": "宽度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 1.1,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "条件受限情况下满足乘轮椅者基本使用"
+      }
+    },
+    {
+      "object": "轿厢内部设施",
+      "attribute": "无障碍要求",
+      "constraint": {
+        "operator": "应符合",
+        "value": "相关标准",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.6.3": [
+    {
+      "object": "电梯门",
+      "attribute": "包括",
+      "constraint": {
+        "operator": "包括",
+        "value": [
+          "楼层门",
+          "轿厢门"
+        ],
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "调整依据",
+      "constraint": {
+        "operator": "应参考",
+        "value": "国外标准和实际情况",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.6.4": [
+    {
+      "object": "公共建筑",
+      "attribute": "设置无障碍电梯",
+      "constraint": {
+        "operator": "应",
+        "value": "设置无障碍电梯",
+        "strictness": "应",
+        "condition": "考虑到公共建筑使用者的公共性"
+      }
+    },
+    {
+      "object": "其他类型建筑",
+      "attribute": "无障碍电梯设施要求",
+      "constraint": {
+        "operator": "应",
+        "value": "满足相关标准的要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本条",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应",
+        "value": "沿用现行标准条文",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.6.5": [
+    {
+      "object": "升降平台的下部、传送装置等易造成伤害的部位",
+      "attribute": "安全防护措施",
+      "constraint": {
+        "operator": "应采取",
+        "value": "围挡等形式",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应包括",
+        "value": "垂直升降平台和斜向升降平台",
+        "strictness": "应",
+        "condition": "在改造工程中因场地限制而应用较多"
+      }
+    }
+  ],
+  "2.7.1": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "适用于视觉障碍者较多使用的建筑及室外空间",
+        "strictness": "应",
+        "condition": "包括老年人建筑、医疗建筑、康复建筑、盲人公园、盲人沙滩等"
+      }
+    },
+    {
+      "object": "提示盲道",
+      "attribute": "长度与梯段宽度对应",
+      "constraint": {
+        "operator": "应",
+        "value": "以整块提示盲道砖连接覆盖梯段宽度",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "提示盲道",
+      "attribute": "与梯段两侧边缘间距",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 100,
+        "strictness": "不应",
+        "unit": "mm"
+      }
+    },
+    {
+      "object": "踏步的前缘",
+      "attribute": "形状设计",
+      "constraint": {
+        "operator": "应",
+        "value": "圆弧形",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "踏步的前缘",
+      "attribute": "形状设计",
+      "constraint": {
+        "operator": "不应",
+        "value": "直角形",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "踏步防滑条、警示条等附着物",
+      "attribute": "突出踏面",
+      "constraint": {
+        "operator": "不应",
+        "value": "突出",
+        "strictness": "不应",
+        "condition": "不包括带防滑、警示功能的成品踏步砖的表面凸起"
+      }
+    }
+  ],
+  "2.7.2": [
+    {
+      "object": "楼梯和台阶",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应设置在",
+        "value": "老年人建筑、医疗建筑、康复建筑等行动障碍者和视觉障碍者较多使用的建筑，以及残障人、老年人经常使用的室外空间",
+        "strictness": "应",
+        "condition": "行动障碍者和视觉障碍者主要使用"
+      }
+    },
+    {
+      "object": "本条",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应",
+        "value": "沿用现行标准条文",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.8.1": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "功能性要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "扶手",
+      "attribute": "高度定义",
+      "constraint": {
+        "operator": "应采取",
+        "value": "踏步前缘垂直向上到扶手中心线的高度",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本条",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应符合",
+        "value": "现行标准条文",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.8.2": [
+    {
+      "object": "扶手",
+      "attribute": "功能性要求",
+      "constraint": {
+        "operator": "应",
+        "value": "连续",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "楼梯、台阶和轮椅坡道",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "老年人建筑、医疗建筑、康复建筑等行动障碍者和视觉障碍者较多使用的建筑，以及残障人、老年人经常使用的室外空间",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "楼梯、台阶的全长范围",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "梯段和休息平台",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "轮椅坡道的全长范围",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "坡段和休息平台",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应",
+        "value": "参照国外标准及实际情况增加要求",
+        "strictness": "应",
+        "unit": null,
+        "condition": "我国现行标准中没有明确此要求"
+      }
+    }
+  ],
+  "2.8.3": [
+    {
+      "object": "楼梯和台阶的扶手",
+      "attribute": "延伸长度的计算起点",
+      "constraint": {
+        "operator": "应",
+        "value": "从第一级/最后一级踏步前缘开始算起",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "楼梯和台阶的扶手末端",
+      "attribute": "处理要求",
+      "constraint": {
+        "operator": "应",
+        "value": "加以处理以利于身体稳定",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "楼梯和台阶的扶手末端",
+      "attribute": "处理要求",
+      "constraint": {
+        "operator": "应",
+        "value": "利于包括乘轮椅者在内的行动障碍者的抓握或借力",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "沿用现行标准条文",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.8.4": [
+    {
+      "object": "扶手",
+      "attribute": "固定方式",
+      "constraint": {
+        "operator": "应",
+        "value": "固定",
+        "strictness": "应",
+        "condition": "防止可转动等形式的非固定扶手在使用时带来的安全隐患"
+      }
+    },
+    {
+      "object": "扶手",
+      "attribute": "直径或截面宽度",
+      "constraint": {
+        "operator": "between",
+        "value": [
+          30,
+          50
+        ],
+        "strictness": "应",
+        "unit": "mm"
+      }
+    },
+    {
+      "object": "扶手",
+      "attribute": "安装间距",
+      "constraint": {
+        "operator": "应",
+        "value": "与墙之间留有适当空间",
+        "strictness": "应",
+        "condition": "当安装在墙上时"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "适用于老年人、病弱者等依靠扶手的人群",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.8.5": [
+    {
+      "object": "扶手",
+      "attribute": "与背景墙面的视觉反差",
+      "constraint": {
+        "operator": "应",
+        "value": "视觉反差",
+        "strictness": "应",
+        "condition": "便于视觉障碍者辨认扶手的位置"
+      }
+    },
+    {
+      "object": "扶手",
+      "attribute": "满足要求",
+      "constraint": {
+        "operator": "应",
+        "value": "本条要求",
+        "strictness": "应",
+        "condition": "关系到各类人群的使用便利"
+      }
+    }
+  ],
+  "2.9.1": [
+    {
+      "object": "无障碍机动车停车位",
+      "attribute": "设置位置",
+      "constraint": {
+        "operator": "应",
+        "value": "距离建筑的无障碍出入口路线短、临近无障碍通道、通行方便",
+        "strictness": "应",
+        "condition": "地面停车场中"
+      }
+    },
+    {
+      "object": "无障碍机动车停车位",
+      "attribute": "设置位置",
+      "constraint": {
+        "operator": "应",
+        "value": "距离无障碍电梯路线短且通行方便",
+        "strictness": "应",
+        "condition": "地上停车楼和地下停车库中"
+      }
+    },
+    {
+      "object": "本条",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "符合",
+        "value": "现行标准条文",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.9.2": [
+    {
+      "object": "无障碍机动车停车位",
+      "attribute": "轮椅通道的设置",
+      "constraint": {
+        "operator": "应",
+        "value": "设置一定宽度的轮椅通道",
+        "strictness": "应",
+        "condition": "方便乘轮椅者由车辆转乘至轮椅"
+      }
+    },
+    {
+      "object": "相邻的两个无障碍机动车停车位",
+      "attribute": "共用轮椅通道",
+      "constraint": {
+        "operator": "可",
+        "value": "共用一个轮椅通道",
+        "strictness": "可"
+      }
+    }
+  ],
+  "2.9.3": [
+    {
+      "object": "无障碍机动车停车位",
+      "attribute": "地面坡度",
+      "constraint": {
+        "operator": "应控制",
+        "value": "现行标准",
+        "strictness": "应",
+        "unit": null,
+        "condition": "沿用现行标准"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "包含",
+        "value": "无障碍机动车停车位地面坡度控制要求",
+        "strictness": "应",
+        "unit": null,
+        "condition": "功能性和安全性要求"
+      }
+    }
+  ],
+  "2.9.4": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "为引导使用者顺利找到无障碍机动车停车位",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "无障碍机动车停车位标志",
+      "attribute": "设置位置",
+      "constraint": {
+        "operator": "应",
+        "value": "设在无障碍机动车停车位的地面停车线范围内",
+        "strictness": "应",
+        "condition": "一般"
+      }
+    },
+    {
+      "object": "轮椅通道线",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "设置以避免占用",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.9.5": [
+    {
+      "object": "无障碍机动车停车位",
+      "attribute": "基本配置数量",
+      "constraint": {
+        "operator": "应设置",
+        "value": "1%",
+        "strictness": "应",
+        "unit": "%",
+        "condition": "计算时采取进位原则"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "符合",
+        "value": "现行标准相关条文的最低标准",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "具体项目",
+      "attribute": "配置数量",
+      "constraint": {
+        "operator": "应",
+        "value": "根据需求确定合理的配置数量",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.9.6": [
+    {
+      "object": "无障碍小汽（客）车上客和落客区",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "在交通客运场站、医院及其他客流集中的公共场所以及无障碍需求比较集中的设施的上客和落客区内设置",
+        "strictness": "应",
+        "condition": "便于乘轮椅者使用，参照国外标准及近些年实际情况"
+      }
+    }
+  ],
+  "2.10.1": [
+    {
+      "object": "缘石坡道",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "设置",
+        "strictness": "应",
+        "condition": "在各种路口、出入口和人行横道处存在由于立缘石的设置产生高差的地方"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应",
+        "value": "沿用现行标准条文",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.10.2": [
+    {
+      "object": "缘石坡道的坡口与车行道",
+      "attribute": "高差",
+      "constraint": {
+        "operator": "不应",
+        "value": "存在高差",
+        "strictness": "应",
+        "condition": "设计阶段"
+      }
+    },
+    {
+      "object": "缘石坡道的坡口与车行道",
+      "attribute": "施工时的高差",
+      "constraint": {
+        "operator": "应尽量避免",
+        "value": "高差",
+        "strictness": "应",
+        "condition": "满足相应施工验收标准"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "确保行动障碍者、推童车者、携带行李者等人士的安全通行",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "调整依据",
+      "constraint": {
+        "operator": "应",
+        "value": "参考国外标准和实际情况",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.10.3": [
+    {
+      "object": "提示盲道",
+      "attribute": "设置位置",
+      "constraint": {
+        "operator": "应",
+        "value": "设置在缘石坡道上",
+        "strictness": "应",
+        "condition": "在缘石坡道的坡道下口附近设置提示盲道时"
+      }
+    },
+    {
+      "object": "提示盲道",
+      "attribute": "设置位置",
+      "constraint": {
+        "operator": "不应",
+        "value": "设置在车行道上",
+        "strictness": "不应",
+        "condition": "在缘石坡道的坡道下口附近设置提示盲道时"
+      }
+    },
+    {
+      "object": "提示盲道砖",
+      "attribute": "宽度",
+      "constraint": {
+        "operator": "应",
+        "value": 250,
+        "unit": "mm"
+      }
+    },
+    {
+      "object": "提示盲道",
+      "attribute": "长度",
+      "constraint": {
+        "operator": "应",
+        "value": "与缘石坡道的宽度相对应",
+        "condition": "当三面坡缘石坡道正面坡道宽度为1.2m时，铺设4块盲道砖"
+      }
+    },
+    {
+      "object": "提示盲道",
+      "attribute": "与坡道两侧边缘间距",
+      "constraint": {
+        "operator": "应",
+        "value": 100,
+        "unit": "mm"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "参照我国香港、澳门地区标准以及国外标准新增要求",
+        "condition": "在我国现行标准中没有明确此要求时"
+      }
+    }
+  ],
+  "2.10.4": [
+    {
+      "object": "全宽式单面坡缘石坡道",
+      "attribute": "坡度",
+      "constraint": {
+        "operator": "不应大于",
+        "value": [
+          1,
+          20
+        ],
+        "strictness": "不应",
+        "unit": "比例",
+        "condition": "受人行道宽度的影响较小"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "缘石坡道的坡度需要满足一定条件，以避免坡道设置过陡造成使用时的安全隐患",
+        "strictness": "应",
+        "condition": "功能性要求、安全性要求"
+      }
+    }
+  ],
+  "2.10.5": [
+    {
+      "object": "缘石坡道",
+      "attribute": "宽度",
+      "constraint": {
+        "operator": "应",
+        "value": "满足一定条件",
+        "strictness": "应",
+        "condition": "保证乘轮椅者和行人的通行"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "功能性要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本条",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应",
+        "value": "现行标准条文",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.10.6": [
+    {
+      "object": "缘石坡道顶端",
+      "attribute": "空间设置",
+      "constraint": {
+        "operator": "应",
+        "value": "保证包括乘轮椅者在内的行人的滞留及安全通过",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "根据实际情况及参照",
+        "value": "我国香港、澳门和国外标准增加了要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.10.7": [
+    {
+      "object": "缘石坡道",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "考虑与其他设施的组配问题（如雨水箅子、阻车桩等）",
+        "strictness": "应",
+        "condition": "避免造成使用者的通行不便或障碍"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "根据",
+        "value": "近些年实际情况",
+        "strictness": "应",
+        "condition": "在现行标准条文基础上进行了调整"
+      }
+    }
+  ],
+  "2.11.1": [
+    {
+      "object": "盲道",
+      "attribute": "铺设要求",
+      "constraint": {
+        "operator": "应",
+        "value": "符合功能性和安全性要求",
+        "strictness": "应",
+        "condition": "为方便视觉障碍者的安全通行"
+      }
+    },
+    {
+      "object": "人行道地面",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "设置盲道",
+        "strictness": "应",
+        "condition": "根据近些年实际情况"
+      }
+    }
+  ],
+  "2.11.2": [
+    {
+      "object": "盲道",
+      "attribute": "设置位置",
+      "constraint": {
+        "operator": "应避开",
+        "value": [
+          "树木（穴）",
+          "电线杆",
+          "拉线",
+          "变电箱"
+        ],
+        "strictness": "应",
+        "condition": "在人行道上"
+      }
+    },
+    {
+      "object": "盲道",
+      "attribute": "设施设置",
+      "constraint": {
+        "operator": "不得设置",
+        "value": [
+          "垃圾桶",
+          "消火栓"
+        ],
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "非机动车",
+      "attribute": "停放位置",
+      "constraint": {
+        "operator": "应避开",
+        "value": "盲道",
+        "strictness": "应",
+        "condition": "在人行道上"
+      }
+    }
+  ],
+  "2.11.3": [
+    {
+      "object": "提示盲道",
+      "attribute": "作用",
+      "constraint": {
+        "operator": "应",
+        "value": "警示危险和提示变化",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "提示盲道",
+      "attribute": "设置位置",
+      "constraint": {
+        "operator": "应设置",
+        "value": [
+          "需提示的门",
+          "视觉障碍者主要使用的楼梯和台阶的起止处",
+          "站台边缘",
+          "其他可能发生人身伤害或者需要提示定位的位置"
+        ],
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "提示盲道",
+      "attribute": "长度",
+      "constraint": {
+        "operator": "应",
+        "value": "与需安全警示和提示的范围相对应",
+        "strictness": "应",
+        "condition": "参考本规范第2.10.3条条文说明"
+      }
+    },
+    {
+      "object": "提示盲道",
+      "attribute": "宽度",
+      "constraint": {
+        "operator": "应",
+        "value": "满足一定的要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "在现行标准条文基础上进行了调整",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.11.4": [
+    {
+      "object": "盲道",
+      "attribute": "颜色",
+      "constraint": {
+        "operator": "应",
+        "value": "中黄色",
+        "strictness": "应",
+        "unit": null,
+        "condition": "一般情况下"
+      }
+    },
+    {
+      "object": "盲道",
+      "attribute": "颜色或材质",
+      "constraint": {
+        "operator": "应",
+        "value": "与相邻人行道铺面形成差异",
+        "strictness": "应",
+        "unit": null,
+        "condition": "便于视觉障碍者的发现及使用"
+      }
+    }
+  ],
+  "3.1.1": [
+    {
+      "object": "通向无障碍服务设施的通道",
+      "attribute": "符合要求",
+      "constraint": {
+        "operator": "符合",
+        "value": "本规范第2.2节无障碍通道的要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "新增",
+        "value": "关于无障碍服务设施的原则性要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.1.2": [
+    {
+      "object": "轮椅回转空间",
+      "attribute": "最小尺寸",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 1.5,
+        "strictness": "应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "轮椅回转空间",
+      "attribute": "设置形式",
+      "constraint": {
+        "operator": "应采取",
+        "value": "各种形式（包括平面布置及利用家具、洁具下部空间）",
+        "strictness": "应",
+        "condition": "当直径1.50m的轮椅回转空间难以保证时"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应符合",
+        "value": "调整后的标准要求",
+        "strictness": "应",
+        "condition": "根据实际情况及国外标准"
+      }
+    }
+  ],
+  "3.1.3": [
+    {
+      "object": "无障碍服务设施",
+      "attribute": "安全性要求",
+      "constraint": {
+        "operator": "应",
+        "value": "保证使用者在发生意外时的救助",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.1.4": [
+    {
+      "object": "无障碍服务设施",
+      "attribute": "安全性要求",
+      "constraint": {
+        "operator": "应",
+        "value": "设置救助呼叫装置",
+        "strictness": "应",
+        "condition": "为避免使用者在使用无障碍服务设施发生意外时无法向外部求助"
+      }
+    }
+  ],
+  "3.1.5": [
+    {
+      "object": "本规范",
+      "attribute": "安全性要求",
+      "constraint": {
+        "operator": "应",
+        "value": "现行标准",
+        "strictness": "应",
+        "condition": "沿用"
+      }
+    }
+  ],
+  "3.1.6": [
+    {
+      "object": "无障碍厕所、无障碍客房和无障碍住房、居室等无障碍设施的内部墙面上布置的控制照明、空调等设备设施的开关和调控面板",
+      "attribute": "产品选择",
+      "constraint": {
+        "operator": "应",
+        "value": "优先选择通用设计的产品",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "无障碍厕所、无障碍客房和无障碍住房、居室等无障碍设施的内部墙面上布置的控制照明、空调等设备设施的开关和调控面板",
+      "attribute": "安装高度",
+      "constraint": {
+        "operator": "应考虑",
+        "value": "乘轮椅者及身材矮小者的使用需要",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.1.7": [
+    {
+      "object": "本条",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "符合",
+        "value": "功能性和安全性要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "无障碍服务设施内安装的部件",
+      "attribute": "牢固性",
+      "constraint": {
+        "operator": "应考虑",
+        "value": "折翻的功能对牢固性的影响",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "安全抓杆",
+      "attribute": "设置位置",
+      "constraint": {
+        "operator": "应设在",
+        "value": "坐便器、低位小便器、洗手盆、淋浴间、浴盆等的周围或内部",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本条",
+      "attribute": "制定目的",
+      "constraint": {
+        "operator": "为",
+        "value": "满足乘轮椅者及身材矮小者的使用需要",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.1.8": [
+    {
+      "object": "有长期使用者的居住建筑的户内或套内卫生间的坐便器",
+      "attribute": "执行要求",
+      "constraint": {
+        "operator": "可不执行",
+        "value": "根据使用者情况进行具体处理",
+        "strictness": "可",
+        "unit": null,
+        "condition": "适用于有长期使用者的居住建筑"
+      }
+    },
+    {
+      "object": "坐便器两侧",
+      "attribute": "安全抓杆设置",
+      "constraint": {
+        "operator": "应",
+        "value": "安装安全抓杆",
+        "strictness": "应",
+        "unit": null,
+        "condition": "供乘轮椅者从轮椅上转移到坐便器及拄拐杖者、下肢虚弱者起立时使用"
+      }
+    },
+    {
+      "object": "水平安全抓杆",
+      "attribute": "旋转角度",
+      "constraint": {
+        "operator": "应",
+        "value": [
+          "水平旋转90°",
+          "垂直旋转90°"
+        ],
+        "strictness": "应",
+        "unit": "°",
+        "condition": "使用前贴近墙面不占空间，使用时转至协助转移位置"
+      }
+    },
+    {
+      "object": "L形抓杆竖向部分",
+      "attribute": "角度设置",
+      "constraint": {
+        "operator": "应",
+        "value": "与地面垂直或根据使用要求设置非垂直角度",
+        "strictness": "应",
+        "unit": null,
+        "condition": "位置在坐便器前端便于使用者拉起身体"
+      }
+    },
+    {
+      "object": "救助呼叫装置",
+      "attribute": "位置设置",
+      "constraint": {
+        "operator": "应",
+        "value": "设置在坐便器附近",
+        "strictness": "应",
+        "unit": null,
+        "condition": "满足坐在坐便器上和跌倒在地面的人使用需求"
+      }
+    },
+    {
+      "object": "救助呼叫装置",
+      "attribute": "类型设置",
+      "constraint": {
+        "operator": "应",
+        "value": "安装不同高度的救助呼叫按钮或设置救助呼叫拉绳",
+        "strictness": "应",
+        "unit": null,
+        "condition": "满足不同使用场景需求"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应",
+        "value": "符合第3.1.4条关于救助呼叫装置的原则性要求",
+        "strictness": "应",
+        "unit": null,
+        "condition": "如厕时跌倒危险情况"
+      }
+    }
+  ],
+  "3.1.12": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "满足功能性和安全性要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "有长期使用者的居住建筑的户内或套内卫生间的盆浴空间",
+      "attribute": "执行要求",
+      "constraint": {
+        "operator": "可不执行",
+        "value": "本条要求",
+        "strictness": "可",
+        "condition": "根据使用者情况进行具体处理"
+      }
+    },
+    {
+      "object": "浴盆",
+      "attribute": "侧面净空间",
+      "constraint": {
+        "operator": "应",
+        "value": "方便乘轮椅者的通行和使用，便于照护人员协助不便者完成更衣等动作",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "浴盆",
+      "attribute": "高度",
+      "constraint": {
+        "operator": "应",
+        "value": "满足乘轮椅者从轮椅上平滑移动到浴盆中的需求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "浴盆",
+      "attribute": "安全抓杆设置",
+      "constraint": {
+        "operator": "应",
+        "value": "设置安全抓杆且形式合理确定",
+        "strictness": "应",
+        "condition": "为防止使用浴盆时发生滑倒"
+      }
+    }
+  ],
+  "3.1.13": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "可",
+        "value": "不执行",
+        "strictness": "可",
+        "condition": "有长期使用者的居住建筑的户内或套内厨房"
+      }
+    },
+    {
+      "object": "无障碍厨房",
+      "attribute": "空间尺寸",
+      "constraint": {
+        "operator": "应",
+        "value": "考虑乘轮椅者的通行、回转和使用高度",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "无障碍厨房操作台面",
+      "attribute": "高度",
+      "constraint": {
+        "operator": "应",
+        "value": "根据具体使用要求确定合理数值",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "操作台面下部容膝容脚空间",
+      "attribute": "尺寸",
+      "constraint": {
+        "operator": "应",
+        "value": "符合第3.6.4条条文说明的图10",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "水槽与工作台底部的操作空间",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "隔开",
+        "strictness": "应",
+        "condition": "避免水槽中的热水造成烫伤"
+      }
+    }
+  ],
+  "3.2.1": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "沿用现行标准条文",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "公共卫生间（厕所）",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "指",
+        "value": "男、女分设的供公众使用的卫生间（厕所）",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "无障碍厕位",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应符合",
+        "value": "本规范第3.2.2条",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "无障碍小便器",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应符合",
+        "value": "本规范第3.1.9条",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "无障碍洗手盆",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应符合",
+        "value": "本规范第3.1.10条",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.2.2": [
+    {
+      "object": "无障碍厕位",
+      "attribute": "尺寸",
+      "constraint": {
+        "operator": "不应小于",
+        "value": [
+          1.8,
+          1.5
+        ],
+        "strictness": "不应",
+        "unit": "m",
+        "condition": "单边尺寸最小值要求"
+      }
+    },
+    {
+      "object": "无障碍厕位的门",
+      "attribute": "门类型",
+      "constraint": {
+        "operator": "应",
+        "value": "推拉门",
+        "strictness": "应",
+        "condition": "鼓励采用"
+      }
+    },
+    {
+      "object": "无障碍厕位的门",
+      "attribute": "开启方向",
+      "constraint": {
+        "operator": "应",
+        "value": "向外开启",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "无障碍厕位的门",
+      "attribute": "内部净空间",
+      "constraint": {
+        "operator": "应",
+        "value": "足够的净空间",
+        "strictness": "应",
+        "condition": "如向内开启"
+      }
+    },
+    {
+      "object": "无障碍厕位的门",
+      "attribute": "门闩开启方式",
+      "constraint": {
+        "operator": "应",
+        "value": "门外可开启",
+        "strictness": "应",
+        "condition": "如向内开启"
+      }
+    },
+    {
+      "object": "无障碍坐便器",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应",
+        "value": "本规范第3.1.8条",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.2.3": [
+    {
+      "object": "无障碍厕所",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "不包括",
+        "value": "无障碍客房及无障碍住房、居室内的无障碍卫生间",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "无障碍厕所",
+      "attribute": "面积",
+      "constraint": {
+        "operator": "大于",
+        "value": "无障碍厕位",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "无障碍厕所的门",
+      "attribute": "开启方式",
+      "constraint": {
+        "operator": "不应采用",
+        "value": "内开门",
+        "strictness": "不应",
+        "condition": "当使用者跌倒时可能阻碍门向内打开影响救助的情况"
+      }
+    },
+    {
+      "object": "无障碍坐便器",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应符合",
+        "value": "本规范第3.1.8条",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "无障碍洗手盆",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应符合",
+        "value": "本规范第3.1.10条",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.3.1": [
+    {
+      "object": "公共浴室的浴间",
+      "attribute": "无障碍浴间设置",
+      "constraint": {
+        "operator": "应",
+        "value": "各自有一个无障碍浴间",
+        "strictness": "应",
+        "condition": "浴间有淋浴和盆浴两种"
+      }
+    },
+    {
+      "object": "无障碍淋浴间",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应",
+        "value": "本规范第3.1.11条",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "无障碍盆浴间",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应",
+        "value": "本规范第3.1.12条",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "无障碍洗手盆",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应",
+        "value": "本规范第3.1.10条",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "公共浴室中单独的无障碍淋浴间",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "不包括",
+        "value": "淋浴纳入无障碍卫生间（厕所）的情况",
+        "strictness": "不应",
+        "condition": "淋浴纳入无障碍卫生间（厕所）的情况参照本规范第3.4.4条"
+      }
+    },
+    {
+      "object": "浴间的入口",
+      "attribute": "采用活动门帘",
+      "constraint": {
+        "operator": "应",
+        "value": "采用活动门帘",
+        "strictness": "应",
+        "condition": "节省浴间面积且紧急情况时便于救助"
+      }
+    }
+  ],
+  "3.3.2": [],
+  "3.4.1": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "满足本节各条要求",
+        "strictness": "应",
+        "condition": "当项目建设要求提供一定比例的无障碍客房或无障碍住房、居室时"
+      }
+    },
+    {
+      "object": "局部无障碍改造的客房或住房、居室",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "可",
+        "value": "根据功能要求或长期使用者的要求具体处理",
+        "strictness": "可"
+      }
+    },
+    {
+      "object": "无障碍客房或无障碍住房、居室",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应符合",
+        "value": "一般通用意义上的无障碍客房或无障碍住房、居室的要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.4.2": [
+    {
+      "object": "人员活动空间",
+      "attribute": "轮椅回转空间设置要求",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 1.5,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "房间内保证直径"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "以各种形式满足乘轮椅者进行轮椅回转的空间需求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.4.3": [
+    {
+      "object": "本规范",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "符合安全性要求",
+        "strictness": "应",
+        "condition": "参考国外标准和实际情况进行调整"
+      }
+    }
+  ],
+  "3.4.4": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "无障碍客房和无障碍住房、居室内的无障碍卫生间",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "无障碍客房和无障碍住房、居室内的无障碍卫生间",
+      "attribute": "内部设施设置",
+      "constraint": {
+        "operator": "应",
+        "value": "考虑到不同使用者的主要需求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "无障碍坐便器",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应符合",
+        "value": "本规范第3.1.8条",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "无障碍洗手盆",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应符合",
+        "value": "本规范第3.1.10条",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "无障碍淋浴或盆浴区域",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应符合",
+        "value": "本规范第3.1.1条或第3.1.12条",
+        "strictness": "应",
+        "condition": "不同于本规范第3.2.3条的无障碍厕所"
+      }
+    }
+  ],
+  "3.4.5": [
+    {
+      "object": "无障碍厨房",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "符合",
+        "value": "本规范第3.1.13条的规定",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.4.6": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "功能性要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "床与轮椅之间的移动",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应确保",
+        "value": "乘轮椅者顺畅移动",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本条",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应沿用",
+        "value": "现行标准条文",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.4.7": [
+    {
+      "object": "窗户可开启扇的执手",
+      "attribute": "距地高度",
+      "constraint": {
+        "operator": "应",
+        "value": "一定范围内",
+        "strictness": "应",
+        "unit": "m",
+        "condition": "考虑乘轮椅者及手部力量较弱者操作需求"
+      }
+    },
+    {
+      "object": "自动或手动启闭系统的开关",
+      "attribute": "距地高度",
+      "constraint": {
+        "operator": "应",
+        "value": "一定范围内",
+        "strictness": "应",
+        "unit": "m",
+        "condition": "考虑乘轮椅者及手部力量较弱者操作需求"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应",
+        "value": "参照国外标准增加要求",
+        "strictness": "应",
+        "condition": "我国现行标准未明确时"
+      }
+    }
+  ],
+  "3.4.8": [
+    {
+      "object": "本规范",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "考虑不同障碍者的使用需求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "根据近些年实际情况，参考国外标准中的相关要求，在现行标准条文基础上进行调整",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.5.1": [
+    {
+      "object": "观众厅视线设计",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "考虑轮椅席位，保证席位之间相互不遮挡",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "轮椅席位处的固定座椅",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "考虑不同使用状况的视线要求",
+        "strictness": "应",
+        "condition": "当可安装易于拆卸的固定座椅时"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应",
+        "value": "沿用现行标准条文",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.5.2": [
+    {
+      "object": "轮椅席位",
+      "attribute": "位置设置",
+      "constraint": {
+        "operator": "应",
+        "value": "保证乘轮椅者能够及时疏散，同时不影响其他观众疏散",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.5.3": [
+    {
+      "object": "轮椅席位区",
+      "attribute": "无障碍连接",
+      "constraint": {
+        "operator": "应",
+        "value": "确保与其他必要的空间或位置之间的无障碍连接",
+        "strictness": "应",
+        "condition": "根据功能需求"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "新增",
+        "value": "根据近些年实际情况及参照国外标准增加的无障碍连接要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.5.4": [
+    {
+      "object": "轮椅席位",
+      "attribute": "占地尺寸",
+      "constraint": {
+        "operator": "应",
+        "value": "800mm",
+        "strictness": "应",
+        "unit": "mm"
+      }
+    },
+    {
+      "object": "轮椅席位",
+      "attribute": "占地尺寸",
+      "constraint": {
+        "operator": "应",
+        "value": "1.30m",
+        "strictness": "应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "前后通道",
+      "attribute": "占压轮椅席位尺寸范围",
+      "constraint": {
+        "operator": "不应",
+        "value": "允许",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "轮椅席位数量",
+      "attribute": "设置比例",
+      "constraint": {
+        "operator": "应",
+        "value": "每200座至少1个",
+        "strictness": "应",
+        "condition": "当总座位数超过400座且不足200的部分时"
+      }
+    },
+    {
+      "object": "固定座椅",
+      "attribute": "安装要求",
+      "constraint": {
+        "operator": "允许",
+        "value": "易于拆卸",
+        "strictness": "可",
+        "condition": "当固定席位数量不能满足使用要求且轮椅席位未被使用时"
+      }
+    },
+    {
+      "object": "陪护席位",
+      "attribute": "设置位置",
+      "constraint": {
+        "operator": "应",
+        "value": "邻近轮椅席位",
+        "strictness": "应",
+        "condition": "若无法设置在轮椅席位旁"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "适用于400座以上场所的轮椅席位设置",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "保证轮椅安全停放",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.6.1": [
+    {
+      "object": "本规范",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "功能性要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "低位服务设施",
+      "attribute": "设置范围",
+      "constraint": {
+        "operator": "应",
+        "value": "本条规定",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本条",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应",
+        "value": "现行标准条文",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.6.2": [
+    {
+      "object": "本规范",
+      "attribute": "功能性要求",
+      "constraint": {
+        "operator": "应",
+        "value": "根据近些年实际情况及参照国外标准增加了要求",
+        "strictness": "应",
+        "condition": "我国现行标准中没有明确此要求"
+      }
+    }
+  ],
+  "3.6.3": [
+    {
+      "object": "低位服务设施前的轮椅回转空间",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "可",
+        "value": "利用低位服务设施下部的空间",
+        "strictness": "可",
+        "condition": "功能性要求"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "参考国外标准并进行调整",
+        "strictness": "应",
+        "condition": "根据实际情况"
+      }
+    }
+  ],
+  "3.6.4": [
+    {
+      "object": "本规范",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "满足功能性要求，考虑乘轮椅者使用",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应",
+        "value": "沿用现行标准条文",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "容膝容脚空间",
+      "attribute": "尺寸",
+      "constraint": {
+        "operator": "应符合",
+        "value": "图10",
+        "strictness": "应",
+        "condition": "尺寸参见图10"
+      }
+    }
+  ],
+  "4.0.1": [
+    {
+      "object": "无障碍标识系统",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "作为城市、建筑等室内外环境标识系统的必要组成部分",
+        "strictness": "应",
+        "condition": "在环境中为残疾人、老年人和其他有需求的人传递信息"
+      }
+    },
+    {
+      "object": "无障碍标识系统",
+      "attribute": "连续性要求",
+      "constraint": {
+        "operator": "不应",
+        "value": "出现断点以至失去引导作用",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "术语使用",
+      "attribute": "概念性指称",
+      "constraint": {
+        "operator": "应",
+        "value": "使用'无障碍标识'这一用语",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "术语使用",
+      "attribute": "具体标识图案和实体",
+      "constraint": {
+        "operator": "应",
+        "value": "使用'无障碍标志'这一用语",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本条",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "符合",
+        "value": "现行标准条文调整",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.0.2": [
+    {
+      "object": "无障碍标志",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "不同高度的站立者、乘轮椅者都能看到",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "沿用现行标准条文",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.0.3": [
+    {
+      "object": "本规范",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "根据近些年实际情况及参照国外标准增加要求",
+        "strictness": "应",
+        "unit": "",
+        "condition": "在我国现行标准中没有明确此要求"
+      }
+    }
+  ],
+  "4.0.4": [
+    {
+      "object": "视觉障碍、听觉障碍的人群",
+      "attribute": "警示标识设置",
+      "constraint": {
+        "operator": "必须提供",
+        "value": "保证其能够获得信息的警示标识",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "需要安全警示处",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "包括",
+        "value": [
+          "禁止靠近或触碰的固定地点和设施",
+          "可能发生人身伤害的固定位置"
+        ],
+        "strictness": "应",
+        "unit": null,
+        "condition": "在一段时间内固定"
+      }
+    },
+    {
+      "object": "临时性的保洁、维修、维护",
+      "attribute": "替代措施",
+      "constraint": {
+        "operator": "应采取",
+        "value": "人员值守等管理手段替代听觉标识",
+        "strictness": "应",
+        "unit": null,
+        "condition": "保证视觉障碍、听觉障碍人群安全"
+      }
+    },
+    {
+      "object": "封闭管理的特定区域的机房、设备、施工地点",
+      "attribute": "处理方式",
+      "constraint": {
+        "operator": "可根据情况",
+        "value": "具体处理",
+        "strictness": "可",
+        "unit": null,
+        "condition": "位于设备层、施工场地内等封闭管理的特定区域"
+      }
+    }
+  ],
+  "4.0.5": [
+    {
+      "object": "公共服务机构和公共场所",
+      "attribute": "信息交流服务",
+      "constraint": {
+        "operator": "应提供",
+        "value": "语音和文字提示、手语、盲文",
+        "strictness": "应",
+        "condition": "依据《无障碍环境建设条例》第二十四条"
+      }
+    },
+    {
+      "object": "语音信息密集的公共场所",
+      "attribute": "文字信息辅助",
+      "constraint": {
+        "operator": "应提供",
+        "value": "文字信息辅助",
+        "strictness": "应",
+        "condition": "帮助听觉障碍者获得必要信息"
+      }
+    },
+    {
+      "object": "以声音为主要传播手段的公共服务",
+      "attribute": "字幕或文本服务",
+      "constraint": {
+        "operator": "应提供",
+        "value": "字幕或文本服务",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "新增",
+        "value": "基于近些年实际情况及参照国外标准",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.0.6": [
+    {
+      "object": "公共服务机构和公共场所",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "提供语音和文字提示、手语、盲文等信息交流服务",
+        "strictness": "应",
+        "condition": "依据《无障碍环境建设条例》第二十四条"
+      }
+    },
+    {
+      "object": "以视觉信息为主的公共服务",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "提供听觉信息的辅助服务",
+        "strictness": "应",
+        "condition": "在如查询、阅览、个人自助终端等场景中"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "新增要求",
+      "constraint": {
+        "operator": "增加",
+        "value": "听觉信息辅助服务的要求",
+        "strictness": "应",
+        "condition": "我国现行标准未明确且参照国外标准"
+      }
+    }
+  ],
+  "4.0.7": [
+    {
+      "object": "低位电话",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "方便乘轮椅者使用",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "低位个人自助终端",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "方便乘轮椅者使用",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "低位台面计算机",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "方便乘轮椅者使用",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "免提对话功能",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "手部力量弱的使用者",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "音量放大功能",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "弱听者",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "助听耦合功能",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "佩戴助听器者",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "个人自助终端",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "场所内布置用于查询、引导、简单业务实现等自助使用的终端设备",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "信息传递方式",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "采用视觉和听觉两种方式",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "供公众使用的计算机",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "公共服务设施中的电脑、网吧中的电脑",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "屏幕放大功能",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "提供",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "文本信息的语音输入",
+      "attribute": "技术要求",
+      "constraint": {
+        "operator": "应",
+        "value": "使用成熟技术",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "输入输出设备",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "允许残疾人和老年人使用盲文键盘、盲文点阵输出等设备替换传统键盘",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.0.8": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "参照现行标准条文制定",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "过街音响提示装置",
+      "attribute": "方向指示性",
+      "constraint": {
+        "operator": "应",
+        "value": "具备",
+        "strictness": "应",
+        "condition": "安装于十字路口且需兼顾两个不同方向提示时"
+      }
+    },
+    {
+      "object": "设置过街提示音响装置的地点",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "选择人流量大或需求集中地段",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "过街音响提示装置",
+      "attribute": "联动要求",
+      "constraint": {
+        "operator": "应",
+        "value": "与交通信号灯联动",
+        "strictness": "应",
+        "condition": "保障提示信息正确"
+      }
+    },
+    {
+      "object": "过街音响提示装置",
+      "attribute": "音频和音量",
+      "constraint": {
+        "operator": "应",
+        "value": "根据环境噪音调整",
+        "strictness": "应",
+        "condition": "道路噪声随时间变化较大时"
+      }
+    },
+    {
+      "object": "过街音响提示装置的声音",
+      "attribute": "开关控制",
+      "constraint": {
+        "operator": "应",
+        "value": "可开可关",
+        "strictness": "应",
+        "condition": "保证使用的灵活性"
+      }
+    }
+  ],
+  "5.0.1": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "进行系统性检查验收",
+        "strictness": "应",
+        "condition": "工程竣工验收时无障碍设施验收合格基础上"
+      }
+    },
+    {
+      "object": "无障碍设施",
+      "attribute": "有效衔接",
+      "constraint": {
+        "operator": "应",
+        "value": "有效衔接",
+        "strictness": "应",
+        "condition": "建设区域内无障碍设施之间"
+      }
+    },
+    {
+      "object": "无障碍通行流线",
+      "attribute": "衔接要求",
+      "constraint": {
+        "operator": "应",
+        "value": "与区域周边道路、建筑物、广场绿地无障碍衔接",
+        "strictness": "应",
+        "condition": "确保区域内外通行流线通畅便利及可达"
+      }
+    }
+  ],
+  "5.0.2": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "无障碍设施的安全性能验收",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "无障碍设施",
+      "attribute": "地面防滑性能测试和验收",
+      "constraint": {
+        "operator": "应",
+        "value": "按照现行标准进行",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "无障碍设施",
+      "attribute": "扶手和安全抓杆的受力性能测试和验收",
+      "constraint": {
+        "operator": "应",
+        "value": "按照现行标准进行",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "室外地面防滑工程",
+      "attribute": "检测方法",
+      "constraint": {
+        "operator": "应按",
+        "value": "摆式防滑性能检测方法",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "室内潮湿地面防滑工程",
+      "attribute": "检测方法",
+      "constraint": {
+        "operator": "应按",
+        "value": "摆式防滑性能检测方法",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "室内干态防滑地面工程",
+      "attribute": "检测方法",
+      "constraint": {
+        "operator": "应按",
+        "value": "卧式拉力计防滑性能检测方法",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "地面防滑性能",
+      "attribute": "现场检验",
+      "constraint": {
+        "operator": "应按照",
+        "value": "表1",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.0.3": [
+    {
+      "object": "无障碍设施",
+      "attribute": "维护主体",
+      "constraint": {
+        "operator": "应",
+        "value": "所有权人和管理人",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "所有权人和管理人",
+      "attribute": "维护责任",
+      "constraint": {
+        "operator": "必须",
+        "value": "对无障碍设施进行保护，有损毁或者故障及时进行维修，确保无障碍设施正常使用",
+        "strictness": "必须"
+      }
+    }
+  ],
+  "5.0.4": [
+    {
+      "object": "维护责任人",
+      "attribute": "检查要求",
+      "constraint": {
+        "operator": "应",
+        "value": "定期进行检查",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "维护责任人",
+      "attribute": "检查期限确定",
+      "constraint": {
+        "operator": "根据",
+        "value": "保证无障碍设施安全性、功能性和系统性的原则",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应执行",
+        "value": "现行标准",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.0.5": [
+    {
+      "object": "无障碍设施",
+      "attribute": "维护要求",
+      "constraint": {
+        "operator": "应",
+        "value": "对区域内无障碍设施缺损或占用进行维护，以及对区域内无障碍设施与区域外无障碍设施的连接问题进行维护",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本条",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应",
+        "value": "现行标准条文",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.0.6": [
+    {
+      "object": "无障碍设施",
+      "attribute": "维护要求",
+      "constraint": {
+        "operator": "应",
+        "value": "采取应急维护措施",
+        "strictness": "应",
+        "condition": "因突发性事件引起功能缺损或防滑性能下降"
+      }
+    },
+    {
+      "object": "维护责任人",
+      "attribute": "应急维护措施",
+      "constraint": {
+        "operator": "应",
+        "value": "增设临时标志、完善使用功能、采取防滑措施",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "维护责任人",
+      "attribute": "全面修复处理",
+      "constraint": {
+        "operator": "应",
+        "value": "尽快",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.1.9": [],
+  "3.1.10": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "可",
+        "value": "不执行本条要求",
+        "strictness": "可",
+        "condition": "有长期使用者的居住建筑的户内或套内卫生间洗手盆"
+      }
+    },
+    {
+      "object": "台面",
+      "attribute": "高度",
+      "constraint": {
+        "operator": "不应",
+        "value": "过高",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "水嘴中心",
+      "attribute": "距侧墙距离",
+      "constraint": {
+        "operator": "不应",
+        "value": "过近",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "容膝容脚空间",
+      "attribute": "尺寸",
+      "constraint": {
+        "operator": "应符合",
+        "value": "第3.6.4条条文说明的图10",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "镜子",
+      "attribute": "安装高度",
+      "constraint": {
+        "operator": "应",
+        "value": "同时满足站立和坐姿的人使用",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "水龙头",
+      "attribute": "类型",
+      "constraint": {
+        "operator": "应采取",
+        "value": "杠杆式或感应式",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.1.11": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "无障碍淋浴间满足本条要求",
+        "strictness": "应",
+        "condition": "当为纳入卫生间设置或单独设置时"
+      }
+    },
+    {
+      "object": "有长期使用者的居住建筑的户内或套内卫生间淋浴间",
+      "attribute": "执行要求",
+      "constraint": {
+        "operator": "可",
+        "value": "不执行本条要求",
+        "strictness": "可",
+        "condition": "当有长期使用者时"
+      }
+    },
+    {
+      "object": "平面设计",
+      "attribute": "空间布局",
+      "constraint": {
+        "operator": "应",
+        "value": "考虑乘轮椅者进出和使用所需空间",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "淋浴间前的净空间",
+      "attribute": "尺寸",
+      "constraint": {
+        "operator": "应",
+        "value": "满足乘轮椅者通行和使用需求，便于照护人员协助更衣",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "固定浴间坐台",
+      "attribute": "安装要求",
+      "constraint": {
+        "operator": "应",
+        "value": "牢固安装，可为折叠式",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "移动座位",
+      "attribute": "使用要求",
+      "constraint": {
+        "operator": "不宜",
+        "value": "使用",
+        "strictness": "不宜"
+      }
+    },
+    {
+      "object": "L形抓杆竖向部分",
+      "attribute": "安装位置",
+      "constraint": {
+        "operator": "应",
+        "value": "与地面垂直",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "L形抓杆竖向部分",
+      "attribute": "安装位置",
+      "constraint": {
+        "operator": "宜",
+        "value": [
+          200,
+          300
+        ],
+        "unit": "mm",
+        "strictness": "宜",
+        "condition": "设置在浴间坐台前端"
+      }
+    },
+    {
+      "object": "手持式淋浴喷头",
+      "attribute": "安装方式",
+      "constraint": {
+        "operator": "可",
+        "value": "设置固定式淋浴喷头",
+        "strictness": "可",
+        "condition": "根据具体情况"
+      }
+    },
+    {
+      "object": "手持式淋浴喷头",
+      "attribute": "安装方式",
+      "constraint": {
+        "operator": "可",
+        "value": "采用入墙式固定喷头",
+        "strictness": "可",
+        "condition": "为避免影响安全抓杆使用"
+      }
+    },
+    {
+      "object": "手持式淋浴喷头",
+      "attribute": "安装方式",
+      "constraint": {
+        "operator": "可",
+        "value": "调节高度至不大于1.20m",
+        "unit": "m",
+        "strictness": "可",
+        "condition": "当需要灵活调节时"
+      }
+    },
+    {
+      "object": "安全抓杆的竖杆",
+      "attribute": "位置",
+      "constraint": {
+        "operator": "应",
+        "value": "便于坐在浴间坐台上取放喷头",
+        "strictness": "应",
+        "condition": "当用作手持喷头支架时"
+      }
+    }
+  ],
+  "3.2.4": [
+    {
+      "object": "无障碍卫生设施",
+      "attribute": "配置数量",
+      "constraint": {
+        "operator": "不应小于",
+        "value": "底线性要求",
+        "strictness": "应",
+        "condition": "公共建筑内"
+      }
+    },
+    {
+      "object": "无障碍卫生设施",
+      "attribute": "配置数量",
+      "constraint": {
+        "operator": "应",
+        "value": "根据需求确定合理数量",
+        "strictness": "应",
+        "condition": "具体项目"
+      }
+    }
+  ]
+}

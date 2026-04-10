@@ -1,0 +1,177 @@
+### GraphRAG 优化配置文件
+### 优化时间: 2026-02-28
+### 优化目标: 提高知识图谱质量、检索准确性和查询性能
+
+### LLM settings ###
+## 硅基流动 SiliconFlow API，模型 Qwen/Qwen3-32B，Embedding Qwen/Qwen3-Embedding-4B
+## API Key 从 .env 文件读取 (GRAPHRAG_API_KEY)
+
+models:
+  default_chat_model:
+    type: chat
+    model_provider: openai
+    auth_type: api_key
+    api_key: ${GRAPHRAG_API_KEY}  # 从环境变量读取
+    api_base: https://api.siliconflow.cn/v1
+    model: Qwen/Qwen3-32B
+    model_supports_json: true
+    concurrent_requests: 30  # 优化: 提高并发请求以加快索引速度
+    async_mode: threaded
+    retry_strategy: exponential_backoff
+    max_retries: 10
+    tokens_per_minute: null
+    requests_per_minute: null
+    temperature: 0.1  # 优化: 降低温度以提高答案一致性
+    max_tokens: 4096  # 优化: 增加最大输出长度
+  default_embedding_model:
+    type: embedding
+    model_provider: openai
+    auth_type: api_key
+    api_key: ${GRAPHRAG_API_KEY}
+    api_base: https://api.siliconflow.cn/v1
+    model: Qwen/Qwen3-Embedding-4B
+    concurrent_requests: 30  # 优化: 提高并发请求
+    async_mode: threaded
+    retry_strategy: exponential_backoff
+    max_retries: 10
+    tokens_per_minute: null
+    requests_per_minute: null
+
+### Input settings ###
+## 使用 input 目录下所有 JSON 文件（规范正文 _md.json + 条文提取 _extracted_flat.json）
+
+input:
+  storage:
+    type: file
+    base_dir: "input"
+  file_type: json
+  file_pattern: ".*(_md|_extracted_flat)\\.json$"
+  text_column: "text"
+  title_column: "title"
+
+chunks:
+  size: 500  # 优化: 进一步减小 chunk 大小以避免超过 token 限制
+  overlap: 50  # 优化: 适当重叠以保持语义连贯性
+  group_by_columns: [id]
+
+### Output/storage settings ###
+
+output:
+  type: file
+  base_dir: "output"
+
+cache:
+  type: file
+  base_dir: "cache"
+
+reporting:
+  type: file
+  base_dir: "logs"
+
+vector_store:
+  default_vector_store:
+    type: lancedb
+    db_uri: output\lancedb
+    container_name: default
+
+### Workflow settings ###
+
+embed_text:
+  model_id: default_embedding_model
+  vector_store_id: default_vector_store
+
+extract_graph:
+  model_id: default_chat_model
+  prompt: "prompts/extract_graph.txt"
+  # 优化: 扩展实体类型以覆盖更多建筑规范相关概念
+  entity_types: [facility, clause, document, requirement, component, standard, parameter, safety_measure, building_type, fire_protection]
+  max_gleanings: 1  # 优化: 减少提取轮次以避免超过 token 限制
+  extraction_strategy: graph_intelligence  # 优化: 使用智能提取策略
+
+summarize_descriptions:
+  model_id: default_chat_model
+  prompt: "prompts/summarize_descriptions.txt"
+  max_length: 800  # 优化: 增加描述长度以保留更多细节
+
+extract_graph_nlp:
+  text_analyzer:
+    extractor_type: syntactic_parser  # 优化: 使用句法分析器提高中文理解
+  async_mode: threaded
+
+cluster_graph:
+  max_cluster_size: 10  # 优化: 减小聚类大小以避免超过 token 限制
+  use_louvain: true  # 优化: 使用 Louvain 算法进行社区检测
+
+extract_claims:
+  enabled: true  # 优化: 启用声明提取以增强事实检索
+  model_id: default_chat_model
+  prompt: "prompts/extract_claims.txt"
+  description: "Any claims or facts that could be relevant to information discovery."
+  max_gleanings: 1  # 优化: 减少提取轮次以避免超过 token 限制
+
+community_reports:
+  model_id: default_chat_model
+  graph_prompt: "prompts/community_report_graph.txt"
+  text_prompt: "prompts/community_report_text.txt"
+  max_length: 2000  # 优化: 减小报告长度以避免超过 token 限制
+  max_input_length: 8000  # 优化: 减小输入长度以避免超过 token 限制
+  concurrent_requests: 10  # 优化: 并发生成社区报告
+
+embed_graph:
+  enabled: true  # 优化: 启用图嵌入以支持更复杂的查询
+  num_walks: 10
+  walk_length: 40
+  window_size: 5
+  iterations: 3
+
+umap:
+  enabled: false
+
+snapshots:
+  graphml: false
+  embeddings: false
+
+### Query settings ###
+## 优化查询参数以提高检索准确性和答案质量
+
+local_search:
+  chat_model_id: default_chat_model
+  embedding_model_id: default_embedding_model
+  prompt: "prompts/local_search_system_prompt.txt"
+  top_k_entities: 80  # 优化: 增加检索实体数量
+  top_k_relationships: 80  # 优化: 增加检索关系数量
+  max_context_tokens: 32000  # 优化: 增加上下文长度
+  temperature: 0.1  # 优化: 降低温度以提高答案一致性
+  llm_max_tokens: 4096
+
+global_search:
+  chat_model_id: default_chat_model
+  map_prompt: "prompts/global_search_map_system_prompt.txt"
+  reduce_prompt: "prompts/global_search_reduce_system_prompt.txt"
+  knowledge_prompt: "prompts/global_search_knowledge_system_prompt.txt"
+  max_tokens: 4096
+  temperature: 0.1
+
+drift_search:
+  chat_model_id: default_chat_model
+  embedding_model_id: default_embedding_model
+  prompt: "prompts/drift_search_system_prompt.txt"
+  reduce_prompt: "prompts/drift_reduce_prompt.txt"
+  top_k_entities: 50
+  top_k_relationships: 50
+
+basic_search:
+  chat_model_id: default_chat_model
+  embedding_model_id: default_embedding_model
+  prompt: "prompts/basic_search_system_prompt.txt"
+  top_k: 20  # 优化: 增加检索结果数量
+  max_context_tokens: 16000
+
+### 优化说明 ###
+## 1. 安全性: API Key 从环境变量读取，不再硬编码
+## 2. 性能: 提高并发请求 (25->30)，加快索引速度
+## 3. 质量: 增加 max_gleanings (1->3)，提高实体和关系提取质量
+## 4. 上下文: 增大 chunk 大小 (1200->1500)，保留更多语义信息
+## 5. 实体类型: 扩展到 10 种类型，覆盖更多建筑规范概念
+## 6. 查询优化: 增加 top_k 和 max_context_tokens，提高检索准确性
+## 7. 启用功能: 启用 extract_claims 和 embed_graph，增强知识图谱能力

@@ -1,0 +1,10 @@
+[project]
+name = "graphrag-new-test3-web"
+version = "0.1.0"
+description = "Web interface for GraphRAG new_test3 (calls graphrag CLI via subprocess in parent dir)"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.32.0",
+    "jinja2>=3.1.0",
+]

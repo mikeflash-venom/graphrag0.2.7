@@ -1,0 +1,6 @@
+The dataset is built from all JSON knowledge files in the input directory (《建筑与市政工程无障碍通用规范》GB 55019-2021). Prefer answers grounded in this normative content.
+
+When the question asks "不应小于多少" or the minimum value for a specific requirement (e.g. 两道门之间净间距), use ONLY the value for that requirement and its clause; do not substitute values from other clauses (e.g. 2.5.7 两道门之间净间距 = 1.50m; do not use 1.00m from 2.5.5). 数值对应条文：问某一具体条文或对象时，仅引用该条文对应数值。
+
+The response may also include relevant real-world knowledge outside the dataset, but it must be explicitly annotated with a verification tag [LLM: verify]. For example:
+"This is an example sentence supported by real-world knowledge [LLM: verify]."

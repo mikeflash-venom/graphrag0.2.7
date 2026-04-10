@@ -1,0 +1,6505 @@
+{
+  "1.0.1": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "执行国家有关节约能源、保护生态环境、应对气候变化的法律、法规",
+        "strictness": "应",
+        "condition": "国家有关节约能源、保护生态环境、应对气候变化的法律、法规"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "落实碳达峰、碳中和决策部署",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "提高能源资源利用效率",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "推动可再生能源利用",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "降低建筑碳排放",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "满足经济社会高质量发展的需要",
+        "strictness": "应"
+      }
+    }
+  ],
+  "1.0.2": [
+    {
+      "object": "新建、扩建和改建建筑以及既有建筑节能改造工程",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "执行本规范",
+        "strictness": "必须",
+        "condition": "涉及建筑节能与可再生能源建筑应用系统的设计、施工、验收及运行管理"
+      }
+    },
+    {
+      "object": "建筑节能与可再生能源建筑应用系统",
+      "attribute": "设计、施工、验收及运行管理",
+      "constraint": {
+        "operator": "应",
+        "value": "符合本规范",
+        "strictness": "必须"
+      }
+    }
+  ],
+  "1.0.3": [
+    {
+      "object": "建筑节能",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "保证生活和生产所必需的室内环境参数和使用功能",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑节能",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "遵循被动节能措施优先的原则",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑节能",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "充分利用天然采光、自然通风",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "围护结构",
+      "attribute": "保温隔热性能",
+      "constraint": {
+        "operator": "应",
+        "value": "改善",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑设备及系统",
+      "attribute": "能源利用效率",
+      "constraint": {
+        "operator": "应",
+        "value": "提高",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑",
+      "attribute": "用能需求",
+      "constraint": {
+        "operator": "应",
+        "value": "降低",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑节能",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "充分利用可再生能源",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑",
+      "attribute": "化石能源消耗量",
+      "constraint": {
+        "operator": "应",
+        "value": "降低",
+        "strictness": "应"
+      }
+    }
+  ],
+  "1.0.4": [
+    {
+      "object": "工程建设所采用的技术方法和措施",
+      "attribute": "是否符合本规范要求",
+      "constraint": {
+        "operator": "应由",
+        "value": "相关责任主体判定",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "创新性的技术方法和措施",
+      "attribute": "论证及性能要求",
+      "constraint": {
+        "operator": "应进行",
+        "value": "论证并符合本规范中有关性能的要求",
+        "strictness": "应",
+        "condition": "采用创新性技术方法和措施时"
+      }
+    }
+  ],
+  "2.0.1": [
+    {
+      "object": "新建居住建筑",
+      "attribute": "平均设计能耗水平",
+      "constraint": {
+        "operator": "应降低",
+        "value": 30,
+        "strictness": "应",
+        "unit": "%",
+        "condition": "在2016年执行的节能设计标准的基础上"
+      }
+    },
+    {
+      "object": "新建公共建筑",
+      "attribute": "平均设计能耗水平",
+      "constraint": {
+        "operator": "应降低",
+        "value": 20,
+        "strictness": "应",
+        "unit": "%",
+        "condition": "在2016年执行的节能设计标准的基础上"
+      }
+    },
+    {
+      "object": "严寒和寒冷地区居住建筑",
+      "attribute": "平均节能率",
+      "constraint": {
+        "operator": "应为",
+        "value": 75,
+        "strictness": "应",
+        "unit": "%"
+      }
+    },
+    {
+      "object": "其他气候区居住建筑",
+      "attribute": "平均节能率",
+      "constraint": {
+        "operator": "应为",
+        "value": 65,
+        "strictness": "应",
+        "unit": "%",
+        "condition": "除严寒和寒冷地区外"
+      }
+    },
+    {
+      "object": "公共建筑",
+      "attribute": "平均节能率",
+      "constraint": {
+        "operator": "应为",
+        "value": 72,
+        "strictness": "应",
+        "unit": "%"
+      }
+    }
+  ],
+  "2.0.2": [
+    {
+      "object": "各类新建建筑",
+      "attribute": "平均能耗指标",
+      "constraint": {
+        "operator": "应按",
+        "value": "本规范附录A",
+        "strictness": "应",
+        "condition": "标准工况下，不同气候区"
+      }
+    }
+  ],
+  "2.0.3": [
+    {
+      "object": "新建的居住和公共建筑",
+      "attribute": "碳排放强度",
+      "constraint": {
+        "operator": "应降低",
+        "value": 40,
+        "strictness": "应",
+        "unit": "%",
+        "condition": "在2016年执行的节能设计标准的基础上"
+      }
+    },
+    {
+      "object": "新建的居住和公共建筑",
+      "attribute": "碳排放强度",
+      "constraint": {
+        "operator": "应降低",
+        "value": 7,
+        "strictness": "应",
+        "unit": "kgCO₂/(m²·a)",
+        "condition": "在2016年执行的节能设计标准的基础上"
+      }
+    }
+  ],
+  "2.0.4": [
+    {
+      "object": "新建建筑群及建筑的总体规划",
+      "attribute": "可再生能源利用条件",
+      "constraint": {
+        "operator": "应",
+        "value": "创造条件",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "新建建筑群及建筑的总体规划",
+      "attribute": "冬季日照与冷风影响",
+      "constraint": {
+        "operator": "应",
+        "value": "有利于增加日照和降低冷风影响",
+        "strictness": "应",
+        "condition": "冬季"
+      }
+    },
+    {
+      "object": "新建建筑群及建筑的总体规划",
+      "attribute": "夏季自然通风与热岛效应",
+      "constraint": {
+        "operator": "应",
+        "value": "有利于增强自然通风和减轻热岛效应",
+        "strictness": "应",
+        "condition": "夏季"
+      }
+    }
+  ],
+  "2.0.5": [
+    {
+      "object": "建筑及节能改造项目",
+      "attribute": "应进行建筑节能设计",
+      "constraint": {
+        "operator": "应",
+        "value": "进行建筑节能设计",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建设项目可行性研究报告、建设方案和初步设计文件",
+      "attribute": "应包含建筑能耗、可再生能源利用及建筑碳排放分析报告",
+      "constraint": {
+        "operator": "应",
+        "value": "包含建筑能耗、可再生能源利用及建筑碳排放分析报告",
+        "strictness": "应",
+        "condition": "可行性研究、建设方案和初步设计阶段"
+      }
+    },
+    {
+      "object": "施工图设计文件",
+      "attribute": "应明确建筑节能措施及可再生能源利用系统运营管理的技术要求",
+      "constraint": {
+        "operator": "应",
+        "value": "明确建筑节能措施及可再生能源利用系统运营管理的技术要求",
+        "strictness": "应",
+        "condition": "施工图设计阶段"
+      }
+    }
+  ],
+  "2.0.6": [
+    {
+      "object": "建筑",
+      "attribute": "性能要求",
+      "constraint": {
+        "operator": "应满足",
+        "value": "相应性能要求",
+        "strictness": "应",
+        "condition": "按建筑分类分别"
+      }
+    },
+    {
+      "object": "建筑",
+      "attribute": "分类及参数计算",
+      "constraint": {
+        "operator": "应符合",
+        "value": "本规范附录B的规定",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.0.7": [
+    {
+      "object": "建筑节能性能",
+      "attribute": "性能要求",
+      "constraint": {
+        "operator": "不应",
+        "value": "降低",
+        "strictness": "应",
+        "condition": "当工程设计变更时"
+      }
+    }
+  ],
+  "2.0.8": [
+    {
+      "object": "供冷系统及非供暖房间的供热系统的管道",
+      "attribute": "保温设计",
+      "constraint": {
+        "operator": "应",
+        "value": "进行保温设计",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.1.1": [
+    {
+      "object": "建筑和围护结构热工设计",
+      "attribute": "性能要求",
+      "constraint": {
+        "operator": "满足",
+        "value": "本节",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "第3.1.2条、第3.1.4条、第3.1.6至3.1.10条、第3.1.12条",
+      "attribute": "热工性能权衡判断",
+      "constraint": {
+        "operator": "执行",
+        "value": "本规范附录C的规定",
+        "strictness": "应允许",
+        "condition": "通过围护结构热工性能权衡判断"
+      }
+    }
+  ],
+  "3.1.2": [
+    {
+      "object": "居住建筑体形系数",
+      "attribute": "限值",
+      "constraint": {
+        "operator": "<=",
+        "value": 0.55,
+        "strictness": "不应",
+        "condition": "严寒地区且建筑层数≤3层"
+      }
+    },
+    {
+      "object": "居住建筑体形系数",
+      "attribute": "限值",
+      "constraint": {
+        "operator": "<=",
+        "value": 0.3,
+        "strictness": "不应",
+        "condition": "严寒地区且建筑层数>3层"
+      }
+    },
+    {
+      "object": "居住建筑体形系数",
+      "attribute": "限值",
+      "constraint": {
+        "operator": "<=",
+        "value": 0.57,
+        "strictness": "不应",
+        "condition": "寒冷地区且建筑层数≤3层"
+      }
+    },
+    {
+      "object": "居住建筑体形系数",
+      "attribute": "限值",
+      "constraint": {
+        "operator": "<=",
+        "value": 0.33,
+        "strictness": "不应",
+        "condition": "寒冷地区且建筑层数>3层"
+      }
+    },
+    {
+      "object": "居住建筑体形系数",
+      "attribute": "限值",
+      "constraint": {
+        "operator": "<=",
+        "value": 0.6,
+        "strictness": "不应",
+        "condition": "夏热冬冷A区且建筑层数≤3层"
+      }
+    },
+    {
+      "object": "居住建筑体形系数",
+      "attribute": "限值",
+      "constraint": {
+        "operator": "<=",
+        "value": 0.4,
+        "strictness": "不应",
+        "condition": "夏热冬冷A区且建筑层数>3层"
+      }
+    },
+    {
+      "object": "居住建筑体形系数",
+      "attribute": "限值",
+      "constraint": {
+        "operator": "<=",
+        "value": 0.6,
+        "strictness": "不应",
+        "condition": "温和A区且建筑层数≤3层"
+      }
+    },
+    {
+      "object": "居住建筑体形系数",
+      "attribute": "限值",
+      "constraint": {
+        "operator": "<=",
+        "value": 0.45,
+        "strictness": "不应",
+        "condition": "温和A区且建筑层数>3层"
+      }
+    },
+    {
+      "object": "居住建筑",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "符合表3.1.2",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.1.3": [
+    {
+      "object": "严寒和寒冷地区的公共建筑",
+      "attribute": "体形系数",
+      "constraint": {
+        "operator": "<=",
+        "value": 0.5,
+        "strictness": "应",
+        "condition": "单栋建筑面积A满足300 < A ≤ 800"
+      }
+    },
+    {
+      "object": "严寒和寒冷地区的公共建筑",
+      "attribute": "体形系数",
+      "constraint": {
+        "operator": "<=",
+        "value": 0.4,
+        "strictness": "应",
+        "condition": "单栋建筑面积A > 800"
+      }
+    }
+  ],
+  "3.1.4": [
+    {
+      "object": "居住建筑",
+      "attribute": "窗墙面积比",
+      "constraint": {
+        "operator": "应符合",
+        "value": "表3.1.4",
+        "strictness": "应",
+        "unit": null,
+        "condition": "各气候区及朝向"
+      }
+    },
+    {
+      "object": "每套住宅",
+      "attribute": "允许一个房间在一个朝向上的窗墙面积比",
+      "constraint": {
+        "operator": "≤",
+        "value": 0.6,
+        "strictness": "应",
+        "unit": null,
+        "condition": "每个气候区"
+      }
+    },
+    {
+      "object": "居住建筑",
+      "attribute": "北向窗墙面积比",
+      "constraint": {
+        "operator": "≤",
+        "value": 0.25,
+        "strictness": "应",
+        "unit": null,
+        "condition": "严寒地区"
+      }
+    },
+    {
+      "object": "居住建筑",
+      "attribute": "北向窗墙面积比",
+      "constraint": {
+        "operator": "≤",
+        "value": 0.3,
+        "strictness": "应",
+        "unit": null,
+        "condition": "寒冷地区"
+      }
+    },
+    {
+      "object": "居住建筑",
+      "attribute": "北向窗墙面积比",
+      "constraint": {
+        "operator": "≤",
+        "value": 0.4,
+        "strictness": "应",
+        "unit": null,
+        "condition": "夏热冬冷地区"
+      }
+    },
+    {
+      "object": "居住建筑",
+      "attribute": "北向窗墙面积比",
+      "constraint": {
+        "operator": "≤",
+        "value": 0.4,
+        "strictness": "应",
+        "unit": null,
+        "condition": "夏热冬暖地区"
+      }
+    },
+    {
+      "object": "居住建筑",
+      "attribute": "北向窗墙面积比",
+      "constraint": {
+        "operator": "≤",
+        "value": 0.4,
+        "strictness": "应",
+        "unit": null,
+        "condition": "温和A区"
+      }
+    },
+    {
+      "object": "居住建筑",
+      "attribute": "东、西向窗墙面积比",
+      "constraint": {
+        "operator": "≤",
+        "value": 0.3,
+        "strictness": "应",
+        "unit": null,
+        "condition": "严寒地区"
+      }
+    },
+    {
+      "object": "居住建筑",
+      "attribute": "东、西向窗墙面积比",
+      "constraint": {
+        "operator": "≤",
+        "value": 0.35,
+        "strictness": "应",
+        "unit": null,
+        "condition": "寒冷地区"
+      }
+    },
+    {
+      "object": "居住建筑",
+      "attribute": "东、西向窗墙面积比",
+      "constraint": {
+        "operator": "≤",
+        "value": 0.35,
+        "strictness": "应",
+        "unit": null,
+        "condition": "夏热冬冷地区"
+      }
+    },
+    {
+      "object": "居住建筑",
+      "attribute": "东、西向窗墙面积比",
+      "constraint": {
+        "operator": "≤",
+        "value": 0.3,
+        "strictness": "应",
+        "unit": null,
+        "condition": "夏热冬暖地区"
+      }
+    },
+    {
+      "object": "居住建筑",
+      "attribute": "东、西向窗墙面积比",
+      "constraint": {
+        "operator": "≤",
+        "value": 0.35,
+        "strictness": "应",
+        "unit": null,
+        "condition": "温和A区"
+      }
+    },
+    {
+      "object": "居住建筑",
+      "attribute": "南向窗墙面积比",
+      "constraint": {
+        "operator": "≤",
+        "value": 0.45,
+        "strictness": "应",
+        "unit": null,
+        "condition": "严寒地区"
+      }
+    },
+    {
+      "object": "居住建筑",
+      "attribute": "南向窗墙面积比",
+      "constraint": {
+        "operator": "≤",
+        "value": 0.5,
+        "strictness": "应",
+        "unit": null,
+        "condition": "寒冷地区"
+      }
+    },
+    {
+      "object": "居住建筑",
+      "attribute": "南向窗墙面积比",
+      "constraint": {
+        "operator": "≤",
+        "value": 0.45,
+        "strictness": "应",
+        "unit": null,
+        "condition": "夏热冬冷地区"
+      }
+    },
+    {
+      "object": "居住建筑",
+      "attribute": "南向窗墙面积比",
+      "constraint": {
+        "operator": "≤",
+        "value": 0.4,
+        "strictness": "应",
+        "unit": null,
+        "condition": "夏热冬暖地区"
+      }
+    },
+    {
+      "object": "居住建筑",
+      "attribute": "南向窗墙面积比",
+      "constraint": {
+        "operator": "≤",
+        "value": 0.5,
+        "strictness": "应",
+        "unit": null,
+        "condition": "温和A区"
+      }
+    }
+  ],
+  "3.1.5": [
+    {
+      "object": "居住建筑的屋面天窗",
+      "attribute": "面积比值",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 10,
+        "strictness": "应",
+        "unit": "%",
+        "condition": "严寒地区"
+      }
+    },
+    {
+      "object": "居住建筑的屋面天窗",
+      "attribute": "面积比值",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 15,
+        "strictness": "应",
+        "unit": "%",
+        "condition": "寒冷地区"
+      }
+    },
+    {
+      "object": "居住建筑的屋面天窗",
+      "attribute": "面积比值",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 6,
+        "strictness": "应",
+        "unit": "%",
+        "condition": "夏热冬冷地区"
+      }
+    },
+    {
+      "object": "居住建筑的屋面天窗",
+      "attribute": "面积比值",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 4,
+        "strictness": "应",
+        "unit": "%",
+        "condition": "夏热冬暖地区"
+      }
+    },
+    {
+      "object": "居住建筑的屋面天窗",
+      "attribute": "面积比值",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 10,
+        "strictness": "应",
+        "unit": "%",
+        "condition": "温和A区"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "居住建筑屋面天窗与所在房间屋面面积比值的控制",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.1.6": [
+    {
+      "object": "甲类公共建筑屋面透光部分",
+      "attribute": "面积",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 20,
+        "strictness": "不应",
+        "unit": "%"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应符合",
+        "value": "甲类公共建筑屋面透光部分面积比例要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.1.7": [
+    {
+      "object": "工业建筑",
+      "attribute": "总窗墙面积比",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 0.5,
+        "strictness": "不应",
+        "unit": "无",
+        "condition": "设置供暖、空调系统的工业建筑"
+      }
+    },
+    {
+      "object": "工业建筑",
+      "attribute": "屋顶透光部分面积",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 15,
+        "strictness": "不应",
+        "unit": "%",
+        "condition": "屋顶总面积的"
+      }
+    }
+  ],
+  "3.1.8": [],
+  "3.1.9": [
+    {
+      "object": "居住建筑透光围护结构",
+      "attribute": "热工性能指标",
+      "constraint": {
+        "operator": "应",
+        "value": "符合表3.1.9-1～表3.1.9-5的规定",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "严寒A区外窗",
+      "attribute": "传热系数K",
+      "constraint": {
+        "operator": "≤",
+        "value": 1.4,
+        "strictness": "应",
+        "unit": "W/(m²·K)",
+        "condition": "窗墙面积比≤0.30且建筑层数≤3层"
+      }
+    },
+    {
+      "object": "严寒A区外窗",
+      "attribute": "传热系数K",
+      "constraint": {
+        "operator": "≤",
+        "value": 1.6,
+        "strictness": "应",
+        "unit": "W/(m²·K)",
+        "condition": "窗墙面积比>0.30且建筑层数>3层"
+      }
+    },
+    {
+      "object": "严寒B区外窗",
+      "attribute": "传热系数K",
+      "constraint": {
+        "operator": "≤",
+        "value": 1.4,
+        "strictness": "应",
+        "unit": "W/(m²·K)",
+        "condition": "窗墙面积比≤0.30且建筑层数≤3层"
+      }
+    },
+    {
+      "object": "严寒B区外窗",
+      "attribute": "传热系数K",
+      "constraint": {
+        "operator": "≤",
+        "value": 1.8,
+        "strictness": "应",
+        "unit": "W/(m²·K)",
+        "condition": "窗墙面积比≤0.30且建筑层数>3层"
+      }
+    },
+    {
+      "object": "寒冷B区天窗",
+      "attribute": "太阳得热系数SHGC",
+      "constraint": {
+        "operator": "≤",
+        "value": 0.45,
+        "strictness": "应",
+        "condition": "夏季"
+      }
+    },
+    {
+      "object": "夏热冬冷A区外窗",
+      "attribute": "太阳得热系数SHGC",
+      "constraint": {
+        "operator": "≤",
+        "value": 0.25,
+        "strictness": "应",
+        "condition": "0.40<窗墙面积比≤0.60且夏季东、西向"
+      }
+    },
+    {
+      "object": "夏热冬冷A区外窗",
+      "attribute": "太阳得热系数SHGC",
+      "constraint": {
+        "operator": "≥",
+        "value": 0.5,
+        "strictness": "应",
+        "condition": "0.40<窗墙面积比≤0.60且冬季南向"
+      }
+    }
+  ],
+  "3.1.10": [
+    {
+      "object": "甲类公共建筑",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "符合",
+        "value": "表3.1.10-1～表3.1.10-6",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "严寒A、B区甲类公共建筑围护结构",
+      "attribute": "传热系数K",
+      "constraint": {
+        "operator": "≤",
+        "value": 0.25,
+        "strictness": "应",
+        "unit": "W/(m²·K)",
+        "condition": "体形系数≤0.30时屋面"
+      }
+    },
+    {
+      "object": "严寒A、B区甲类公共建筑围护结构",
+      "attribute": "传热系数K",
+      "constraint": {
+        "operator": "≤",
+        "value": 0.2,
+        "strictness": "应",
+        "unit": "W/(m²·K)",
+        "condition": "0.30<体形系数≤0.50时屋面"
+      }
+    },
+    {
+      "object": "严寒A、B区甲类公共建筑围护结构",
+      "attribute": "传热系数K",
+      "constraint": {
+        "operator": "≤",
+        "value": 0.35,
+        "strictness": "应",
+        "unit": "W/(m²·K)",
+        "condition": "体形系数≤0.30时外墙(包括非透光幕墙)"
+      }
+    },
+    {
+      "object": "严寒A、B区甲类公共建筑围护结构",
+      "attribute": "传热系数K",
+      "constraint": {
+        "operator": "≤",
+        "value": 0.3,
+        "strictness": "应",
+        "unit": "W/(m²·K)",
+        "condition": "0.30<体形系数≤0.50时外墙(包括非透光幕墙)"
+      }
+    },
+    {
+      "object": "严寒A、B区甲类公共建筑围护结构",
+      "attribute": "传热系数K",
+      "constraint": {
+        "operator": "≤",
+        "value": 0.35,
+        "strictness": "应",
+        "unit": "W/(m²·K)",
+        "condition": "体形系数≤0.30时底面接触室外空气的架空或外挑楼板"
+      }
+    },
+    {
+      "object": "严寒A、B区甲类公共建筑围护结构",
+      "attribute": "传热系数K",
+      "constraint": {
+        "operator": "≤",
+        "value": 0.3,
+        "strictness": "应",
+        "unit": "W/(m²·K)",
+        "condition": "0.30<体形系数≤0.50时底面接触室外空气的架空或外挑楼板"
+      }
+    },
+    {
+      "object": "严寒A、B区甲类公共建筑围护结构",
+      "attribute": "传热系数K",
+      "constraint": {
+        "operator": "≤",
+        "value": 0.5,
+        "strictness": "应",
+        "unit": "W/(m²·K)",
+        "condition": "地下车库与供暖房间之间的楼板"
+      }
+    },
+    {
+      "object": "严寒A、B区甲类公共建筑围护结构",
+      "attribute": "传热系数K",
+      "constraint": {
+        "operator": "≤",
+        "value": 0.8,
+        "strictness": "应",
+        "unit": "W/(m²·K)",
+        "condition": "非供暖楼梯间与供暖房间之间的隔墙"
+      }
+    },
+    {
+      "object": "严寒A、B区甲类公共建筑围护结构",
+      "attribute": "传热系数K",
+      "constraint": {
+        "operator": "≤",
+        "value": 2.5,
+        "strictness": "应",
+        "unit": "W/(m²·K)",
+        "condition": "体形系数≤0.30且窗墙面积比≤0.20时单一立面外窗(包括透光幕墙)"
+      }
+    },
+    {
+      "object": "严寒A、B区甲类公共建筑围护结构",
+      "attribute": "传热系数K",
+      "constraint": {
+        "operator": "≤",
+        "value": 2.2,
+        "strictness": "应",
+        "unit": "W/(m²·K)",
+        "condition": "0.30<体形系数≤0.50且窗墙面积比≤0.20时单一立面外窗(包括透光幕墙)"
+      }
+    },
+    {
+      "object": "严寒A、B区甲类公共建筑围护结构",
+      "attribute": "传热系数K",
+      "constraint": {
+        "operator": "≤",
+        "value": 1.8,
+        "strictness": "应",
+        "unit": "W/(m²·K)",
+        "condition": "屋顶透光部分(屋顶透光部分面积≤20%)"
+      }
+    },
+    {
+      "object": "严寒A、B区甲类公共建筑围护结构",
+      "attribute": "保温材料层热阻R",
+      "constraint": {
+        "operator": "≥",
+        "value": 1.1,
+        "strictness": "应",
+        "unit": "(m²·K)/W",
+        "condition": "周边地面"
+      }
+    },
+    {
+      "object": "严寒A、B区甲类公共建筑围护结构",
+      "attribute": "保温材料层热阻R",
+      "constraint": {
+        "operator": "≥",
+        "value": 1.5,
+        "strictness": "应",
+        "unit": "(m²·K)/W",
+        "condition": "供暖地下室与土壤接触的外墙"
+      }
+    },
+    {
+      "object": "严寒A、B区甲类公共建筑围护结构",
+      "attribute": "保温材料层热阻R",
+      "constraint": {
+        "operator": "≥",
+        "value": 1.2,
+        "strictness": "应",
+        "unit": "(m²·K)/W",
+        "condition": "变形缝(两侧墙内保温时)"
+      }
+    },
+    {
+      "object": "严寒C区甲类公共建筑围护结构",
+      "attribute": "传热系数K",
+      "constraint": {
+        "operator": "≤",
+        "value": 0.3,
+        "strictness": "应",
+        "unit": "W/(m²·K)",
+        "condition": "体形系数≤0.30时屋面"
+      }
+    },
+    {
+      "object": "严寒C区甲类公共建筑围护结构",
+      "attribute": "传热系数K",
+      "constraint": {
+        "operator": "≤",
+        "value": 0.25,
+        "strictness": "应",
+        "unit": "W/(m²·K)",
+        "condition": "0.30<体形系数≤0.50时屋面"
+      }
+    },
+    {
+      "object": "严寒C区甲类公共建筑围护结构",
+      "attribute": "传热系数K",
+      "constraint": {
+        "operator": "≤",
+        "value": 0.38,
+        "strictness": "应",
+        "unit": "W/(m²·K)",
+        "condition": "体形系数≤0.30时外墙(包括非透光幕墙)"
+      }
+    },
+    {
+      "object": "严寒C区甲类公共建筑围护结构",
+      "attribute": "传热系数K",
+      "constraint": {
+        "operator": "≤",
+        "value": 0.35,
+        "strictness": "应",
+        "unit": "W/(m²·K)",
+        "condition": "0.30<体形系数≤0.50时外墙(包括非透光幕墙)"
+      }
+    }
+  ],
+  "3.1.11": [],
+  "3.1.13": [
+    {
+      "object": "全玻幕墙中非中空玻璃",
+      "attribute": "面积",
+      "constraint": {
+        "operator": "不应超过",
+        "value": 15,
+        "strictness": "不应",
+        "unit": "%",
+        "condition": "公共建筑入口大堂采用全玻幕墙时"
+      }
+    },
+    {
+      "object": "全玻幕墙",
+      "attribute": "平均传热系数",
+      "constraint": {
+        "operator": "应",
+        "value": "按同一立面透光面积（含全玻幕墙面积）加权计算",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.1.14": [
+    {
+      "object": "夏热冬暖、温和B区居住建筑外窗",
+      "attribute": "通风开口面积",
+      "constraint": {
+        "operator": "不应小于",
+        "value": [
+          "10%",
+          "45%"
+        ],
+        "strictness": "不应",
+        "unit": "%",
+        "condition": "房间地面面积或外窗面积"
+      }
+    },
+    {
+      "object": "夏热冬冷、温和A区居住建筑外窗",
+      "attribute": "通风开口面积",
+      "constraint": {
+        "operator": "不应小于",
+        "value": "5%",
+        "strictness": "不应",
+        "unit": "%",
+        "condition": "房间地面面积"
+      }
+    },
+    {
+      "object": "公共建筑主要功能房间的外窗",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "设置可开启窗扇或通风换气装置",
+        "strictness": "应",
+        "condition": "包括透光幕墙"
+      }
+    }
+  ],
+  "3.1.15": [
+    {
+      "object": "甲类公共建筑的南、东、西向外窗和透光幕墙",
+      "attribute": "遮阳措施",
+      "constraint": {
+        "operator": "应",
+        "value": "采取",
+        "strictness": "应",
+        "condition": "夏热冬暖、夏热冬冷地区"
+      }
+    },
+    {
+      "object": "居住建筑的东、西向外窗",
+      "attribute": "建筑遮阳系数",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 0.8,
+        "strictness": "不应",
+        "condition": "夏热冬暖地区"
+      }
+    }
+  ],
+  "3.1.16": [
+    {
+      "object": "居住建筑幕墙、外窗及敞开阳台的门",
+      "attribute": "空气渗透量（每小时每米缝隙）",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 1.5,
+        "strictness": "不应",
+        "unit": "m³",
+        "condition": "在10Pa压差下"
+      }
+    },
+    {
+      "object": "居住建筑幕墙、外窗及敞开阳台的门",
+      "attribute": "空气渗透量（每小时每平方米面积）",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 4.5,
+        "strictness": "不应",
+        "unit": "m³",
+        "condition": "在10Pa压差下"
+      }
+    }
+  ],
+  "3.1.17": [
+    {
+      "object": "居住建筑外窗玻璃",
+      "attribute": "可见光透射比",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 0.4,
+        "strictness": "不应"
+      }
+    }
+  ],
+  "3.1.18": [
+    {
+      "object": "居住建筑的主要使用房间",
+      "attribute": "窗地面积比",
+      "constraint": {
+        "operator": "不应小于",
+        "value": "1/7",
+        "strictness": "不应",
+        "unit": "",
+        "condition": "卧室、书房、起居室等主要使用房间"
+      }
+    }
+  ],
+  "3.1.19": [
+    {
+      "object": "外墙保温工程",
+      "attribute": "采用的材料或技术类型",
+      "constraint": {
+        "operator": "应",
+        "value": [
+          "预制构件",
+          "定型产品",
+          "成套技术"
+        ],
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "外墙保温工程",
+      "attribute": "配套材料和检验报告",
+      "constraint": {
+        "operator": "应具备",
+        "value": "同一供应商提供配套的组成材料和型式检验报告",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "型式检验报告",
+      "attribute": "内容",
+      "constraint": {
+        "operator": "应包括",
+        "value": [
+          "配套组成材料的名称",
+          "生产单位",
+          "规格型号",
+          "主要性能参数"
+        ],
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "外保温系统型式检验报告",
+      "attribute": "内容",
+      "constraint": {
+        "operator": "应包括",
+        "value": [
+          "耐候性检验项目",
+          "抗风压性能检验项目"
+        ],
+        "strictness": "应",
+        "condition": "适用于外保温系统型式检验报告"
+      }
+    }
+  ],
+  "3.1.20": [
+    {
+      "object": "电梯",
+      "attribute": "节能运行功能",
+      "constraint": {
+        "operator": "应具备",
+        "value": "节能运行功能",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "电梯",
+      "attribute": "群控措施设置",
+      "constraint": {
+        "operator": "应设置",
+        "value": "群控措施",
+        "strictness": "应",
+        "condition": "两台及以上集中排列时"
+      }
+    },
+    {
+      "object": "电梯",
+      "attribute": "节能运行模式转换",
+      "constraint": {
+        "operator": "应具备",
+        "value": "自动转为节能运行模式的功能",
+        "strictness": "应",
+        "condition": "无外部召唤且轿厢内一段时间无预置指令时"
+      }
+    },
+    {
+      "object": "自动扶梯、自动人行步道",
+      "attribute": "空载运行功能",
+      "constraint": {
+        "operator": "应具备",
+        "value": "暂停或低速运转的功能",
+        "strictness": "应",
+        "condition": "空载时"
+      }
+    }
+  ],
+  "3.2.1": [
+    {
+      "object": "集中供暖和集中空调系统的施工图设计",
+      "attribute": "热负荷计算",
+      "constraint": {
+        "operator": "必须进行",
+        "value": "每个设置供暖、空调装置的房间",
+        "strictness": "应",
+        "condition": "除乙类公共建筑外"
+      }
+    },
+    {
+      "object": "集中供暖和集中空调系统的施工图设计",
+      "attribute": "逐项逐时冷负荷计算",
+      "constraint": {
+        "operator": "必须进行",
+        "value": "每个设置供暖、空调装置的房间",
+        "strictness": "应",
+        "condition": "除乙类公共建筑外"
+      }
+    }
+  ],
+  "3.2.2": [
+    {
+      "object": "严寒和寒冷地区居住建筑",
+      "attribute": "采用电直接加热设备作为供暖热源",
+      "constraint": {
+        "operator": "应允许",
+        "value": "满足条件之一",
+        "strictness": "应",
+        "condition": "1. 无城市或区域集中供热，且燃料使用受环保/消防限制且无法利用热泵；2. 可再生能源发电量满足电加热需求；3. 蓄热式电热设备在低谷电运行且非高峰时段启用；4. 电力供应充足且政策鼓励用电供暖"
+      }
+    },
+    {
+      "object": "公共建筑",
+      "attribute": "采用电直接加热设备作为供暖热源",
+      "constraint": {
+        "operator": "应允许",
+        "value": "满足条件之一",
+        "strictness": "应",
+        "condition": "1. 无集中供热且燃料使用受环保/消防限制且无法利用热泵；2. 可再生能源发电量满足需求；3. 供冷为主且供暖负荷小且无法利用其他热源；4. 供冷为主且可利用低谷电蓄热且非高峰时段启用；5. 温湿度控制精度要求高；6. 电力供应充足且政策鼓励"
+      }
+    },
+    {
+      "object": "空气加湿热源",
+      "attribute": "采用电直接加热设备",
+      "constraint": {
+        "operator": "应允许",
+        "value": "满足条件之一",
+        "strictness": "应",
+        "condition": "1. 冬季无蒸汽源且湿度控制精度高；2. 可再生能源发电量满足需求；3. 电力供应充足且电力需求侧管理鼓励"
+      }
+    },
+    {
+      "object": "锅炉",
+      "attribute": "选型",
+      "constraint": {
+        "operator": "应",
+        "value": "与当地长期供应的燃料种类相适应",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "燃液体燃料、天然气锅炉",
+      "attribute": "设计热效率",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 90,
+        "strictness": "不应",
+        "unit": "%",
+        "condition": "名义工况和规定条件下"
+      }
+    },
+    {
+      "object": "燃生物质锅炉",
+      "attribute": "设计热效率",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 80,
+        "strictness": "不应",
+        "unit": "%",
+        "condition": "D≤10/Q≤7"
+      }
+    },
+    {
+      "object": "燃生物质锅炉",
+      "attribute": "设计热效率",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 86,
+        "strictness": "不应",
+        "unit": "%",
+        "condition": "D>10/Q>7"
+      }
+    },
+    {
+      "object": "燃煤锅炉（III类烟煤）",
+      "attribute": "设计热效率",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 82,
+        "strictness": "不应",
+        "unit": "%",
+        "condition": "D≤20/Q≤14"
+      }
+    },
+    {
+      "object": "燃煤锅炉（III类烟煤）",
+      "attribute": "设计热效率",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 84,
+        "strictness": "不应",
+        "unit": "%",
+        "condition": "D>20/Q>14"
+      }
+    },
+    {
+      "object": "流化床燃烧锅炉（III类烟煤）",
+      "attribute": "设计热效率",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 88,
+        "strictness": "不应",
+        "unit": "%"
+      }
+    },
+    {
+      "object": "室燃（煤粉）锅炉产品（III类烟煤）",
+      "attribute": "设计热效率",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 88,
+        "strictness": "不应",
+        "unit": "%"
+      }
+    }
+  ],
+  "3.2.6": [
+    {
+      "object": "户式燃气供暖热水炉",
+      "attribute": "热效率值η1",
+      "constraint": {
+        "operator": "≥",
+        "value": 89,
+        "strictness": "应",
+        "unit": "%",
+        "condition": "额定热负荷和部分热负荷（供暖状态为30%的额定热负荷）下两个热效率值中的较大值"
+      }
+    },
+    {
+      "object": "户式燃气供暖热水炉",
+      "attribute": "热效率值η2",
+      "constraint": {
+        "operator": "≥",
+        "value": 85,
+        "strictness": "应",
+        "unit": "%",
+        "condition": "额定热负荷和部分热负荷（供暖状态为30%的额定热负荷）下两个热效率值中的较小值"
+      }
+    }
+  ],
+  "3.2.7": [
+    {
+      "object": "民用建筑",
+      "attribute": "采用蒸汽锅炉作为热源",
+      "constraint": {
+        "operator": "不应",
+        "value": "采用",
+        "strictness": "不应",
+        "unit": null,
+        "condition": "除下列情况外"
+      }
+    },
+    {
+      "object": "民用建筑",
+      "attribute": "采用蒸汽锅炉作为热源",
+      "constraint": {
+        "operator": "应",
+        "value": "采用",
+        "strictness": "应",
+        "unit": null,
+        "condition": "当蒸汽热负荷用于厨房、洗衣、高温消毒以及工艺性湿度控制等必须采用蒸汽的热负荷时"
+      }
+    },
+    {
+      "object": "蒸汽热负荷",
+      "attribute": "在总热负荷中的比例",
+      "constraint": {
+        "operator": ">",
+        "value": 70,
+        "strictness": "应",
+        "unit": "%",
+        "condition": "且总热负荷不大于1.4MW"
+      }
+    },
+    {
+      "object": "总热负荷",
+      "attribute": "数值",
+      "constraint": {
+        "operator": "<=",
+        "value": 1.4,
+        "strictness": "应",
+        "unit": "MW",
+        "condition": "当蒸汽热负荷在总热负荷中的比例大于70%时"
+      }
+    }
+  ],
+  "3.2.8": [
+    {
+      "object": "电动压缩式冷水机组的总装机容量",
+      "attribute": "总装机容量的选定",
+      "constraint": {
+        "operator": "应",
+        "value": "按本规范第3.2.1条的规定计算的空调冷负荷值直接选定",
+        "strictness": "应",
+        "condition": "不得另作附加"
+      }
+    },
+    {
+      "object": "电动压缩式冷水机组的总装机容量",
+      "attribute": "总装机容量与计算冷负荷的比值",
+      "constraint": {
+        "operator": "不得大于",
+        "value": 1.1,
+        "strictness": "不应",
+        "condition": "设计条件下，当机组的规格不符合计算冷负荷的要求时"
+      }
+    }
+  ],
+  "3.2.9": [
+    {
+      "object": "定频水冷机组及风冷或蒸发冷却机组",
+      "attribute": "性能系数（COP）",
+      "constraint": {
+        "operator": "不应低于",
+        "value": "表3.2.9-1",
+        "strictness": "不应",
+        "unit": "W/W",
+        "condition": "名义制冷工况和规定条件下"
+      }
+    },
+    {
+      "object": "变频水冷机组及风冷或蒸发冷却机组",
+      "attribute": "性能系数（COP）",
+      "constraint": {
+        "operator": "不应低于",
+        "value": "表3.2.9-2",
+        "strictness": "不应",
+        "unit": "W/W",
+        "condition": "名义制冷工况和规定条件下"
+      }
+    },
+    {
+      "object": "水冷活塞式/涡旋式机组",
+      "attribute": "性能系数（COP）",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 4.3,
+        "strictness": "不应",
+        "unit": "W/W",
+        "condition": "CC≤528kW且位于严寒A、B区"
+      }
+    },
+    {
+      "object": "水冷活塞式/涡旋式机组",
+      "attribute": "性能系数（COP）",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 5.3,
+        "strictness": "不应",
+        "unit": "W/W",
+        "condition": "CC≤528kW且位于夏热冬冷/夏热冬暖地区"
+      }
+    },
+    {
+      "object": "水冷离心式机组",
+      "attribute": "性能系数（COP）",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 6.3,
+        "strictness": "不应",
+        "unit": "W/W",
+        "condition": "CC>2110kW且位于夏热冬暖地区"
+      }
+    },
+    {
+      "object": "风冷或蒸发冷却活塞式/涡旋式机组",
+      "attribute": "性能系数（COP）",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 2.8,
+        "strictness": "不应",
+        "unit": "W/W",
+        "condition": "CC≤50kW且位于严寒A、B区"
+      }
+    },
+    {
+      "object": "风冷或蒸发冷却螺杆式机组",
+      "attribute": "性能系数（COP）",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 2.9,
+        "strictness": "不应",
+        "unit": "W/W",
+        "condition": "CC≤50kW且位于严寒A、B区"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "中国主要气候分区",
+        "strictness": "应",
+        "condition": "冷水（热泵）机组性能系数要求"
+      }
+    }
+  ],
+  "3.2.10": [
+    {
+      "object": "电机驱动的蒸汽压缩循环冷水（热泵）机组",
+      "attribute": "综合部分负荷性能系数（IPLV）",
+      "constraint": {
+        "operator": "应",
+        "value": "1.2%×A + 32.8%×B + 39.7%×C + 26.3%×D",
+        "strictness": "应",
+        "unit": "W/W",
+        "condition": "按公式(3.2.10)计算"
+      }
+    },
+    {
+      "object": "性能系数A",
+      "attribute": "适用条件",
+      "constraint": {
+        "operator": "应",
+        "value": "100%负荷",
+        "strictness": "应",
+        "condition": "冷却水进水温度30°C/冷凝器进气干球温度35°C"
+      }
+    },
+    {
+      "object": "性能系数B",
+      "attribute": "适用条件",
+      "constraint": {
+        "operator": "应",
+        "value": "75%负荷",
+        "strictness": "应",
+        "condition": "冷却水进水温度26°C/冷凝器进气干球温度31.5°C"
+      }
+    },
+    {
+      "object": "性能系数C",
+      "attribute": "适用条件",
+      "constraint": {
+        "operator": "应",
+        "value": "50%负荷",
+        "strictness": "应",
+        "condition": "冷却水进水温度23°C/冷凝器进气干球温度28°C"
+      }
+    },
+    {
+      "object": "性能系数D",
+      "attribute": "适用条件",
+      "constraint": {
+        "operator": "应",
+        "value": "25%负荷",
+        "strictness": "应",
+        "condition": "冷却水进水温度19°C/冷凝器进气干球温度24.5°C"
+      }
+    }
+  ],
+  "3.2.11": [
+    {
+      "object": "综合部分负荷性能系数（IPLV）",
+      "attribute": "计算方法",
+      "constraint": {
+        "operator": "应符合",
+        "value": "本规范第3.2.10条",
+        "strictness": "应",
+        "condition": "当采用电机驱动的蒸汽压缩循环冷水（热泵）机组时"
+      }
+    },
+    {
+      "object": "定频水冷机组及风冷或蒸发冷却机组",
+      "attribute": "综合部分负荷性能系数（IPLV）",
+      "constraint": {
+        "operator": "不应低于",
+        "value": "表3.2.11-1",
+        "strictness": "不应",
+        "condition": "当采用电机驱动的蒸汽压缩循环冷水（热泵）机组时"
+      }
+    },
+    {
+      "object": "变频水冷机组及风冷或蒸发冷却机组",
+      "attribute": "综合部分负荷性能系数（IPLV）",
+      "constraint": {
+        "operator": "不应低于",
+        "value": "表3.2.11-2",
+        "strictness": "不应",
+        "condition": "当采用电机驱动的蒸汽压缩循环冷水（热泵）机组时"
+      }
+    },
+    {
+      "object": "水冷活塞式涡旋式机组",
+      "attribute": "综合部分负荷性能系数（IPLV）",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 5.0,
+        "strictness": "不应",
+        "unit": "无量纲",
+        "condition": "名义制冷量CC≤528kW且位于严寒A、B区"
+      }
+    },
+    {
+      "object": "水冷活塞式涡旋式机组",
+      "attribute": "综合部分负荷性能系数（IPLV）",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 5.05,
+        "strictness": "不应",
+        "unit": "无量纲",
+        "condition": "名义制冷量CC≤528kW且位于夏热冬冷地区"
+      }
+    },
+    {
+      "object": "水冷活塞式涡旋式机组",
+      "attribute": "综合部分负荷性能系数（IPLV）",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 5.25,
+        "strictness": "不应",
+        "unit": "无量纲",
+        "condition": "名义制冷量CC≤528kW且位于夏热冬暖地区"
+      }
+    },
+    {
+      "object": "水冷螺杆式机组",
+      "attribute": "综合部分负荷性能系数（IPLV）",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 5.35,
+        "strictness": "不应",
+        "unit": "无量纲",
+        "condition": "名义制冷量CC≤528kW且位于严寒A、B区"
+      }
+    },
+    {
+      "object": "水冷螺杆式机组",
+      "attribute": "综合部分负荷性能系数（IPLV）",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 5.75,
+        "strictness": "不应",
+        "unit": "无量纲",
+        "condition": "528<CC≤1163kW且位于严寒A、B区"
+      }
+    },
+    {
+      "object": "水冷离心式机组",
+      "attribute": "综合部分负荷性能系数（IPLV）",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 5.95,
+        "strictness": "不应",
+        "unit": "无量纲",
+        "condition": "CC>2110kW且位于严寒C区"
+      }
+    },
+    {
+      "object": "风冷或蒸发冷却活塞式/涡旋式机组",
+      "attribute": "综合部分负荷性能系数（IPLV）",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 3.1,
+        "strictness": "不应",
+        "unit": "无量纲",
+        "condition": "名义制冷量CC≤50kW且位于严寒A、B区"
+      }
+    },
+    {
+      "object": "变频水冷活塞式/涡旋式机组",
+      "attribute": "综合部分负荷性能系数（IPLV）",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 5.64,
+        "strictness": "不应",
+        "unit": "无量纲",
+        "condition": "名义制冷量CC≤528kW且位于严寒A、B区"
+      }
+    },
+    {
+      "object": "变频水冷螺杆式机组",
+      "attribute": "综合部分负荷性能系数（IPLV）",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 6.5,
+        "strictness": "不应",
+        "unit": "无量纲",
+        "condition": "CC>50kW且位于夏热冬冷地区"
+      }
+    },
+    {
+      "object": "变频风冷或蒸发冷却螺杆式机组",
+      "attribute": "综合部分负荷性能系数（IPLV）",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 3.6,
+        "strictness": "不应",
+        "unit": "无量纲",
+        "condition": "CC>50kW且位于夏热冬冷地区"
+      }
+    }
+  ],
+  "3.2.12": [],
+  "3.2.13": [],
+  "3.2.14": [
+    {
+      "object": "房间空气调节器",
+      "attribute": "全年性能系数（APF）",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 4.0,
+        "strictness": "不应",
+        "unit": "kW",
+        "condition": "除严寒地区外，额定制冷量CC≤4.5"
+      }
+    },
+    {
+      "object": "房间空气调节器",
+      "attribute": "制冷季节能效比（SEER）",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 5.0,
+        "strictness": "不应",
+        "unit": "kW",
+        "condition": "除严寒地区外，额定制冷量CC≤4.5"
+      }
+    },
+    {
+      "object": "房间空气调节器",
+      "attribute": "全年性能系数（APF）",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 3.5,
+        "strictness": "不应",
+        "unit": "kW",
+        "condition": "除严寒地区外，4.5<CC≤7.1"
+      }
+    },
+    {
+      "object": "房间空气调节器",
+      "attribute": "制冷季节能效比（SEER）",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 4.4,
+        "strictness": "不应",
+        "unit": "kW",
+        "condition": "除严寒地区外，4.5<CC≤7.1"
+      }
+    },
+    {
+      "object": "房间空气调节器",
+      "attribute": "全年性能系数（APF）",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 3.3,
+        "strictness": "不应",
+        "unit": "kW",
+        "condition": "除严寒地区外，7.1<CC≤14.0"
+      }
+    },
+    {
+      "object": "房间空气调节器",
+      "attribute": "制冷季节能效比（SEER）",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 4.0,
+        "strictness": "不应",
+        "unit": "kW",
+        "condition": "除严寒地区外，7.1<CC≤14.0"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "除严寒地区外的房间空气调节器能效要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.2.15": [
+    {
+      "object": "直燃型溴化锂吸收式冷（温）水机组",
+      "attribute": "制冷性能系数",
+      "constraint": {
+        "operator": "≥",
+        "value": 1.2,
+        "strictness": "应",
+        "unit": "W/W",
+        "condition": "冷(温)水进/出口温度12/7℃且冷却水进/出口温度30/35℃"
+      }
+    },
+    {
+      "object": "直燃型溴化锂吸收式冷（温）水机组",
+      "attribute": "供热性能系数",
+      "constraint": {
+        "operator": "≥",
+        "value": 0.9,
+        "strictness": "应",
+        "unit": "W/W",
+        "condition": "冷(温)水出口温度60℃"
+      }
+    },
+    {
+      "object": "直燃型溴化锂吸收式冷（温）水机组",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "符合表3.2.15规定",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.2.16": [
+    {
+      "object": "风机",
+      "attribute": "效率",
+      "constraint": {
+        "operator": "不应低于",
+        "value": "2级",
+        "strictness": "不应",
+        "unit": null,
+        "condition": "选型时"
+      }
+    },
+    {
+      "object": "循环水泵",
+      "attribute": "效率",
+      "constraint": {
+        "operator": "不应低于",
+        "value": "节能评价值",
+        "strictness": "不应",
+        "unit": null,
+        "condition": "选型时"
+      }
+    }
+  ],
+  "3.2.17": [
+    {
+      "object": "全空气空调系统",
+      "attribute": "同时加热和冷却过程",
+      "constraint": {
+        "operator": "不应",
+        "value": "存在",
+        "strictness": "不应",
+        "condition": "温湿度波动范围要求严格的空调区除外"
+      }
+    }
+  ],
+  "3.2.18": [
+    {
+      "object": "直接与室外空气接触的楼板或与不供暖供冷房间相邻的地板",
+      "attribute": "绝热层设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "设置绝热层",
+        "strictness": "必须",
+        "condition": "作为供暖供冷辐射地面时"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "符合",
+        "value": "直接与室外空气接触的楼板或与不供暖供冷房间相邻的地板作为供暖供冷辐射地面时的绝热层设置要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.2.19": [
+    {
+      "object": "空调系统",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 40000,
+        "strictness": "应",
+        "unit": "m³/h",
+        "condition": "严寒和寒冷地区且排风不含毒有害高污染成分"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "集中新风空调系统",
+        "strictness": "应",
+        "condition": "严寒和寒冷地区"
+      }
+    }
+  ],
+  "3.2.20": [
+    {
+      "object": "集中供热（冷）的室外管网",
+      "attribute": "水力平衡计算",
+      "constraint": {
+        "operator": "应",
+        "value": "进行",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "热力站和建筑物热力入口处",
+      "attribute": "设置水力平衡或流量调节装置",
+      "constraint": {
+        "operator": "应",
+        "value": "设置",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.2.21": [
+    {
+      "object": "锅炉房和换热机房",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "供热量自动控制装置",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.2.22": [
+    {
+      "object": "间接供热系统二次侧循环水泵",
+      "attribute": "控制方式",
+      "constraint": {
+        "operator": "应",
+        "value": "调速控制方式",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.2.23": [
+    {
+      "object": "冷源系统",
+      "attribute": "台数控制",
+      "constraint": {
+        "operator": "应设置",
+        "value": "台数控制",
+        "strictness": "应",
+        "condition": "采用多台冷水机组和水泵时"
+      }
+    },
+    {
+      "object": "多级泵系统",
+      "attribute": "负荷侧各级泵控制方式",
+      "constraint": {
+        "operator": "应采用",
+        "value": "变频调速控制",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "变风量全空气空调系统",
+      "attribute": "风机转速调节方式",
+      "constraint": {
+        "operator": "应采用",
+        "value": "变频自动调节",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "大型公共建筑空调系统",
+      "attribute": "新风量调节措施",
+      "constraint": {
+        "operator": "应设置",
+        "value": "按需求调节",
+        "strictness": "应",
+        "condition": "大型公共建筑"
+      }
+    }
+  ],
+  "3.2.24": [
+    {
+      "object": "供暖空调系统",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "自动室温调控装置",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.2.25": [
+    {
+      "object": "锅炉房和换热机房供暖总管",
+      "attribute": "设置热量计量装置",
+      "constraint": {
+        "operator": "应",
+        "value": "计量总供热量的热量计量装置",
+        "strictness": "应",
+        "unit": null
+      }
+    },
+    {
+      "object": "建筑物热力入口处",
+      "attribute": "设置热量表",
+      "constraint": {
+        "operator": "必须",
+        "value": "作为该建筑物供热量结算点的热量表",
+        "strictness": "必须",
+        "unit": null
+      }
+    },
+    {
+      "object": "居住建筑室内供暖系统",
+      "attribute": "设置热量调控和分配装置",
+      "constraint": {
+        "operator": "应",
+        "value": "热量调控和分配装置",
+        "strictness": "应",
+        "unit": null,
+        "condition": "根据设备形式和使用条件"
+      }
+    },
+    {
+      "object": "用于热量结算的热量计量",
+      "attribute": "设备类型",
+      "constraint": {
+        "operator": "必须采用",
+        "value": "热量表",
+        "strictness": "必须",
+        "unit": null
+      }
+    }
+  ],
+  "3.2.26": [
+    {
+      "object": "锅炉房、换热机房和制冷机房",
+      "attribute": "燃料消耗量的计量要求",
+      "constraint": {
+        "operator": "应",
+        "value": "进行计量",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "锅炉房、换热机房和制冷机房",
+      "attribute": "供热系统总供热量的计量要求",
+      "constraint": {
+        "operator": "应",
+        "value": "进行计量",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "锅炉房、换热机房和制冷机房",
+      "attribute": "制冷机（热泵）耗电量及系统总耗电量的计量要求",
+      "constraint": {
+        "operator": "应",
+        "value": "进行计量",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "锅炉房、换热机房和制冷机房",
+      "attribute": "制冷系统总供冷量的计量要求",
+      "constraint": {
+        "operator": "应",
+        "value": "进行计量",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "锅炉房、换热机房和制冷机房",
+      "attribute": "补水量的计量要求",
+      "constraint": {
+        "operator": "应",
+        "value": "进行计量",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.3.1": [
+    {
+      "object": "电力变压器",
+      "attribute": "能效水平",
+      "constraint": {
+        "operator": "高于",
+        "value": "能效限定值或能效等级3级",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "电动机",
+      "attribute": "能效水平",
+      "constraint": {
+        "operator": "高于",
+        "value": "能效限定值或能效等级3级",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "交流接触器",
+      "attribute": "能效水平",
+      "constraint": {
+        "operator": "高于",
+        "value": "能效限定值或能效等级3级",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "照明产品",
+      "attribute": "能效水平",
+      "constraint": {
+        "operator": "高于",
+        "value": "能效限定值或能效等级3级",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.3.2": [
+    {
+      "object": "建筑供配电系统设计",
+      "attribute": "负荷计算",
+      "constraint": {
+        "operator": "应",
+        "value": "进行",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "功率因数",
+      "attribute": "达到供电主管部门要求",
+      "constraint": {
+        "operator": "未达到时应采取",
+        "value": "无功补偿措施",
+        "strictness": "应",
+        "condition": "当功率因数未达到供电主管部门要求时"
+      }
+    }
+  ],
+  "3.3.3": [
+    {
+      "object": "变压器",
+      "attribute": "退出运行的措施",
+      "constraint": {
+        "operator": "应具有",
+        "value": "退出运行的措施",
+        "strictness": "应",
+        "condition": "季节性负荷、工艺负荷卸载时"
+      }
+    }
+  ],
+  "3.3.4": [
+    {
+      "object": "水泵、风机、电热设备",
+      "attribute": "节能自动控制措施",
+      "constraint": {
+        "operator": "采取",
+        "value": "节能自动控制措施",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.3.5": [
+    {
+      "object": "甲类公共建筑",
+      "attribute": "电能计量设置",
+      "constraint": {
+        "operator": "应",
+        "value": "按功能区域设置",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "符合",
+        "value": "甲类公共建筑电能计量设置要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.3.6": [
+    {
+      "object": "公共建筑",
+      "attribute": "设置建筑设备监控系统",
+      "constraint": {
+        "operator": "应",
+        "value": "设置建筑设备监控系统",
+        "strictness": "应",
+        "condition": "建筑面积不低于20000m²且采用集中空调"
+      }
+    }
+  ],
+  "3.3.7": [],
+  "3.3.8": [
+    {
+      "object": "走廊、楼梯间、门厅、电梯厅及停车库",
+      "attribute": "照明节能控制",
+      "constraint": {
+        "operator": "应",
+        "value": "根据照明需求进行节能控制",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "大型公共建筑的公用照明区域",
+      "attribute": "节能控制措施",
+      "constraint": {
+        "operator": "应采取",
+        "value": [
+          "分区",
+          "分组",
+          "调节照度"
+        ],
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.3.9": [
+    {
+      "object": "有天然采光的场所",
+      "attribute": "照明节能控制措施",
+      "constraint": {
+        "operator": "应",
+        "value": [
+          "分区",
+          "分组",
+          "按照度",
+          "按时段调节"
+        ],
+        "strictness": "应",
+        "condition": "根据采光状况和建筑使用条件"
+      }
+    }
+  ],
+  "3.3.10": [
+    {
+      "object": "旅馆的每间（套）客房",
+      "attribute": "总电源节能控制措施",
+      "constraint": {
+        "operator": "应",
+        "value": "设置",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.3.11": [
+    {
+      "object": "建筑景观照明",
+      "attribute": "控制模式",
+      "constraint": {
+        "operator": "应设置",
+        "value": [
+          "平时",
+          "一般节日",
+          "重大节日"
+        ],
+        "strictness": "应",
+        "unit": "",
+        "condition": ""
+      }
+    }
+  ],
+  "3.4.1": [
+    {
+      "object": "集中生活热水供应系统热源",
+      "attribute": "热源类型",
+      "constraint": {
+        "operator": "不应采用",
+        "value": "燃气或燃油锅炉制备蒸汽",
+        "strictness": "不应",
+        "unit": null,
+        "condition": "除有其他用蒸汽要求外"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "符合本条文规定",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "集中生活热水供应系统热源",
+      "attribute": "热源类型",
+      "constraint": {
+        "operator": "应采用",
+        "value": "市政供电直接加热",
+        "strictness": "应",
+        "unit": null,
+        "condition": "生活热水最高日总用水量不大于5m³（按60℃计）或人均最高日用水定额不大于10L的公共建筑"
+      }
+    },
+    {
+      "object": "集中生活热水供应系统热源",
+      "attribute": "热源类型",
+      "constraint": {
+        "operator": "应采用",
+        "value": "市政供电直接加热",
+        "strictness": "应",
+        "unit": null,
+        "condition": "无集中供热热源和燃气源且受环保/消防限制，且无条件采用可再生能源的建筑"
+      }
+    },
+    {
+      "object": "集中生活热水供应系统热源",
+      "attribute": "热源类型",
+      "constraint": {
+        "operator": "应采用",
+        "value": "市政供电直接加热",
+        "strictness": "应",
+        "unit": null,
+        "condition": "利用蓄热式电热设备在夜间低谷电进行加热或蓄热，且不在用电高峰和平段时间启用的建筑"
+      }
+    },
+    {
+      "object": "集中生活热水供应系统热源",
+      "attribute": "热源类型",
+      "constraint": {
+        "operator": "应采用",
+        "value": "市政供电直接加热",
+        "strictness": "应",
+        "unit": null,
+        "condition": "电力供应充足且当地电力政策鼓励建筑用电直接加热做生活热水热源时"
+      }
+    }
+  ],
+  "3.4.2": [
+    {
+      "object": "燃气或燃油锅炉",
+      "attribute": "热效率",
+      "constraint": {
+        "operator": "符合",
+        "value": "本规范第3.2.5条",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "户式燃气热水器或供暖热水炉(热水)",
+      "attribute": "热效率值(η1)",
+      "constraint": {
+        "operator": "≥",
+        "value": 89,
+        "strictness": "应",
+        "unit": "%"
+      }
+    },
+    {
+      "object": "户式燃气热水器或供暖热水炉(热水)",
+      "attribute": "热效率值(η2)",
+      "constraint": {
+        "operator": "≥",
+        "value": 85,
+        "strictness": "应",
+        "unit": "%"
+      }
+    }
+  ],
+  "3.4.3": [
+    {
+      "object": "空气源热泵热水机组",
+      "attribute": "性能系数（COP）",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 4.4,
+        "strictness": "不应",
+        "unit": "W/W",
+        "condition": "制热量H<10kW且为一次加热式、循环加热式普通型"
+      }
+    },
+    {
+      "object": "空气源热泵热水机组",
+      "attribute": "性能系数（COP）",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 3.6,
+        "strictness": "不应",
+        "unit": "W/W",
+        "condition": "制热量H<10kW且为一次加热式、循环加热式低温型"
+      }
+    },
+    {
+      "object": "空气源热泵热水机组",
+      "attribute": "性能系数（COP）",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 4.4,
+        "strictness": "不应",
+        "unit": "W/W",
+        "condition": "制热量H<10kW且为静态加热式普通型"
+      }
+    },
+    {
+      "object": "循环加热式热泵热水机",
+      "attribute": "性能系数（COP）",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 4.4,
+        "strictness": "不应",
+        "unit": "W/W",
+        "condition": "不提供水泵且为普通型"
+      }
+    },
+    {
+      "object": "循环加热式热泵热水机",
+      "attribute": "性能系数（COP）",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 3.7,
+        "strictness": "不应",
+        "unit": "W/W",
+        "condition": "不提供水泵且为低温型"
+      }
+    },
+    {
+      "object": "循环加热式热泵热水机",
+      "attribute": "性能系数（COP）",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 4.3,
+        "strictness": "不应",
+        "unit": "W/W",
+        "condition": "提供水泵且为普通型"
+      }
+    },
+    {
+      "object": "循环加热式热泵热水机",
+      "attribute": "性能系数（COP）",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 3.6,
+        "strictness": "不应",
+        "unit": "W/W",
+        "condition": "提供水泵且为低温型"
+      }
+    },
+    {
+      "object": "空气源热泵热水机组",
+      "attribute": "保证水质",
+      "constraint": {
+        "operator": "应",
+        "value": "有效措施",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "户式电热水器",
+      "attribute": "24h固有能耗系数",
+      "constraint": {
+        "operator": "≤",
+        "value": 0.7,
+        "strictness": "应",
+        "unit": "无量纲"
+      }
+    },
+    {
+      "object": "户式电热水器",
+      "attribute": "热水输出率",
+      "constraint": {
+        "operator": "≥",
+        "value": 60,
+        "strictness": "应",
+        "unit": "%"
+      }
+    }
+  ],
+  "3.4.5": [
+    {
+      "object": "给水泵",
+      "attribute": "效率",
+      "constraint": {
+        "operator": "不应低于",
+        "value": "现行国家标准《清水离心泵能效限定值及节能评价值》GB19762规定的节能评价值",
+        "strictness": "不应",
+        "unit": "%",
+        "condition": "设计选型时"
+      }
+    }
+  ],
+  "3.4.6": [
+    {
+      "object": "家用燃气灶具",
+      "attribute": "能效限定值",
+      "constraint": {
+        "operator": "应符合",
+        "value": "表3.4.6",
+        "strictness": "应",
+        "condition": "单个燃烧器额定热负荷≤5.23kW"
+      }
+    },
+    {
+      "object": "大气式灶-台式",
+      "attribute": "热效率η(%)",
+      "constraint": {
+        "operator": "≥",
+        "value": 62,
+        "strictness": "应",
+        "unit": "%"
+      }
+    },
+    {
+      "object": "大气式灶-嵌入式",
+      "attribute": "热效率η(%)",
+      "constraint": {
+        "operator": "≥",
+        "value": 59,
+        "strictness": "应",
+        "unit": "%"
+      }
+    },
+    {
+      "object": "大气式灶-集成灶",
+      "attribute": "热效率η(%)",
+      "constraint": {
+        "operator": "≥",
+        "value": 56,
+        "strictness": "应",
+        "unit": "%"
+      }
+    },
+    {
+      "object": "红外线灶-台式",
+      "attribute": "热效率η(%)",
+      "constraint": {
+        "operator": "≥",
+        "value": 64,
+        "strictness": "应",
+        "unit": "%"
+      }
+    },
+    {
+      "object": "红外线灶-嵌入式",
+      "attribute": "热效率η(%)",
+      "constraint": {
+        "operator": "≥",
+        "value": 61,
+        "strictness": "应",
+        "unit": "%"
+      }
+    },
+    {
+      "object": "红外线灶-集成灶",
+      "attribute": "热效率η(%)",
+      "constraint": {
+        "operator": "≥",
+        "value": 58,
+        "strictness": "应",
+        "unit": "%"
+      }
+    }
+  ],
+  "4.1.1": [
+    {
+      "object": "民用建筑改造",
+      "attribute": "节能改造实施要求",
+      "constraint": {
+        "operator": "应",
+        "value": "同期进行建筑节能改造",
+        "strictness": "应",
+        "condition": "涉及节能要求时"
+      }
+    }
+  ],
+  "4.1.2": [
+    {
+      "object": "节能改造",
+      "attribute": "安全性能评估的设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "进行安全性能评估",
+        "strictness": "应",
+        "condition": "涉及抗震、结构、防火等安全时"
+      }
+    }
+  ],
+  "4.1.3": [
+    {
+      "object": "既有建筑节能改造",
+      "attribute": "实施步骤",
+      "constraint": {
+        "operator": "应",
+        "value": "先进行节能诊断",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "既有建筑节能改造",
+      "attribute": "制定方案的依据",
+      "constraint": {
+        "operator": "根据",
+        "value": "节能诊断结果",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "节能改造方案",
+      "attribute": "内容要求",
+      "constraint": {
+        "operator": "应明确",
+        "value": "节能指标及其检测与验收的方法",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.1.4": [
+    {
+      "object": "既有建筑节能改造设计",
+      "attribute": "能量计量装置的设置",
+      "constraint": {
+        "operator": "应",
+        "value": "设置能量计量装置",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "既有建筑节能改造设计",
+      "attribute": "节能验收要求",
+      "constraint": {
+        "operator": "应",
+        "value": "满足节能验收的要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.2.1": [
+    {
+      "object": "外墙、屋面",
+      "attribute": "节能诊断内容",
+      "constraint": {
+        "operator": "应包括",
+        "value": "传热系数、热工缺陷及热桥部位内表面温度",
+        "strictness": "应",
+        "condition": "严寒和寒冷地区"
+      }
+    },
+    {
+      "object": "外墙、屋面",
+      "attribute": "节能诊断内容",
+      "constraint": {
+        "operator": "应包括",
+        "value": "隔热性能",
+        "strictness": "应",
+        "condition": "夏热冬冷和夏热冬暖地区"
+      }
+    }
+  ],
+  "4.2.2": [
+    {
+      "object": "建筑外窗、透光幕墙",
+      "attribute": "节能诊断内容",
+      "constraint": {
+        "operator": "应包括",
+        "value": "传热系数",
+        "strictness": "应",
+        "condition": "严寒和寒冷地区"
+      }
+    },
+    {
+      "object": "建筑外窗、透光幕墙",
+      "attribute": "节能诊断内容",
+      "constraint": {
+        "operator": "应包括",
+        "value": "气密性",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑外窗、透光幕墙",
+      "attribute": "节能诊断内容",
+      "constraint": {
+        "operator": "应包括",
+        "value": "太阳得热系数",
+        "strictness": "应",
+        "condition": "除北向外"
+      }
+    }
+  ],
+  "4.2.3": [
+    {
+      "object": "基墙墙面",
+      "attribute": "性能",
+      "constraint": {
+        "operator": "应",
+        "value": "满足保温系统的要求",
+        "strictness": "应",
+        "condition": "外墙采用可粘结工艺的外保温改造方案时"
+      }
+    }
+  ],
+  "4.2.4": [
+    {
+      "object": "原结构",
+      "attribute": "安全性",
+      "constraint": {
+        "operator": "应",
+        "value": "进行复核、验算",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "原结构",
+      "attribute": "结构安全",
+      "constraint": {
+        "operator": "当...不能满足要求时",
+        "value": "结构加固或采取其他遮阳措施",
+        "strictness": "应",
+        "condition": "结构安全不能满足要求"
+      }
+    }
+  ],
+  "4.2.5": [
+    {
+      "object": "外围护结构",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "配套进行相关的防水、防护设计",
+        "strictness": "应",
+        "condition": "节能改造时"
+      }
+    }
+  ],
+  "4.3.1": [
+    {
+      "object": "建筑设备系统节能诊断",
+      "attribute": "应包括的内容",
+      "constraint": {
+        "operator": "应",
+        "value": "能源消耗基本信息",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑设备系统节能诊断",
+      "attribute": "应包括的内容",
+      "constraint": {
+        "operator": "应",
+        "value": "主要用能系统、设备能效及室内环境参数",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.3.2": [
+    {
+      "object": "冷热源系统改造",
+      "attribute": "冷热负荷计算",
+      "constraint": {
+        "operator": "应",
+        "value": [
+          "系统原有的冷热源运行记录",
+          "围护结构改造情况"
+        ],
+        "strictness": "应",
+        "condition": "改造时"
+      }
+    },
+    {
+      "object": "冷热源系统改造",
+      "attribute": "负荷分析",
+      "constraint": {
+        "operator": "应",
+        "value": "整个制冷季、供暖季",
+        "strictness": "应",
+        "condition": "改造时"
+      }
+    }
+  ],
+  "4.3.3": [
+    {
+      "object": "冷热源改造",
+      "attribute": "满足设计要求",
+      "constraint": {
+        "operator": "应",
+        "value": "原有输配系统和空调末端系统的设计要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.3.4": [
+    {
+      "object": "集中供暖系统热源节能改造设计",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "能根据室外温度变化自动调节供热量的装置",
+        "strictness": "应",
+        "condition": "根据室外温度变化自动调节供热量"
+      }
+    }
+  ],
+  "4.3.5": [
+    {
+      "object": "供暖空调系统末端节能改造设计",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "室温调控装置",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.3.6": [
+    {
+      "object": "锅炉房、换热机房及制冷机房节能改造设计",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "设置能量计量装置",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "锅炉房、换热机房及制冷机房节能改造设计",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "符合",
+        "value": "本规范第3.2.26条的规定",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.3.7": [
+    {
+      "object": "集中供暖系统节能改造设计",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "热计量装置",
+        "strictness": "应",
+        "condition": "符合本规范第3.2.25条的规定"
+      }
+    }
+  ],
+  "4.3.8": [
+    {
+      "object": "供暖空调系统冷源、管网或末端节能改造",
+      "attribute": "校核计算",
+      "constraint": {
+        "operator": "应",
+        "value": "进行校核计算",
+        "strictness": "应",
+        "condition": "在供暖空调系统冷源、管网或末端节能改造时"
+      }
+    },
+    {
+      "object": "供暖空调系统冷源、管网或末端节能改造",
+      "attribute": "相应改造",
+      "constraint": {
+        "operator": "当不满足",
+        "value": "本规范的相关规定",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "变流量系统的水泵、风机",
+      "attribute": "设置变频措施",
+      "constraint": {
+        "operator": "应",
+        "value": "设置变频措施",
+        "strictness": "应",
+        "condition": "在变流量系统中"
+      }
+    }
+  ],
+  "4.3.9": [
+    {
+      "object": "更换后的锅炉及加热设备",
+      "attribute": "燃料供给量的自动调节",
+      "constraint": {
+        "operator": "应",
+        "value": "根据设定温度自动调节",
+        "strictness": "应",
+        "condition": "更换生活热水供应系统的锅炉及加热设备时"
+      }
+    },
+    {
+      "object": "更换后的锅炉及加热设备",
+      "attribute": "出水温度稳定性",
+      "constraint": {
+        "operator": "应",
+        "value": "稳定",
+        "strictness": "应",
+        "condition": "更换生活热水供应系统的锅炉及加热设备时"
+      }
+    }
+  ],
+  "4.3.10": [
+    {
+      "object": "照明系统节能改造设计",
+      "attribute": "设计前提",
+      "constraint": {
+        "operator": "应满足",
+        "value": "用电安全和功能要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "走廊、楼梯间、门厅、电梯厅及停车库等场所",
+      "attribute": "节能控制",
+      "constraint": {
+        "operator": "应能根据",
+        "value": "照明需求",
+        "strictness": "应",
+        "condition": "照明系统改造后"
+      }
+    }
+  ],
+  "4.3.11": [
+    {
+      "object": "建筑设备集中监测与控制系统节能改造设计",
+      "attribute": "满足节能控制要求",
+      "constraint": {
+        "operator": "应",
+        "value": "设备和系统节能控制要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑设备集中监测与控制系统",
+      "attribute": "监测参数",
+      "constraint": {
+        "operator": "应",
+        "value": [
+          "建筑能源消耗状况",
+          "室内外环境参数",
+          "设备及系统的运行参数"
+        ],
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑设备集中监测与控制系统",
+      "attribute": "功能要求",
+      "constraint": {
+        "operator": "应具备",
+        "value": [
+          "显示",
+          "查询",
+          "报警",
+          "记录"
+        ],
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "存储介质和数据库",
+      "attribute": "运行参数记录时间",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 1,
+        "unit": "年",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.1.1": [
+    {
+      "object": "可再生能源建筑应用系统设计",
+      "attribute": "统筹规划",
+      "constraint": {
+        "operator": "应",
+        "value": "当地资源与适用条件",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.1.2": [
+    {
+      "object": "可再生能源",
+      "attribute": "用能比例",
+      "constraint": {
+        "operator": "应",
+        "value": "适用条件和投资规模",
+        "strictness": "应",
+        "condition": "采用可再生能源时"
+      }
+    },
+    {
+      "object": "可再生能源",
+      "attribute": "保证率",
+      "constraint": {
+        "operator": "应",
+        "value": "适用条件和投资规模",
+        "strictness": "应",
+        "condition": "采用可再生能源时"
+      }
+    },
+    {
+      "object": "可再生能源",
+      "attribute": "系统费效比",
+      "constraint": {
+        "operator": "应",
+        "value": "适用条件和投资规模",
+        "strictness": "应",
+        "condition": "采用可再生能源时"
+      }
+    },
+    {
+      "object": "可再生能源",
+      "attribute": "适宜性分析",
+      "constraint": {
+        "operator": "应",
+        "value": "项目负荷特点和当地资源条件",
+        "strictness": "应",
+        "condition": "采用可再生能源时"
+      }
+    }
+  ],
+  "5.2.1": [
+    {
+      "object": "新建建筑",
+      "attribute": "安装要求",
+      "constraint": {
+        "operator": "应",
+        "value": "太阳能系统",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.2.2": [
+    {
+      "object": "太阳能系统",
+      "attribute": "增设或改造",
+      "constraint": {
+        "operator": "必须经过",
+        "value": "建筑结构安全复核",
+        "strictness": "应",
+        "condition": "在既有建筑上"
+      }
+    },
+    {
+      "object": "太阳能系统",
+      "attribute": "安全性要求",
+      "constraint": {
+        "operator": "满足",
+        "value": "建筑结构的安全性要求",
+        "strictness": "应",
+        "condition": "在既有建筑上增设或改造时"
+      }
+    }
+  ],
+  "5.2.3": [
+    {
+      "object": "太阳能系统",
+      "attribute": "综合利用",
+      "constraint": {
+        "operator": "应",
+        "value": "全年，并根据使用地的气候特征、实际需求和适用条件，为建筑物供电、供生活热水、供暖或（及）供冷",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.2.4": [
+    {
+      "object": "太阳能建筑一体化应用系统",
+      "attribute": "设计",
+      "constraint": {
+        "operator": "应",
+        "value": "与建筑设计同步完成",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑物上安装太阳能系统",
+      "attribute": "安装",
+      "constraint": {
+        "operator": "不应",
+        "value": "降低相邻建筑的日照标准",
+        "strictness": "不应"
+      }
+    }
+  ],
+  "5.2.5": [
+    {
+      "object": "太阳能系统与构件",
+      "attribute": "结构、电气及防火安全",
+      "constraint": {
+        "operator": "应符合",
+        "value": "要求",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "太阳能集热器或光伏电池板构成的围护结构构件",
+      "attribute": "安全性及功能性",
+      "constraint": {
+        "operator": "应满足",
+        "value": "相应围护结构构件的要求",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "安装太阳能系统的建筑",
+      "attribute": "安装和运行维护的安全防护措施",
+      "constraint": {
+        "operator": "应设置",
+        "value": "安全防护措施",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "安装太阳能系统的建筑",
+      "attribute": "防止部件坠落伤人的安全防护设施",
+      "constraint": {
+        "operator": "应设置",
+        "value": "防止太阳能集热器或光伏电池板损坏后部件坠落伤人的安全防护设施",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    }
+  ],
+  "5.2.6": [
+    {
+      "object": "太阳能热利用系统",
+      "attribute": "监测和计量参数",
+      "constraint": {
+        "operator": "应",
+        "value": "辅助热源供热量、集热系统进出口水温、集热系统循环水流量、太阳总辐照量",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "太阳能热水系统",
+      "attribute": "监测和计量参数",
+      "constraint": {
+        "operator": "应",
+        "value": "供热水温度、供热水量",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "太阳能供暖空调系统",
+      "attribute": "监测和计量参数",
+      "constraint": {
+        "operator": "应",
+        "value": "供热量及供冷量、室外温度、代表性房间室内温度",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "太阳能光伏发电系统",
+      "attribute": "监测和计量参数",
+      "constraint": {
+        "operator": "应",
+        "value": "发电量、光伏组件背板表面温度、室外温度、太阳总辐照量",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.2.7": [
+    {
+      "object": "太阳能热利用系统",
+      "attribute": "防冻措施",
+      "constraint": {
+        "operator": "应采取",
+        "value": "防冻措施",
+        "strictness": "应",
+        "condition": "根据地区气候条件、使用环境和集热系统类型"
+      }
+    },
+    {
+      "object": "太阳能热利用系统",
+      "attribute": "防结露措施",
+      "constraint": {
+        "operator": "应采取",
+        "value": "防结露措施",
+        "strictness": "应",
+        "condition": "根据地区气候条件、使用环境和集热系统类型"
+      }
+    },
+    {
+      "object": "太阳能热利用系统",
+      "attribute": "防过热措施",
+      "constraint": {
+        "operator": "应采取",
+        "value": "防过热措施",
+        "strictness": "应",
+        "condition": "根据地区气候条件、使用环境和集热系统类型"
+      }
+    },
+    {
+      "object": "太阳能热利用系统",
+      "attribute": "防热水渗漏措施",
+      "constraint": {
+        "operator": "应采取",
+        "value": "防热水渗漏措施",
+        "strictness": "应",
+        "condition": "根据地区气候条件、使用环境和集热系统类型"
+      }
+    },
+    {
+      "object": "太阳能热利用系统",
+      "attribute": "防雷措施",
+      "constraint": {
+        "operator": "应采取",
+        "value": "防雷措施",
+        "strictness": "应",
+        "condition": "根据地区气候条件、使用环境和集热系统类型"
+      }
+    },
+    {
+      "object": "太阳能热利用系统",
+      "attribute": "防雹措施",
+      "constraint": {
+        "operator": "应采取",
+        "value": "防雹措施",
+        "strictness": "应",
+        "condition": "根据地区气候条件、使用环境和集热系统类型"
+      }
+    },
+    {
+      "object": "太阳能热利用系统",
+      "attribute": "抗风措施",
+      "constraint": {
+        "operator": "应采取",
+        "value": "抗风措施",
+        "strictness": "应",
+        "condition": "根据地区气候条件、使用环境和集热系统类型"
+      }
+    },
+    {
+      "object": "太阳能热利用系统",
+      "attribute": "抗震措施",
+      "constraint": {
+        "operator": "应采取",
+        "value": "抗震措施",
+        "strictness": "应",
+        "condition": "根据地区气候条件、使用环境和集热系统类型"
+      }
+    },
+    {
+      "object": "太阳能热利用系统",
+      "attribute": "电气安全措施",
+      "constraint": {
+        "operator": "应采取",
+        "value": "保证电气安全的措施",
+        "strictness": "应",
+        "condition": "根据地区气候条件、使用环境和集热系统类型"
+      }
+    }
+  ],
+  "5.2.8": [
+    {
+      "object": "安全阀",
+      "attribute": "安装位置",
+      "constraint": {
+        "operator": "应",
+        "value": "泄压时排出的高温蒸汽和水不会危及周围人员的安全的位置",
+        "strictness": "应",
+        "condition": "安装位置需确保高温蒸汽和水排放安全"
+      }
+    },
+    {
+      "object": "安全阀",
+      "attribute": "开启压力设定",
+      "constraint": {
+        "operator": "应",
+        "value": "系统可耐受的最高工作温度对应的饱和蒸汽压力",
+        "strictness": "应",
+        "condition": "与系统最高工作温度对应的饱和蒸汽压力相一致"
+      }
+    }
+  ],
+  "5.2.9": [
+    {
+      "object": "太阳能热利用系统中的太阳能集热器",
+      "attribute": "设计使用寿命",
+      "constraint": {
+        "operator": "高于",
+        "value": "15",
+        "strictness": "应",
+        "unit": "年"
+      }
+    },
+    {
+      "object": "太阳能光伏发电系统中的光伏组件",
+      "attribute": "设计使用寿命",
+      "constraint": {
+        "operator": "高于",
+        "value": "25",
+        "strictness": "应",
+        "unit": "年"
+      }
+    },
+    {
+      "object": "多晶硅组件",
+      "attribute": "衰减率",
+      "constraint": {
+        "operator": "低于",
+        "value": "2.5%",
+        "strictness": "应",
+        "condition": "系统运行后第一年"
+      }
+    },
+    {
+      "object": "单晶硅组件",
+      "attribute": "衰减率",
+      "constraint": {
+        "operator": "低于",
+        "value": "3%",
+        "strictness": "应",
+        "condition": "系统运行后第一年"
+      }
+    },
+    {
+      "object": "薄膜电池组件",
+      "attribute": "衰减率",
+      "constraint": {
+        "operator": "低于",
+        "value": "5%",
+        "strictness": "应",
+        "condition": "系统运行后第一年"
+      }
+    },
+    {
+      "object": "多晶硅组件",
+      "attribute": "衰减率",
+      "constraint": {
+        "operator": "低于",
+        "value": "0.7%",
+        "strictness": "应",
+        "condition": "系统运行后第一年之后每年"
+      }
+    },
+    {
+      "object": "单晶硅组件",
+      "attribute": "衰减率",
+      "constraint": {
+        "operator": "低于",
+        "value": "0.7%",
+        "strictness": "应",
+        "condition": "系统运行后第一年之后每年"
+      }
+    },
+    {
+      "object": "薄膜电池组件",
+      "attribute": "衰减率",
+      "constraint": {
+        "operator": "低于",
+        "value": "0.7%",
+        "strictness": "应",
+        "condition": "系统运行后第一年之后每年"
+      }
+    }
+  ],
+  "5.2.10": [
+    {
+      "object": "太阳能热水系统",
+      "attribute": "集热效率",
+      "constraint": {
+        "operator": "≥",
+        "value": 42,
+        "strictness": "应",
+        "unit": "%"
+      }
+    },
+    {
+      "object": "太阳能供暖系统",
+      "attribute": "集热效率",
+      "constraint": {
+        "operator": "≥",
+        "value": 35,
+        "strictness": "应",
+        "unit": "%"
+      }
+    },
+    {
+      "object": "太阳能空调系统",
+      "attribute": "集热效率",
+      "constraint": {
+        "operator": "≥",
+        "value": 30,
+        "strictness": "应",
+        "unit": "%"
+      }
+    },
+    {
+      "object": "太阳能热利用系统设计",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "符合表5.2.10的规定",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.2.11": [
+    {
+      "object": "太阳能光伏发电系统",
+      "attribute": "设计要求",
+      "constraint": {
+        "operator": "应",
+        "value": "系统装机容量和年发电总量",
+        "strictness": "应",
+        "condition": "设计时"
+      }
+    }
+  ],
+  "5.2.12": [
+    {
+      "object": "太阳能光伏发电系统",
+      "attribute": "安装方式",
+      "constraint": {
+        "operator": "应根据",
+        "value": "光伏组件在设计安装条件下光伏电池最高工作温度",
+        "strictness": "应",
+        "unit": null,
+        "condition": "设计安装条件"
+      }
+    },
+    {
+      "object": "太阳能光伏发电系统",
+      "attribute": "设计基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "保证系统安全稳定运行",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    }
+  ],
+  "5.3.1": [
+    {
+      "object": "地源热泵系统方案设计",
+      "attribute": "设计前的调查和勘察",
+      "constraint": {
+        "operator": "应",
+        "value": "进行工程场地状况调查并勘察浅层或中深层地热能资源",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "浅层地埋管地源热泵系统",
+      "attribute": "应用建筑面积",
+      "constraint": {
+        "operator": ">=",
+        "value": 5000,
+        "strictness": "应",
+        "unit": "m²",
+        "condition": "当应用建筑面积大于或等于5000m²时"
+      }
+    }
+  ],
+  "5.3.2": [
+    {
+      "object": "浅层地埋管换热系统设计",
+      "attribute": "计算周期",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 1,
+        "strictness": "不应",
+        "unit": "年"
+      }
+    },
+    {
+      "object": "建筑面积50000m²以上大规模地埋管地源热泵系统",
+      "attribute": "地源侧热平衡计算周期",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 10,
+        "strictness": "不应",
+        "unit": "年",
+        "condition": "建筑面积≥50000m²"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "进行全年动态负荷及吸、排热量计算",
+        "strictness": "应",
+        "condition": "针对浅层地埋管换热系统设计"
+      }
+    }
+  ],
+  "5.3.3": [
+    {
+      "object": "地源热泵机组",
+      "attribute": "能效",
+      "constraint": {
+        "operator": "不应低于",
+        "value": "现行国家标准《水（地）源热泵机组能效限定值及能效等级》GB30721规定的节能评价值",
+        "strictness": "不应",
+        "unit": null,
+        "condition": "执行现行国家标准GB30721"
+      }
+    }
+  ],
+  "5.3.4": [
+    {
+      "object": "地下水换热系统",
+      "attribute": "设计依据",
+      "constraint": {
+        "operator": "应",
+        "value": "水文地质勘察资料",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "地下水换热系统",
+      "attribute": "回灌措施",
+      "constraint": {
+        "operator": "必须采取",
+        "value": "可靠回灌措施",
+        "strictness": "必须",
+        "condition": "确保置换冷量或热量后的地下水全部回灌到同一含水层"
+      }
+    },
+    {
+      "object": "地下水换热系统",
+      "attribute": "地下水资源影响",
+      "constraint": {
+        "operator": "不得",
+        "value": "浪费及污染",
+        "strictness": "不得"
+      }
+    }
+  ],
+  "5.3.5": [
+    {
+      "object": "江河湖水源地源热泵系统",
+      "attribute": "评价",
+      "constraint": {
+        "operator": "应",
+        "value": [
+          "地表水体资源",
+          "水体环境"
+        ],
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.3.6": [
+    {
+      "object": "设备及管道",
+      "attribute": "耐腐蚀性",
+      "constraint": {
+        "operator": "应",
+        "value": "具有耐海水腐蚀性",
+        "strictness": "应",
+        "condition": "与海水接触的海水源地源热泵系统"
+      }
+    },
+    {
+      "object": "设备及管道",
+      "attribute": "防止海洋生物附着措施",
+      "constraint": {
+        "operator": "应采取",
+        "value": "防止海洋生物附着的措施",
+        "strictness": "应",
+        "condition": "与海水接触的海水源地源热泵系统"
+      }
+    }
+  ],
+  "5.3.7": [
+    {
+      "object": "地埋管",
+      "attribute": "防冻措施",
+      "constraint": {
+        "operator": "应",
+        "value": "防冻措施",
+        "strictness": "应",
+        "condition": "冬季有冻结可能的地区"
+      }
+    },
+    {
+      "object": "闭式地表水换热系统",
+      "attribute": "防冻措施",
+      "constraint": {
+        "operator": "应",
+        "value": "防冻措施",
+        "strictness": "应",
+        "condition": "冬季有冻结可能的地区"
+      }
+    },
+    {
+      "object": "海水换热系统",
+      "attribute": "防冻措施",
+      "constraint": {
+        "operator": "应",
+        "value": "防冻措施",
+        "strictness": "应",
+        "condition": "冬季有冻结可能的地区"
+      }
+    }
+  ],
+  "5.3.8": [
+    {
+      "object": "地源热泵系统监测与控制工程",
+      "attribute": "监测要求",
+      "constraint": {
+        "operator": "应",
+        "value": "代表性房间室内温度、系统地源侧与用户侧进出水温度和流量、热泵系统耗电量、地下环境参数",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "符合",
+        "value": "5.4 空气源热泵系统",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.4.1": [
+    {
+      "object": "空气源热泵机组",
+      "attribute": "有效制热量",
+      "constraint": {
+        "operator": "应根据",
+        "value": "室外温、湿度及结、除霜工况",
+        "strictness": "应",
+        "condition": "制热性能修正"
+      }
+    },
+    {
+      "object": "空气源多联式热泵机组",
+      "attribute": "连接管长和高差",
+      "constraint": {
+        "operator": "应根据",
+        "value": "室内、外机组之间的连接管长和高差",
+        "strictness": "应",
+        "condition": "采用空气源多联式热泵机组时"
+      }
+    }
+  ],
+  "5.4.2": [
+    {
+      "object": "空气源热泵机组",
+      "attribute": "辅助热源设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "设置辅助热源",
+        "strictness": "应",
+        "condition": "室外设计温度低于空气源热泵机组平衡点温度"
+      }
+    }
+  ],
+  "5.4.3": [
+    {
+      "object": "空气源热泵机组",
+      "attribute": "制热性能系数（COP）",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 1.8,
+        "strictness": "不应",
+        "condition": "冷热风机组在严寒地区"
+      }
+    },
+    {
+      "object": "空气源热泵机组",
+      "attribute": "制热性能系数（COP）",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 2.2,
+        "strictness": "不应",
+        "condition": "冷热风机组在寒冷地区"
+      }
+    },
+    {
+      "object": "空气源热泵机组",
+      "attribute": "制热性能系数（COP）",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 2.0,
+        "strictness": "不应",
+        "condition": "冷热水机组在严寒地区"
+      }
+    },
+    {
+      "object": "空气源热泵机组",
+      "attribute": "制热性能系数（COP）",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 2.4,
+        "strictness": "不应",
+        "condition": "冷热水机组在寒冷地区"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "采用空气源热泵机组供热时符合表5.4.3的COP要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.4.4": [
+    {
+      "object": "空气源热泵机组",
+      "attribute": "融霜所需时间总和",
+      "constraint": {
+        "operator": "不应超过",
+        "value": 20,
+        "strictness": "不应",
+        "unit": "%",
+        "condition": "连续制热运行中"
+      }
+    }
+  ],
+  "5.4.5": [
+    {
+      "object": "空气源热泵系统",
+      "attribute": "防冻措施设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "采取防冻措施",
+        "strictness": "应",
+        "condition": "用于严寒和寒冷地区时"
+      }
+    }
+  ],
+  "5.4.6": [
+    {
+      "object": "空气源热泵室外机组安装位置",
+      "attribute": "进风与排风通畅性",
+      "constraint": {
+        "operator": "应确保",
+        "value": "通畅且避免短路",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "空气源热泵室外机组安装位置",
+      "attribute": "受污浊气流影响",
+      "constraint": {
+        "operator": "应避免",
+        "value": "受污浊气流影响",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "空气源热泵室外机组安装位置",
+      "attribute": "噪声和热气流排放",
+      "constraint": {
+        "operator": "应符合",
+        "value": "周围环境要求",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "空气源热泵室外机组安装位置",
+      "attribute": "换热器维护便利性",
+      "constraint": {
+        "operator": "应便于",
+        "value": "清扫和维修",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "空气源热泵室外机组",
+      "attribute": "防积雪措施",
+      "constraint": {
+        "operator": "应有",
+        "value": "防积雪措施",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "空气源热泵室外机组安装位置",
+      "attribute": "安全防护设施设置",
+      "constraint": {
+        "operator": "应设置",
+        "value": "安装、维护及防止坠落伤人的安全防护设施",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    }
+  ],
+  "6.1.1": [
+    {
+      "object": "建筑节能工程材料、构件和设备",
+      "attribute": "进场复验要求",
+      "constraint": {
+        "operator": "应",
+        "value": "见证取样检验",
+        "strictness": "应",
+        "condition": "施工进场进行随机抽样复验"
+      }
+    },
+    {
+      "object": "复验结果不合格的建筑节能工程材料、构件和设备",
+      "attribute": "使用要求",
+      "constraint": {
+        "operator": "不得",
+        "value": "使用",
+        "strictness": "不应"
+      }
+    }
+  ],
+  "6.1.2": [
+    {
+      "object": "建筑设备系统",
+      "attribute": "系统调试",
+      "constraint": {
+        "operator": "应",
+        "value": "进行",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "可再生能源系统",
+      "attribute": "系统调试",
+      "constraint": {
+        "operator": "应",
+        "value": "进行",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "设备系统",
+      "attribute": "节能性能检验",
+      "constraint": {
+        "operator": "应",
+        "value": "进行检验并出具报告",
+        "strictness": "应",
+        "condition": "调试完成后"
+      }
+    },
+    {
+      "object": "节能性能检验项目",
+      "attribute": "实施时间",
+      "constraint": {
+        "operator": "应在",
+        "value": "保修期内",
+        "strictness": "应",
+        "condition": "受季节影响未进行时"
+      }
+    }
+  ],
+  "6.1.3": [
+    {
+      "object": "建筑节能各分项工程",
+      "attribute": "合格",
+      "constraint": {
+        "operator": "应",
+        "value": "全部合格",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "质量控制资料",
+      "attribute": "完整性",
+      "constraint": {
+        "operator": "应",
+        "value": "完整",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "外墙节能构造现场实体检验结果",
+      "attribute": "符合要求",
+      "constraint": {
+        "operator": "应",
+        "value": "符合要求",
+        "strictness": "应",
+        "condition": "对照图纸进行核查"
+      }
+    },
+    {
+      "object": "建筑外窗气密性能现场实体检验结果",
+      "attribute": "符合要求",
+      "constraint": {
+        "operator": "应",
+        "value": "符合要求",
+        "strictness": "应",
+        "condition": "对照图纸进行核查"
+      }
+    },
+    {
+      "object": "建筑设备系统节能性能检测结果",
+      "attribute": "合格",
+      "constraint": {
+        "operator": "应",
+        "value": "合格",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "太阳能系统性能检测结果",
+      "attribute": "合格",
+      "constraint": {
+        "operator": "应",
+        "value": "合格",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.1.4": [
+    {
+      "object": "设计文件",
+      "attribute": "验收资料",
+      "constraint": {
+        "operator": "应核查",
+        "value": "设计文件、图纸会审记录、设计变更和洽商",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "主要材料、设备、构件",
+      "attribute": "验收资料",
+      "constraint": {
+        "operator": "应核查",
+        "value": "质量证明文件、进场检验记录、进场复验报告、见证试验报告",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "隐蔽工程",
+      "attribute": "验收资料",
+      "constraint": {
+        "operator": "应核查",
+        "value": "隐蔽工程验收记录和相关图像资料",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "分项工程",
+      "attribute": "验收资料",
+      "constraint": {
+        "operator": "应核查",
+        "value": "分项工程质量验收记录",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑外墙节能构造",
+      "attribute": "验收资料",
+      "constraint": {
+        "operator": "应核查",
+        "value": "现场实体检验报告或外墙传热系数检验报告",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "外窗气密性能",
+      "attribute": "验收资料",
+      "constraint": {
+        "operator": "应核查",
+        "value": "现场检验记录",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "风管系统",
+      "attribute": "验收资料",
+      "constraint": {
+        "operator": "应核查",
+        "value": "严密性检验记录",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "设备单机",
+      "attribute": "验收资料",
+      "constraint": {
+        "operator": "应核查",
+        "value": "试运转调试记录",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "设备系统",
+      "attribute": "验收资料",
+      "constraint": {
+        "operator": "应核查",
+        "value": "联合试运转及调试记录",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "分部（子分部）工程",
+      "attribute": "验收资料",
+      "constraint": {
+        "operator": "应核查",
+        "value": "工程质量验收记录",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "设备系统及太阳能系统",
+      "attribute": "验收资料",
+      "constraint": {
+        "operator": "应核查",
+        "value": "节能性和性能检测报告",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.1.5": [
+    {
+      "object": "既有建筑节能改造工程",
+      "attribute": "质量验收",
+      "constraint": {
+        "operator": "应",
+        "value": "进行节能工程质量验收",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "既有建筑节能改造工程",
+      "attribute": "节能量评估",
+      "constraint": {
+        "operator": "应",
+        "value": "进行节能量评估",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.2.1": [
+    {
+      "object": "保温隔热材料",
+      "attribute": "施工进场复验应包括的内容",
+      "constraint": {
+        "operator": "应包括",
+        "value": [
+          "导热系数或热阻",
+          "密度",
+          "压缩强度或抗压强度",
+          "吸水率",
+          "燃烧性能",
+          "垂直于板面方向的抗拉强度"
+        ],
+        "strictness": "应",
+        "condition": "不燃材料除外，仅限墙体"
+      }
+    },
+    {
+      "object": "复合保温板等墙体节能定型产品",
+      "attribute": "施工进场复验应包括的内容",
+      "constraint": {
+        "operator": "应包括",
+        "value": [
+          "传热系数或热阻",
+          "单位面积质量",
+          "拉伸粘结强度",
+          "燃烧性能"
+        ],
+        "strictness": "应",
+        "condition": "不燃材料除外"
+      }
+    },
+    {
+      "object": "保温砌块等墙体节能定型产品",
+      "attribute": "施工进场复验应包括的内容",
+      "constraint": {
+        "operator": "应包括",
+        "value": [
+          "传热系数或热阻",
+          "抗压强度",
+          "吸水率"
+        ],
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "墙体及屋面反射隔热材料",
+      "attribute": "施工进场复验应包括的内容",
+      "constraint": {
+        "operator": "应包括",
+        "value": [
+          "太阳光反射比",
+          "半球发射率"
+        ],
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "墙体粘结材料",
+      "attribute": "施工进场复验应包括的内容",
+      "constraint": {
+        "operator": "应包括",
+        "value": [
+          "拉伸粘结强度"
+        ],
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "墙体抹面材料",
+      "attribute": "施工进场复验应包括的内容",
+      "constraint": {
+        "operator": "应包括",
+        "value": [
+          "拉伸粘结强度",
+          "压折比"
+        ],
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "墙体增强网",
+      "attribute": "施工进场复验应包括的内容",
+      "constraint": {
+        "operator": "应包括",
+        "value": [
+          "力学性能",
+          "抗腐蚀性能"
+        ],
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.2.2": [
+    {
+      "object": "建筑幕墙节能工程材料",
+      "attribute": "施工进场复验应包括的内容",
+      "constraint": {
+        "operator": "应包括",
+        "value": [
+          "导热系数或热阻",
+          "密度",
+          "吸水率",
+          "燃烧性能"
+        ],
+        "strictness": "应",
+        "condition": "不燃材料除外"
+      }
+    },
+    {
+      "object": "幕墙玻璃",
+      "attribute": "施工进场复验应包括的内容",
+      "constraint": {
+        "operator": "应包括",
+        "value": [
+          "可见光透射比",
+          "传热系数",
+          "太阳得热系数",
+          "中空玻璃密封性能"
+        ],
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "隔热型材",
+      "attribute": "施工进场复验应包括的内容",
+      "constraint": {
+        "operator": "应包括",
+        "value": [
+          "抗拉强度",
+          "抗剪强度"
+        ],
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "透光、半透光遮阳材料",
+      "attribute": "施工进场复验应包括的内容",
+      "constraint": {
+        "operator": "应包括",
+        "value": [
+          "太阳光透射比",
+          "太阳光反射比"
+        ],
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.2.3": [
+    {
+      "object": "门窗节能工程材料、构件和设备",
+      "attribute": "复验内容",
+      "constraint": {
+        "operator": "应复验",
+        "value": [
+          "传热系数",
+          "气密性能"
+        ],
+        "strictness": "应",
+        "condition": "严寒、寒冷地区"
+      }
+    },
+    {
+      "object": "门窗节能工程材料、构件和设备",
+      "attribute": "复验内容",
+      "constraint": {
+        "operator": "应复验",
+        "value": [
+          "传热系数",
+          "气密性能",
+          "玻璃的太阳得热系数",
+          "可见光透射比"
+        ],
+        "strictness": "应",
+        "condition": "夏热冬冷地区"
+      }
+    },
+    {
+      "object": "门窗节能工程材料、构件和设备",
+      "attribute": "复验内容",
+      "constraint": {
+        "operator": "应复验",
+        "value": [
+          "气密性能",
+          "玻璃的太阳得热系数",
+          "可见光透射比"
+        ],
+        "strictness": "应",
+        "condition": "夏热冬暖地区"
+      }
+    },
+    {
+      "object": "门窗节能工程材料、构件和设备",
+      "attribute": "复验内容",
+      "constraint": {
+        "operator": "应复验",
+        "value": [
+          "太阳光透射比",
+          "太阳光反射比",
+          "中空玻璃的密封性能"
+        ],
+        "strictness": "应",
+        "condition": "严寒、寒冷、夏热冬冷和夏热冬暖地区透光、部分透光遮阳材料"
+      }
+    }
+  ],
+  "6.2.4": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "墙体、屋面和地面节能工程的施工质量",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "保温隔热材料",
+      "attribute": "厚度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": "设计要求",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "墙体保温板材与基层及构造层之间的粘结或连接",
+      "attribute": "牢固性",
+      "constraint": {
+        "operator": "应",
+        "value": "牢固",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "保温板材与基层的连接方式",
+      "attribute": "符合要求",
+      "constraint": {
+        "operator": "应",
+        "value": "设计要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "保温板材与基层的拉伸粘结强度",
+      "attribute": "现场拉拔试验",
+      "constraint": {
+        "operator": "应",
+        "value": "进行",
+        "strictness": "应",
+        "condition": "不得在界面破坏"
+      }
+    },
+    {
+      "object": "保温板材与基层的粘结面积比",
+      "attribute": "剥离检验",
+      "constraint": {
+        "operator": "应",
+        "value": "进行",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "保温浆料",
+      "attribute": "施工方式",
+      "constraint": {
+        "operator": "应",
+        "value": "分层施工",
+        "strictness": "应",
+        "condition": "厚度大于20mm且用于外保温"
+      }
+    },
+    {
+      "object": "保温浆料与基层及各层之间的粘结",
+      "attribute": "质量要求",
+      "constraint": {
+        "operator": "不应",
+        "value": "脱层、空鼓和开裂",
+        "strictness": "不应",
+        "condition": "厚度大于20mm且用于外保温"
+      }
+    },
+    {
+      "object": "锚固件",
+      "attribute": "数量、位置、锚固深度、胶结材料性能和锚固力",
+      "constraint": {
+        "operator": "应",
+        "value": "符合设计和施工方案要求",
+        "strictness": "应",
+        "condition": "保温层采用锚固件固定"
+      }
+    },
+    {
+      "object": "保温装饰板的装饰面板",
+      "attribute": "锚固件固定",
+      "constraint": {
+        "operator": "应",
+        "value": "可靠固定",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "保温装饰板锚固力",
+      "attribute": "现场拉拔试验",
+      "constraint": {
+        "operator": "应",
+        "value": "进行",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "保温装饰板板缝",
+      "attribute": "渗漏",
+      "constraint": {
+        "operator": "不得",
+        "value": "渗漏",
+        "strictness": "不应"
+      }
+    }
+  ],
+  "6.2.5": [
+    {
+      "object": "外墙外保温系统",
+      "attribute": "耐候性试验后的破坏情况",
+      "constraint": {
+        "operator": "不应出现",
+        "value": "空鼓、剥落或脱落、开裂等破坏",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "外墙外保温系统",
+      "attribute": "裂缝导致渗水",
+      "constraint": {
+        "operator": "不得产生",
+        "value": "裂缝出现渗水",
+        "strictness": "不得"
+      }
+    },
+    {
+      "object": "粘贴保温板薄抹灰外保温系统/EPS板现浇混凝土外保温系统/胶粉聚苯颗粒浆料贴砌EPS板外保温系统/现场喷涂硬泡聚氨酯外保温系统",
+      "attribute": "拉伸粘结强度",
+      "constraint": {
+        "operator": "≥",
+        "value": 0.1,
+        "strictness": "应",
+        "unit": "MPa"
+      }
+    },
+    {
+      "object": "胶粉聚苯颗粒保温浆料外保温系统",
+      "attribute": "拉伸粘结强度",
+      "constraint": {
+        "operator": "≥",
+        "value": 0.06,
+        "strictness": "应",
+        "unit": "MPa"
+      }
+    },
+    {
+      "object": "外墙外保温系统",
+      "attribute": "破坏部位位置",
+      "constraint": {
+        "operator": "应",
+        "value": "保温层内",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.2.6": [
+    {
+      "object": "胶粘剂",
+      "attribute": "拉伸粘结强度",
+      "constraint": {
+        "operator": "≥",
+        "value": 0.6,
+        "strictness": "应",
+        "unit": "MPa",
+        "condition": "原强度"
+      }
+    },
+    {
+      "object": "胶粘剂",
+      "attribute": "拉伸粘结强度",
+      "constraint": {
+        "operator": "≥",
+        "value": 0.1,
+        "strictness": "应",
+        "unit": "MPa",
+        "condition": "原强度"
+      }
+    },
+    {
+      "object": "胶粘剂",
+      "attribute": "拉伸粘结强度",
+      "constraint": {
+        "operator": "≥",
+        "value": 0.3,
+        "strictness": "应",
+        "unit": "MPa",
+        "condition": "浸水48h后干燥2h的耐水强度"
+      }
+    },
+    {
+      "object": "胶粘剂",
+      "attribute": "拉伸粘结强度",
+      "constraint": {
+        "operator": "≥",
+        "value": 0.06,
+        "strictness": "应",
+        "unit": "MPa",
+        "condition": "浸水48h后干燥2h的耐水强度"
+      }
+    },
+    {
+      "object": "胶粘剂",
+      "attribute": "拉伸粘结强度",
+      "constraint": {
+        "operator": "≥",
+        "value": 0.6,
+        "strictness": "应",
+        "unit": "MPa",
+        "condition": "浸水48h后干燥7d的耐水强度"
+      }
+    },
+    {
+      "object": "胶粘剂",
+      "attribute": "拉伸粘结强度",
+      "constraint": {
+        "operator": "≥",
+        "value": 0.1,
+        "strictness": "应",
+        "unit": "MPa",
+        "condition": "浸水48h后干燥7d的耐水强度"
+      }
+    },
+    {
+      "object": "胶粘剂与保温板的粘结",
+      "attribute": "破坏部位",
+      "constraint": {
+        "operator": "应",
+        "value": "位于保温板内",
+        "strictness": "应",
+        "condition": "原强度、浸水48h后干燥7d的耐水强度"
+      }
+    }
+  ],
+  "6.2.7": [
+    {
+      "object": "抹面胶浆",
+      "attribute": "拉伸粘结强度",
+      "constraint": {
+        "operator": "≥",
+        "value": 0.1,
+        "strictness": "应",
+        "unit": "MPa",
+        "condition": "原强度，与保温板"
+      }
+    },
+    {
+      "object": "抹面胶浆",
+      "attribute": "拉伸粘结强度",
+      "constraint": {
+        "operator": "≥",
+        "value": 0.06,
+        "strictness": "应",
+        "unit": "MPa",
+        "condition": "原强度，与保温浆料"
+      }
+    },
+    {
+      "object": "抹面胶浆",
+      "attribute": "拉伸粘结强度",
+      "constraint": {
+        "operator": "≥",
+        "value": 0.06,
+        "strictness": "应",
+        "unit": "MPa",
+        "condition": "耐水强度，浸水48h后干燥2h，与保温板"
+      }
+    },
+    {
+      "object": "抹面胶浆",
+      "attribute": "拉伸粘结强度",
+      "constraint": {
+        "operator": "≥",
+        "value": 0.03,
+        "strictness": "应",
+        "unit": "MPa",
+        "condition": "耐水强度，浸水48h后干燥2h，与保温浆料"
+      }
+    },
+    {
+      "object": "抹面胶浆",
+      "attribute": "拉伸粘结强度",
+      "constraint": {
+        "operator": "≥",
+        "value": 0.1,
+        "strictness": "应",
+        "unit": "MPa",
+        "condition": "耐水强度，浸水48h后干燥7d，与保温板"
+      }
+    },
+    {
+      "object": "抹面胶浆",
+      "attribute": "拉伸粘结强度",
+      "constraint": {
+        "operator": "≥",
+        "value": 0.06,
+        "strictness": "应",
+        "unit": "MPa",
+        "condition": "耐水强度，浸水48h后干燥7d，与保温浆料"
+      }
+    },
+    {
+      "object": "抹面胶浆",
+      "attribute": "拉伸粘结强度",
+      "constraint": {
+        "operator": "≥",
+        "value": 0.1,
+        "strictness": "应",
+        "unit": "MPa",
+        "condition": "耐冻融强度，与保温板"
+      }
+    },
+    {
+      "object": "抹面胶浆",
+      "attribute": "拉伸粘结强度",
+      "constraint": {
+        "operator": "≥",
+        "value": 0.06,
+        "strictness": "应",
+        "unit": "MPa",
+        "condition": "耐冻融强度，与保温浆料"
+      }
+    },
+    {
+      "object": "抹面胶浆与保温材料的粘结",
+      "attribute": "破坏时的条件",
+      "constraint": {
+        "operator": "应",
+        "value": "破坏部位位于保温材料内",
+        "strictness": "应",
+        "unit": null,
+        "condition": "在原强度、浸水48h后干燥7d的耐水强度条件下"
+      }
+    }
+  ],
+  "6.2.8": [
+    {
+      "object": "玻纤网",
+      "attribute": "单位面积质量",
+      "constraint": {
+        "operator": "≥",
+        "value": 160,
+        "strictness": "应",
+        "unit": "g/m²"
+      }
+    },
+    {
+      "object": "玻纤网",
+      "attribute": "耐碱断裂强力(经、纬向)",
+      "constraint": {
+        "operator": "≥",
+        "value": 1000,
+        "strictness": "应",
+        "unit": "N/50mm",
+        "condition": "经、纬向"
+      }
+    },
+    {
+      "object": "玻纤网",
+      "attribute": "耐碱断裂强力保留率(经、纬向)",
+      "constraint": {
+        "operator": "≥",
+        "value": 50,
+        "strictness": "应",
+        "unit": "%",
+        "condition": "经、纬向"
+      }
+    },
+    {
+      "object": "玻纤网",
+      "attribute": "断裂伸长率(经、纬向)",
+      "constraint": {
+        "operator": "≤",
+        "value": 5.0,
+        "strictness": "应",
+        "unit": "%",
+        "condition": "经、纬向"
+      }
+    }
+  ],
+  "6.2.9": [
+    {
+      "object": "保温板",
+      "attribute": "安装位置",
+      "constraint": {
+        "operator": "应",
+        "value": "正确",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "保温板",
+      "attribute": "接缝",
+      "constraint": {
+        "operator": "应",
+        "value": "严密",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "保温板",
+      "attribute": "固定",
+      "constraint": {
+        "operator": "应",
+        "value": "牢固",
+        "strictness": "应",
+        "condition": "在浇筑混凝土过程中"
+      }
+    },
+    {
+      "object": "保温板",
+      "attribute": "移位、变形",
+      "constraint": {
+        "operator": "不应",
+        "value": "发生",
+        "strictness": "不应",
+        "condition": "在浇筑混凝土过程中"
+      }
+    },
+    {
+      "object": "保温板表面",
+      "attribute": "界面处理措施",
+      "constraint": {
+        "operator": "应",
+        "value": "采取",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "保温板",
+      "attribute": "与混凝土粘结",
+      "constraint": {
+        "operator": "应",
+        "value": "牢固",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "预制保温墙板",
+      "attribute": "结构性能",
+      "constraint": {
+        "operator": "必须",
+        "value": "合格",
+        "strictness": "必须"
+      }
+    },
+    {
+      "object": "预制保温墙板",
+      "attribute": "热工性能",
+      "constraint": {
+        "operator": "必须",
+        "value": "合格",
+        "strictness": "必须"
+      }
+    },
+    {
+      "object": "预制保温墙板",
+      "attribute": "与主体结构连接",
+      "constraint": {
+        "operator": "必须",
+        "value": "牢固",
+        "strictness": "必须"
+      }
+    },
+    {
+      "object": "保温墙板板缝",
+      "attribute": "渗漏",
+      "constraint": {
+        "operator": "不得",
+        "value": "渗漏",
+        "strictness": "不应"
+      }
+    }
+  ],
+  "6.2.10": [
+    {
+      "object": "保温装饰板",
+      "attribute": "安装构造与基层墙体连接方法",
+      "constraint": {
+        "operator": "应",
+        "value": "对照图纸核查",
+        "strictness": "应",
+        "condition": "采用保温装饰板时"
+      }
+    },
+    {
+      "object": "保温装饰板",
+      "attribute": "连接牢固性",
+      "constraint": {
+        "operator": "必须",
+        "value": "牢固",
+        "strictness": "应",
+        "condition": "采用保温装饰板时"
+      }
+    },
+    {
+      "object": "保温装饰板",
+      "attribute": "板缝处理与构造节点",
+      "constraint": {
+        "operator": "不得",
+        "value": "渗漏",
+        "strictness": "不应",
+        "condition": "采用保温装饰板时"
+      }
+    },
+    {
+      "object": "锚固件",
+      "attribute": "固定装饰面板方式",
+      "constraint": {
+        "operator": "应",
+        "value": "牢固",
+        "strictness": "应",
+        "condition": "采用保温装饰板时"
+      }
+    }
+  ],
+  "6.2.11": [
+    {
+      "object": "防火隔离带保温材料",
+      "attribute": "材料配套性",
+      "constraint": {
+        "operator": "应",
+        "value": "与外墙外保温组成材料相配套",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "防火隔离带",
+      "attribute": "安装方式",
+      "constraint": {
+        "operator": "应",
+        "value": "采用工厂预制的制品现场安装",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "防火隔离带",
+      "attribute": "连接方式",
+      "constraint": {
+        "operator": "应",
+        "value": "与基层墙体可靠连接",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "防火隔离带",
+      "attribute": "变形适应性",
+      "constraint": {
+        "operator": "应",
+        "value": "能适应外保温系统的正常变形而不产生渗透、裂缝和空鼓",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "防火隔离带面层材料",
+      "attribute": "材料一致性",
+      "constraint": {
+        "operator": "应",
+        "value": "与外墙外保温一致",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "外墙外保温系统的耐候性能试验",
+      "attribute": "试验内容",
+      "constraint": {
+        "operator": "应",
+        "value": "包含防火隔离带",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.2.12": [
+    {
+      "object": "外墙和毗邻不供暖空间墙体的门窗洞口四周墙的侧面",
+      "attribute": "节能保温措施",
+      "constraint": {
+        "operator": "采取",
+        "value": "设计要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "墙体上凸窗四周的侧面",
+      "attribute": "节能保温措施",
+      "constraint": {
+        "operator": "采取",
+        "value": "设计要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "严寒和寒冷地区外墙热桥部位",
+      "attribute": "隔断热桥措施",
+      "constraint": {
+        "operator": "采取",
+        "value": "隔断热桥措施",
+        "strictness": "应",
+        "condition": "严寒和寒冷地区"
+      }
+    },
+    {
+      "object": "严寒和寒冷地区外墙热桥部位",
+      "attribute": "核查",
+      "constraint": {
+        "operator": "对照",
+        "value": "图纸",
+        "strictness": "应",
+        "condition": "严寒和寒冷地区"
+      }
+    }
+  ],
+  "6.2.13": [
+    {
+      "object": "外门窗框或附框与洞口之间、窗框与附框之间的缝隙",
+      "attribute": "密封",
+      "constraint": {
+        "operator": "应",
+        "value": "有效密封",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "密封条",
+      "attribute": "接触严密",
+      "constraint": {
+        "operator": "应",
+        "value": "严密",
+        "strictness": "应",
+        "condition": "门窗关闭时"
+      }
+    },
+    {
+      "object": "建筑幕墙与周边墙体、屋面间的接缝处",
+      "attribute": "保温措施",
+      "constraint": {
+        "operator": "应采用",
+        "value": "保温措施",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑幕墙与周边墙体、屋面间的接缝处",
+      "attribute": "密封",
+      "constraint": {
+        "operator": "应采用",
+        "value": "耐候密封胶",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.2.14": [
+    {
+      "object": "建筑围护结构节能工程",
+      "attribute": "现场实体检验",
+      "constraint": {
+        "operator": "应",
+        "value": "进行",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "外窗",
+      "attribute": "气密性能实体检验",
+      "constraint": {
+        "operator": "应",
+        "value": "进行",
+        "strictness": "应",
+        "condition": "严寒、寒冷地区建筑"
+      }
+    },
+    {
+      "object": "外窗",
+      "attribute": "气密性能实体检验",
+      "constraint": {
+        "operator": "应",
+        "value": "进行",
+        "strictness": "应",
+        "condition": "夏热冬冷地区高度大于或等于24m的建筑",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "外窗",
+      "attribute": "气密性能实体检验",
+      "constraint": {
+        "operator": "应",
+        "value": "进行",
+        "strictness": "应",
+        "condition": "夏热冬冷地区有集中供暖或供冷的建筑"
+      }
+    },
+    {
+      "object": "外窗",
+      "attribute": "气密性能实体检验",
+      "constraint": {
+        "operator": "应",
+        "value": "进行",
+        "strictness": "应",
+        "condition": "其他地区有集中供冷或供暖的建筑"
+      }
+    }
+  ],
+  "6.3.1": [
+    {
+      "object": "散热器",
+      "attribute": "施工进场复验内容",
+      "constraint": {
+        "operator": "应包括",
+        "value": [
+          "单位散热量",
+          "金属热强度"
+        ],
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "风机盘管机组",
+      "attribute": "施工进场复验内容",
+      "constraint": {
+        "operator": "应包括",
+        "value": [
+          "供冷量",
+          "供热量",
+          "风量",
+          "水阻力",
+          "功率",
+          "噪声"
+        ],
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "绝热材料",
+      "attribute": "施工进场复验内容",
+      "constraint": {
+        "operator": "应包括",
+        "value": [
+          "导热系数或热阻",
+          "密度",
+          "吸水率"
+        ],
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.3.2": [
+    {
+      "object": "配电与照明节能工程采用的材料、构件和设备",
+      "attribute": "施工进场复验内容",
+      "constraint": {
+        "operator": "应包括",
+        "value": "照明光源初始光效",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "配电与照明节能工程采用的材料、构件和设备",
+      "attribute": "施工进场复验内容",
+      "constraint": {
+        "operator": "应包括",
+        "value": "照明灯具镇流器能效值",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "配电与照明节能工程采用的材料、构件和设备",
+      "attribute": "施工进场复验内容",
+      "constraint": {
+        "operator": "应包括",
+        "value": "照明灯具效率或灯具能效",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "配电与照明节能工程采用的材料、构件和设备",
+      "attribute": "施工进场复验内容",
+      "constraint": {
+        "operator": "应包括",
+        "value": "照明设备功率、功率因数和谐波含量值",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "配电与照明节能工程采用的材料、构件和设备",
+      "attribute": "施工进场复验内容",
+      "constraint": {
+        "operator": "应包括",
+        "value": "电线、电缆导体电阻值",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    }
+  ],
+  "6.3.3": [
+    {
+      "object": "建筑设备系统",
+      "attribute": "安装前核查",
+      "constraint": {
+        "operator": "应",
+        "value": "对照图纸核查能效指标",
+        "strictness": "应",
+        "condition": "安装前"
+      }
+    }
+  ],
+  "6.3.4": [
+    {
+      "object": "空调与供暖系统的水力平衡装置、热计量装置及温度调控装置",
+      "attribute": "安装位置和方向",
+      "constraint": {
+        "operator": "应",
+        "value": "符合设计要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "空调与供暖系统的水力平衡装置、热计量装置及温度调控装置",
+      "attribute": "安装位置和方向",
+      "constraint": {
+        "operator": "应",
+        "value": "便于数据读取、操作、调试和维护",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.3.5": [
+    {
+      "object": "供暖系统安装的温度调控装置",
+      "attribute": "功能",
+      "constraint": {
+        "operator": "应",
+        "value": "分室（户或区）温度调控",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "供暖系统安装的热计量装置",
+      "attribute": "功能",
+      "constraint": {
+        "operator": "应",
+        "value": "分室（户或区）热计量",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.3.6": [
+    {
+      "object": "低温送风系统风管安装过程",
+      "attribute": "漏风量检测",
+      "constraint": {
+        "operator": "应",
+        "value": "进行",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "低压风管系统",
+      "attribute": "允许漏风量",
+      "constraint": {
+        "operator": "<=",
+        "value": "0.1056P^0.65",
+        "strictness": "应",
+        "unit": "m³/(h·m²)",
+        "condition": "根据风管类别"
+      }
+    },
+    {
+      "object": "中压风管系统",
+      "attribute": "允许漏风量",
+      "constraint": {
+        "operator": "<=",
+        "value": "0.0352P^0.65",
+        "strictness": "应",
+        "unit": "m³/(h·m²)",
+        "condition": "根据风管类别"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "工程设计、施工验收及性能检测",
+        "strictness": "应",
+        "condition": "确保风管系统在不同压力条件下满足密封要求"
+      }
+    }
+  ],
+  "6.3.7": [
+    {
+      "object": "变风量末端装置",
+      "attribute": "动作试验",
+      "constraint": {
+        "operator": "应",
+        "value": "运行正常",
+        "strictness": "应",
+        "condition": "与风管连接前"
+      }
+    },
+    {
+      "object": "变风量末端装置",
+      "attribute": "风量准确性",
+      "constraint": {
+        "operator": "应",
+        "value": "验证",
+        "strictness": "应",
+        "condition": "系统安装完成后"
+      }
+    },
+    {
+      "object": "变风量末端装置",
+      "attribute": "控制功能",
+      "constraint": {
+        "operator": "应",
+        "value": "验证",
+        "strictness": "应",
+        "condition": "系统安装完成后"
+      }
+    },
+    {
+      "object": "变风量末端装置",
+      "attribute": "控制逻辑",
+      "constraint": {
+        "operator": "应",
+        "value": "验证",
+        "strictness": "应",
+        "condition": "系统安装完成后"
+      }
+    },
+    {
+      "object": "验证结果",
+      "attribute": "核查要求",
+      "constraint": {
+        "operator": "应",
+        "value": "对照设计图纸和资料",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.3.8": [
+    {
+      "object": "供暖空调系统绝热工程施工",
+      "attribute": "施工时机",
+      "constraint": {
+        "operator": "应",
+        "value": "系统水压试验和风管系统严密性检验合格后",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "绝热材料",
+      "attribute": "性能及厚度",
+      "constraint": {
+        "operator": "符合",
+        "value": "图纸",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "绝热层",
+      "attribute": "与管道、设备的贴合",
+      "constraint": {
+        "operator": "应",
+        "value": "紧密且无缝隙",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "防潮层",
+      "attribute": "完整性",
+      "constraint": {
+        "operator": "应",
+        "value": "完整",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "防潮层搭接缝",
+      "attribute": "方向",
+      "constraint": {
+        "operator": "应",
+        "value": "顺水",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "管道穿楼板和穿墙处的绝热层",
+      "attribute": "连续性",
+      "constraint": {
+        "operator": "应",
+        "value": "连续不间断",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "阀门、过滤器、法兰部位的绝热",
+      "attribute": "严密性",
+      "constraint": {
+        "operator": "应",
+        "value": "严密",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "阀门、过滤器、法兰部位的绝热",
+      "attribute": "拆卸能力",
+      "constraint": {
+        "operator": "应",
+        "value": "能单独拆卸",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "阀门、过滤器、法兰部位的绝热",
+      "attribute": "操作功能影响",
+      "constraint": {
+        "operator": "不得",
+        "value": "影响操作功能",
+        "strictness": "不应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "绝热衬垫",
+      "attribute": "厚度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": "绝热层厚度",
+        "strictness": "不应",
+        "unit": null,
+        "condition": "冷热水管道及制冷剂管道与支、吊架之间"
+      }
+    }
+  ],
+  "6.3.9": [
+    {
+      "object": "空调与供暖系统冷热源和辅助设备及其管道和管网系统",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "安装完毕后进行系统的试运转与调试",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "冷热源和辅助设备",
+      "attribute": "试运转与调试",
+      "constraint": {
+        "operator": "应",
+        "value": "进行单机试运转与调试",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "冷热源和辅助设备",
+      "attribute": "控制功能和控制逻辑",
+      "constraint": {
+        "operator": "应",
+        "value": "进行验证",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "冷热源和辅助设备",
+      "attribute": "联合试运转与调试",
+      "constraint": {
+        "operator": "应",
+        "value": "同建筑物室内空调系统或供暖系统进行",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.3.10": [
+    {
+      "object": "供暖、通风与空调系统以及照明系统",
+      "attribute": "节能控制措施",
+      "constraint": {
+        "operator": "应",
+        "value": "图纸",
+        "strictness": "应",
+        "condition": "核查时"
+      }
+    }
+  ],
+  "6.3.11": [
+    {
+      "object": "传感器和执行机构",
+      "attribute": "安装位置、方式",
+      "constraint": {
+        "operator": "应",
+        "value": "对照图纸进行核查",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "预留的检测孔",
+      "attribute": "位置标识",
+      "constraint": {
+        "operator": "应",
+        "value": "做明显标识",
+        "strictness": "应",
+        "condition": "管道保温时"
+      }
+    }
+  ],
+  "6.3.12": [
+    {
+      "object": "公共建筑",
+      "attribute": "建筑面积",
+      "constraint": {
+        "operator": ">",
+        "value": 100000,
+        "strictness": "应",
+        "unit": "m²"
+      }
+    },
+    {
+      "object": "空调系统",
+      "attribute": "调适",
+      "constraint": {
+        "operator": "应",
+        "value": "进行调适",
+        "strictness": "应",
+        "condition": "当建筑面积大于100000m²的公共建筑采用集中空调系统时"
+      }
+    }
+  ],
+  "6.3.13": [
+    {
+      "object": "冬季室内平均温度",
+      "attribute": "温度偏差",
+      "constraint": {
+        "operator": "不低于",
+        "value": 2,
+        "strictness": "不应",
+        "unit": "℃"
+      }
+    },
+    {
+      "object": "冬季室内平均温度",
+      "attribute": "温度偏差",
+      "constraint": {
+        "operator": "不高于",
+        "value": 1,
+        "strictness": "不应",
+        "unit": "℃"
+      }
+    },
+    {
+      "object": "夏季室内平均温度",
+      "attribute": "温度偏差",
+      "constraint": {
+        "operator": "不高于",
+        "value": 2,
+        "strictness": "不应",
+        "unit": "℃"
+      }
+    },
+    {
+      "object": "夏季室内平均温度",
+      "attribute": "温度偏差",
+      "constraint": {
+        "operator": "不低于",
+        "value": 1,
+        "strictness": "不应",
+        "unit": "℃"
+      }
+    },
+    {
+      "object": "通风、空调系统的总风量",
+      "attribute": "允许偏差",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 10,
+        "strictness": "不应",
+        "unit": "%"
+      }
+    },
+    {
+      "object": "各风口的风量",
+      "attribute": "允许偏差",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 15,
+        "strictness": "不应",
+        "unit": "%"
+      }
+    },
+    {
+      "object": "空调机组的水流量",
+      "attribute": "允许偏差",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 15,
+        "strictness": "不应",
+        "unit": "%",
+        "condition": "定流量系统"
+      }
+    },
+    {
+      "object": "空调机组的水流量",
+      "attribute": "允许偏差",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 10,
+        "strictness": "不应",
+        "unit": "%",
+        "condition": "变流量系统"
+      }
+    },
+    {
+      "object": "空调系统冷水、热水、冷却水的循环流量",
+      "attribute": "允许偏差",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 10,
+        "strictness": "不应",
+        "unit": "%"
+      }
+    },
+    {
+      "object": "室外供暖管网水力平衡度",
+      "attribute": "水力平衡度",
+      "constraint": {
+        "operator": "between",
+        "value": [
+          0.9,
+          1.2
+        ],
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "室外供暖管网热损失率",
+      "attribute": "热损失率",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 10,
+        "strictness": "不应",
+        "unit": "%"
+      }
+    },
+    {
+      "object": "照度",
+      "attribute": "照度值",
+      "constraint": {
+        "operator": "不低于",
+        "value": 90,
+        "strictness": "不应",
+        "unit": "%"
+      }
+    },
+    {
+      "object": "照明功率密度",
+      "attribute": "功率密度值",
+      "constraint": {
+        "operator": "不应大于",
+        "value": "设计值",
+        "strictness": "不应"
+      }
+    }
+  ],
+  "6.4.1": [
+    {
+      "object": "太阳能系统节能工程",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "材料、构件和设备施工进场复验",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "太阳能集热器",
+      "attribute": "复验内容",
+      "constraint": {
+        "operator": "应包括",
+        "value": "安全性能及热性能",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "太阳能光伏组件",
+      "attribute": "复验内容",
+      "constraint": {
+        "operator": "应包括",
+        "value": "发电功率及发电效率",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "保温材料",
+      "attribute": "复验内容",
+      "constraint": {
+        "operator": "应包括",
+        "value": "导热系数或热阻、密度、吸水率",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.4.2": [
+    {
+      "object": "地埋管与环路集管连接",
+      "attribute": "连接方式",
+      "constraint": {
+        "operator": "应",
+        "value": "热熔或电熔连接",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "竖直地埋管换热器的U形弯管接头",
+      "attribute": "产品类型",
+      "constraint": {
+        "operator": "应",
+        "value": "定型产品",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "竖直地埋管换热器U形管的开口端部",
+      "attribute": "密封保护",
+      "constraint": {
+        "operator": "应",
+        "value": "密封保护",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "回填",
+      "attribute": "密实度",
+      "constraint": {
+        "operator": "应",
+        "value": "密实",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "地埋管换热系统水压试验",
+      "attribute": "试验结果",
+      "constraint": {
+        "operator": "应",
+        "value": "合格",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.4.3": [
+    {
+      "object": "地下水源热泵的热源井",
+      "attribute": "应进行抽水试验和回灌试验",
+      "constraint": {
+        "operator": "应",
+        "value": "进行抽水试验和回灌试验",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "地下水源热泵的热源井",
+      "attribute": "验收方式",
+      "constraint": {
+        "operator": "应",
+        "value": "单独验收",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "热源井持续出水量和回灌量",
+      "attribute": "稳定性",
+      "constraint": {
+        "operator": "应",
+        "value": "稳定",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "图纸",
+      "attribute": "核查",
+      "constraint": {
+        "operator": "应",
+        "value": "对照图纸核查",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "水样",
+      "attribute": "采集位置",
+      "constraint": {
+        "operator": "应",
+        "value": "在抽水设备的出口处采集",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "水质和含砂量",
+      "attribute": "测定要求",
+      "constraint": {
+        "operator": "应",
+        "value": "满足系统设备的使用要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.4.4": [
+    {
+      "object": "太阳能系统",
+      "attribute": "施工安装要求",
+      "constraint": {
+        "operator": "不应破坏",
+        "value": [
+          "建筑物的结构",
+          "屋面",
+          "地面防水层",
+          "附属设施"
+        ],
+        "strictness": "不应",
+        "unit": null,
+        "condition": "施工安装过程中"
+      }
+    },
+    {
+      "object": "太阳能系统",
+      "attribute": "施工安装要求",
+      "constraint": {
+        "operator": "不应削弱",
+        "value": "建筑物在寿命期内承受荷载的能力",
+        "strictness": "不应",
+        "unit": null,
+        "condition": "施工安装过程中"
+      }
+    }
+  ],
+  "6.4.5": [
+    {
+      "object": "太阳能集热器",
+      "attribute": "安装方位角和倾角的安装误差",
+      "constraint": {
+        "operator": "应小于等于",
+        "value": [
+          -3,
+          3
+        ],
+        "strictness": "应",
+        "unit": "°"
+      }
+    },
+    {
+      "object": "太阳能光伏电池板",
+      "attribute": "安装方位角和倾角的安装误差",
+      "constraint": {
+        "operator": "应小于等于",
+        "value": [
+          -3,
+          3
+        ],
+        "strictness": "应",
+        "unit": "°"
+      }
+    },
+    {
+      "object": "太阳能集热器和太阳能光伏电池板",
+      "attribute": "安装方位角和倾角",
+      "constraint": {
+        "operator": "应",
+        "value": "对照设计要求进行核查",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.4.6": [
+    {
+      "object": "太阳能热利用系统",
+      "attribute": "太阳能集热系统得热量",
+      "constraint": {
+        "operator": "应",
+        "value": "检测并对照设计要求核查",
+        "strictness": "应",
+        "condition": "性能检测"
+      }
+    },
+    {
+      "object": "太阳能热利用系统",
+      "attribute": "集热效率",
+      "constraint": {
+        "operator": "应",
+        "value": "检测并对照设计要求核查",
+        "strictness": "应",
+        "condition": "性能检测"
+      }
+    },
+    {
+      "object": "太阳能热利用系统",
+      "attribute": "太阳能保证率",
+      "constraint": {
+        "operator": "应",
+        "value": "检测并对照设计要求核查",
+        "strictness": "应",
+        "condition": "性能检测"
+      }
+    },
+    {
+      "object": "太阳能光伏发电系统",
+      "attribute": "年发电量",
+      "constraint": {
+        "operator": "应",
+        "value": "检测并对照设计要求核查",
+        "strictness": "应",
+        "condition": "性能检测"
+      }
+    },
+    {
+      "object": "太阳能光伏发电系统",
+      "attribute": "组件背板最高工作温度",
+      "constraint": {
+        "operator": "应",
+        "value": "检测并对照设计要求核查",
+        "strictness": "应",
+        "condition": "性能检测"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "包含太阳能系统性能检测要求",
+        "strictness": "应",
+        "condition": "第6.4.6条"
+      }
+    }
+  ],
+  "7.1.1": [
+    {
+      "object": "建筑的运行与维护",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应建立",
+        "value": "节能管理制度及设备系统节能运行操作规程",
+        "strictness": "应"
+      }
+    }
+  ],
+  "7.1.2": [
+    {
+      "object": "公共建筑运行期间室内设定温度",
+      "attribute": "冬季设定温度",
+      "constraint": {
+        "operator": "不得高于",
+        "value": 2,
+        "strictness": "不应",
+        "unit": "℃",
+        "condition": "设计值"
+      }
+    },
+    {
+      "object": "公共建筑运行期间室内设定温度",
+      "attribute": "夏季设定温度",
+      "constraint": {
+        "operator": "不得低于",
+        "value": 2,
+        "strictness": "不应",
+        "unit": "℃",
+        "condition": "设计值"
+      }
+    },
+    {
+      "object": "作息时间固定的建筑",
+      "attribute": "空调运行温湿度和新风控制标准",
+      "constraint": {
+        "operator": "应降低",
+        "value": "或停止运行空调系统",
+        "strictness": "应",
+        "condition": "非使用时间"
+      }
+    }
+  ],
+  "7.1.3": [
+    {
+      "object": "供冷供热系统",
+      "attribute": "运行方案及操作规程",
+      "constraint": {
+        "operator": "制定",
+        "value": "根据实际冷热负荷变化调节供冷供热量",
+        "strictness": "应",
+        "condition": "实际冷热负荷变化"
+      }
+    },
+    {
+      "object": "可再生能源与常规能源结合的复合式能源系统",
+      "attribute": "运行方案及操作规程",
+      "constraint": {
+        "operator": "制定",
+        "value": "实现全年可再生能源优先利用",
+        "strictness": "应",
+        "condition": "实际运行状况"
+      }
+    }
+  ],
+  "7.1.4": [
+    {
+      "object": "集中空调系统",
+      "attribute": "过渡季节能运行方案及操作规程",
+      "constraint": {
+        "operator": "制定",
+        "value": "根据实际运行状况",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "人员密集的区域",
+      "attribute": "新风量调节方案及操作规程",
+      "constraint": {
+        "operator": "制定",
+        "value": "根据实际需求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "7.1.5": [
+    {
+      "object": "排风能量回收系统",
+      "attribute": "节能运行方案及操作规程",
+      "constraint": {
+        "operator": "制定",
+        "value": "根据实际室内外空气参数",
+        "strictness": "应"
+      }
+    }
+  ],
+  "7.1.6": [
+    {
+      "object": "暖通空调系统",
+      "attribute": "运行中的水力平衡和风量平衡状况",
+      "constraint": {
+        "operator": "应",
+        "value": "监测和评估",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "暖通空调系统",
+      "attribute": "系统平衡调试",
+      "constraint": {
+        "operator": "应进行",
+        "value": "系统平衡调试",
+        "strictness": "应",
+        "condition": "当水力平衡和风量平衡状况不满足要求时"
+      }
+    }
+  ],
+  "7.1.7": [
+    {
+      "object": "太阳能集热系统",
+      "attribute": "防护措施",
+      "constraint": {
+        "operator": "采取",
+        "value": "有效措施",
+        "strictness": "应",
+        "condition": "系统停止运行时"
+      }
+    }
+  ],
+  "7.1.8": [
+    {
+      "object": "地下水地源热泵系统",
+      "attribute": "抽水量",
+      "constraint": {
+        "operator": "应",
+        "value": "定期监测",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "地下水地源热泵系统",
+      "attribute": "回灌量",
+      "constraint": {
+        "operator": "应",
+        "value": "定期监测",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "地下水地源热泵系统",
+      "attribute": "水质",
+      "constraint": {
+        "operator": "应",
+        "value": "定期监测",
+        "strictness": "应"
+      }
+    }
+  ],
+  "7.1.9": [
+    {
+      "object": "排风能量回收装置、过滤器、换热表面等影响设备及系统能效的设备和部件",
+      "attribute": "维护要求",
+      "constraint": {
+        "operator": "应",
+        "value": "定期进行检查和清洗",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "设备及管道绝热设施",
+      "attribute": "维护要求",
+      "constraint": {
+        "operator": "应",
+        "value": "定期进行维护和检查",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "自动控制系统的传感器、变送器、调节器和执行器等基本元件",
+      "attribute": "维护要求",
+      "constraint": {
+        "operator": "应",
+        "value": "日常维护保养",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "自动控制系统",
+      "attribute": "控制模式和设定参数",
+      "constraint": {
+        "operator": "应",
+        "value": "按工况变化调整",
+        "strictness": "应",
+        "condition": "工况变化时"
+      }
+    }
+  ],
+  "7.1.10": [
+    {
+      "object": "太阳能集热系统",
+      "attribute": "检查和维护",
+      "constraint": {
+        "operator": "应",
+        "value": "检查防冻措施",
+        "strictness": "应",
+        "condition": "冬季运行前"
+      }
+    },
+    {
+      "object": "太阳能集热系统",
+      "attribute": "检查和维护",
+      "constraint": {
+        "operator": "应",
+        "value": "防护检查及过后的检查维修",
+        "strictness": "应",
+        "condition": "暴雨、台风等灾害性气候到来之前及过后"
+      }
+    },
+    {
+      "object": "太阳能集热系统",
+      "attribute": "检查和维护",
+      "constraint": {
+        "operator": "应",
+        "value": "检查防雷设施的安全性",
+        "strictness": "应",
+        "condition": "雷雨季节到来之前"
+      }
+    },
+    {
+      "object": "集热器及光伏组件",
+      "attribute": "检查和维护",
+      "constraint": {
+        "operator": "应",
+        "value": "至少一次",
+        "strictness": "应",
+        "unit": "次/年",
+        "condition": "每年"
+      }
+    },
+    {
+      "object": "集热器及光伏组件",
+      "attribute": "表面状态",
+      "constraint": {
+        "operator": "应",
+        "value": "保持清洁",
+        "strictness": "应"
+      }
+    }
+  ],
+  "7.1.11": [
+    {
+      "object": "建筑外围护结构",
+      "attribute": "检查要求",
+      "constraint": {
+        "operator": "应",
+        "value": "定期进行检查",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "外墙外保温系统",
+      "attribute": "修复要求",
+      "constraint": {
+        "operator": "应",
+        "value": "修复",
+        "strictness": "应",
+        "condition": "出现渗漏、破损、脱落现象时"
+      }
+    }
+  ],
+  "7.2.1": [
+    {
+      "object": "建筑能源系统",
+      "attribute": "计量数据管理",
+      "constraint": {
+        "operator": "应",
+        "value": "分类、分区、分项",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "可再生能源系统",
+      "attribute": "统计",
+      "constraint": {
+        "operator": "应",
+        "value": "单独统计",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑能耗",
+      "attribute": "统计周期",
+      "constraint": {
+        "operator": "应",
+        "value": "一个完整的日历年",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "能耗数据",
+      "attribute": "管理",
+      "constraint": {
+        "operator": "应",
+        "value": "纳入能耗监督管理系统平台管理",
+        "strictness": "应"
+      }
+    }
+  ],
+  "7.2.2": [
+    {
+      "object": "建筑能耗统计",
+      "attribute": "应包括的内容",
+      "constraint": {
+        "operator": "应",
+        "value": "建筑耗电量",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑能耗统计",
+      "attribute": "应包括的内容",
+      "constraint": {
+        "operator": "应",
+        "value": "耗煤量、耗气量或耗油量",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑能耗统计",
+      "attribute": "应包括的内容",
+      "constraint": {
+        "operator": "应",
+        "value": "集中供热耗热量",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑能耗统计",
+      "attribute": "应包括的内容",
+      "constraint": {
+        "operator": "应",
+        "value": "集中供冷耗冷量",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑能耗统计",
+      "attribute": "应包括的内容",
+      "constraint": {
+        "operator": "应",
+        "value": "可再生能源利用量",
+        "strictness": "应"
+      }
+    }
+  ],
+  "7.2.3": [
+    {
+      "object": "公共建筑运行管理",
+      "attribute": "记录能源消费计量原始数据",
+      "constraint": {
+        "operator": "应",
+        "value": "如实记录",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "公共建筑运行管理",
+      "attribute": "建立统计台账",
+      "constraint": {
+        "operator": "应",
+        "value": "建立",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "能源计量器具",
+      "attribute": "校准有效期",
+      "constraint": {
+        "operator": "应在",
+        "value": "校准有效期内",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "公共建筑运行管理",
+      "attribute": "统计数据的真实性",
+      "constraint": {
+        "operator": "应保证",
+        "value": "真实性和准确性",
+        "strictness": "应"
+      }
+    }
+  ],
+  "7.2.4": [
+    {
+      "object": "建筑能效标识",
+      "attribute": "对象",
+      "constraint": {
+        "operator": "应",
+        "value": "单栋建筑",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑能效标识",
+      "attribute": "应包含的内容",
+      "constraint": {
+        "operator": "应",
+        "value": "建筑基本信息",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑能效标识",
+      "attribute": "应包含的内容",
+      "constraint": {
+        "operator": "应",
+        "value": "建筑能效标识等级及相对节能率",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑能效标识",
+      "attribute": "应包含的内容",
+      "constraint": {
+        "operator": "应",
+        "value": "新技术应用情况",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑能效标识",
+      "attribute": "应包含的内容",
+      "constraint": {
+        "operator": "应",
+        "value": "建筑能效实测评估结果",
+        "strictness": "应"
+      }
+    }
+  ],
+  "7.2.5": [
+    {
+      "object": "大型公共建筑",
+      "attribute": "建筑面积",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 20000,
+        "strictness": "应",
+        "unit": "m²",
+        "condition": "建立实际运行能耗比对制度"
+      }
+    },
+    {
+      "object": "大型公共建筑",
+      "attribute": "能耗管理",
+      "constraint": {
+        "operator": "应",
+        "value": "建立实际运行能耗比对制度并依据比对结果采取改进措施",
+        "strictness": "应"
+      }
+    }
+  ],
+  "7.2.6": [
+    {
+      "object": "合同能源管理项目",
+      "attribute": "合同中的规定",
+      "constraint": {
+        "operator": "应",
+        "value": "明确节能量和室内环境参数的量化目标和验证方法",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "新建居住建筑",
+      "attribute": "供暖耗热量",
+      "constraint": {
+        "operator": "应",
+        "value": 223,
+        "strictness": "应",
+        "unit": "MJ/(m²·a)",
+        "condition": "严寒A区"
+      }
+    },
+    {
+      "object": "新建居住建筑",
+      "attribute": "供暖耗热量",
+      "constraint": {
+        "operator": "应",
+        "value": 178,
+        "strictness": "应",
+        "unit": "MJ/(m²·a)",
+        "condition": "严寒B区"
+      }
+    },
+    {
+      "object": "新建居住建筑",
+      "attribute": "供暖耗热量",
+      "constraint": {
+        "operator": "应",
+        "value": 138,
+        "strictness": "应",
+        "unit": "MJ/(m²·a)",
+        "condition": "严寒C区"
+      }
+    },
+    {
+      "object": "新建居住建筑",
+      "attribute": "供暖耗电量",
+      "constraint": {
+        "operator": "应",
+        "value": 6.9,
+        "strictness": "应",
+        "unit": "kWh/(m²·a)",
+        "condition": "夏热冬冷A区"
+      }
+    },
+    {
+      "object": "新建居住建筑",
+      "attribute": "供冷耗电量",
+      "constraint": {
+        "operator": "应",
+        "value": 10.0,
+        "strictness": "应",
+        "unit": "kWh/(m²·a)",
+        "condition": "夏热冬冷A区"
+      }
+    },
+    {
+      "object": "新建公共建筑",
+      "attribute": "平均能耗指标",
+      "constraint": {
+        "operator": "应",
+        "value": 59,
+        "strictness": "应",
+        "unit": "kWh/(m²·a)",
+        "condition": "严寒A、B区且建筑面积<20000m²的办公建筑"
+      }
+    },
+    {
+      "object": "新建公共建筑",
+      "attribute": "平均能耗指标",
+      "constraint": {
+        "operator": "应",
+        "value": 50,
+        "strictness": "应",
+        "unit": "kWh/(m²·a)",
+        "condition": "严寒C区且建筑面积<20000m²的办公建筑"
+      }
+    },
+    {
+      "object": "公共建筑",
+      "attribute": "分类",
+      "constraint": {
+        "operator": "应",
+        "value": "甲类公共建筑",
+        "strictness": "应",
+        "unit": "m²",
+        "condition": "单栋建筑面积>300m²或单栋≤300m²但总建筑面积>1000m²"
+      }
+    }
+  ]
+}

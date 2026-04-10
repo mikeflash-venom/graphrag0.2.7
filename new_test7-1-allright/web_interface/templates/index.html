@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GraphRAG 建筑知识图谱查询系统</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Marked.js for Markdown rendering -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        
+        /* Markdown Styles */
+        .markdown-body { color: #374151; line-height: 1.6; }
+        .markdown-body ul { list-style-type: disc; padding-left: 1.5em; margin-bottom: 1em; }
+        .markdown-body ol { list-style-type: decimal; padding-left: 1.5em; margin-bottom: 1em; }
+        .markdown-body h1 { font-size: 1.5em; font-weight: bold; margin-top: 1em; margin-bottom: 0.5em; color: #111827; }
+        .markdown-body h2 { font-size: 1.25em; font-weight: bold; margin-top: 1em; margin-bottom: 0.5em; color: #1f2937; }
+        .markdown-body h3 { font-size: 1.1em; font-weight: bold; margin-top: 1em; margin-bottom: 0.5em; color: #374151; }
+        .markdown-body p { margin-bottom: 1em; }
+        .markdown-body strong { font-weight: 600; color: #111827; }
+        .markdown-body code { background-color: #f3f4f6; padding: 0.2em 0.4em; border-radius: 0.25em; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.875em; color: #ef4444; }
+        .markdown-body pre { background-color: #1f2937; color: #f9fafb; padding: 1em; border-radius: 0.5em; overflow-x: auto; margin-bottom: 1em; }
+        .markdown-body pre code { background-color: transparent; padding: 0; color: inherit; font-size: 0.875em; }
+        .markdown-body blockquote { border-left: 4px solid #e5e7eb; padding-left: 1em; color: #6b7280; font-style: italic; margin-bottom: 1em; }
+        .markdown-body table { width: 100%; border-collapse: collapse; margin-bottom: 1em; }
+        .markdown-body th, .markdown-body td { border: 1px solid #e5e7eb; padding: 0.5em; text-align: left; }
+        .markdown-body th { background-color: #f9fafb; font-weight: 600; }
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+        
+        /* Typing Animation */
+        .typing-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background-color: #9ca3af;
+            animation: typing 1.4s infinite ease-in-out both;
+            display: inline-block;
+            margin: 0 2px;
+        }
+        .typing-dot:nth-child(1) { animation-delay: -0.32s; }
+        .typing-dot:nth-child(2) { animation-delay: -0.16s; }
+        
+        @keyframes typing {
+            0%, 80%, 100% { transform: scale(0); }
+            40% { transform: scale(1); }
+        }
+
+        .message-appear {
+            animation: fadeIn 0.3s ease-out forwards;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 h-screen flex overflow-hidden">
+
+    <!-- Sidebar -->
+    <div class="w-64 bg-slate-900 text-white flex flex-col flex-shrink-0 transition-all duration-300 absolute inset-y-0 left-0 z-30 transform -translate-x-full lg:translate-x-0 lg:static shadow-xl lg:shadow-none" id="sidebar">
+        <div class="p-4 border-b border-slate-700 flex items-center justify-between">
+            <div class="flex items-center gap-2 font-bold text-lg">
+                <i class="fa-solid fa-project-diagram text-blue-400"></i>
+                <span class="tracking-wide">GraphRAG</span>
+            </div>
+            <button onclick="toggleSidebar()" class="lg:hidden text-gray-400 hover:text-white">
+                <i class="fa-solid fa-times"></i>
+            </button>
+        </div>
+        
+        <div class="p-4">
+            <button onclick="startNewChat()" class="w-full bg-blue-600 hover:bg-blue-700 text-white py-2.5 px-4 rounded-lg flex items-center justify-center gap-2 transition-colors shadow-sm font-medium border border-blue-500 hover:border-blue-400">
+                <i class="fa-solid fa-plus"></i>
+                <span>新对话</span>
+            </button>
+        </div>
+
+        <div class="flex-1 overflow-y-auto px-3 py-2 space-y-1" id="history-list">
+            <!-- History items will be inserted here -->
+        </div>
+
+        <div class="p-4 border-t border-slate-700 text-xs text-slate-500 text-center">
+            <p>基于 GraphRAG 2.7.0</p>
+            <p class="mt-1">&copy; 2026 建筑知识图谱系统</p>
+        </div>
+    </div>
+
+    <!-- Overlay for mobile -->
+    <div id="sidebar-overlay" onclick="toggleSidebar()" class="fixed inset-0 bg-black bg-opacity-50 z-20 hidden lg:hidden glass-effect"></div>
+
+    <!-- Main Content -->
+    <div class="flex-1 flex flex-col h-full relative w-full min-w-0">
+        <!-- Header -->
+        <header class="bg-white shadow-sm py-3 px-4 sm:px-6 flex items-center justify-between z-10 border-b border-gray-200">
+            <div class="flex items-center gap-3">
+                <button onclick="toggleSidebar()" class="text-gray-500 hover:text-gray-700 focus:outline-none lg:hidden p-1 rounded-md hover:bg-gray-100">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+                <h1 class="text-lg sm:text-xl font-semibold text-gray-800 flex items-center gap-2">
+                    <i class="fa-solid fa-building text-gray-400 hidden sm:inline-block"></i>
+                    建筑知识查询助手
+                </h1>
+            </div>
+            <div class="flex items-center gap-3">
+                <button onclick="toggleDocPanel()" class="text-gray-500 hover:text-blue-600 p-2 rounded-md hover:bg-gray-100 xl:hidden" title="查看文档">
+                    <i class="fa-solid fa-book-open"></i>
+                </button>
+                <span class="text-xs px-2 py-1 bg-green-100 text-green-700 rounded-full border border-green-200 font-medium hidden sm:inline-block">在线</span>
+                <button onclick="clearHistory()" class="text-gray-400 hover:text-red-500 transition-colors p-2" title="清空历史记录">
+                    <i class="fa-solid fa-trash-can"></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- Chat Area -->
+        <div id="chat-container" class="flex-1 overflow-y-auto p-4 sm:p-6 space-y-6 scroll-smooth bg-gray-50">
+            <!-- Welcome Message -->
+            <div class="flex flex-col items-center justify-center h-full text-center text-gray-500 space-y-6 py-10" id="welcome-screen">
+                <div class="w-24 h-24 bg-white rounded-full flex items-center justify-center shadow-md mb-2 border border-gray-100">
+                    <i class="fa-solid fa-building-columns text-5xl text-blue-600"></i>
+                </div>
+                <div>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-gray-800 mb-2">欢迎使用建筑知识图谱</h2>
+                    <p class="max-w-md mx-auto text-gray-600 text-sm sm:text-base">
+                        智能检索建筑规范、设计标准与无障碍设施要求。<br>基于 GraphRAG 深度语义理解技术。
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-3xl w-full mt-8 px-4">
+                    <button onclick="setInput('停机坪与突出物的最小水平距离不应小于多少米？')" class="group p-4 border border-gray-200 rounded-xl hover:bg-white hover:border-blue-300 text-left transition-all shadow-sm hover:shadow-md bg-white">
+                        <div class="flex items-start gap-3">
+                            <div class="mt-1 w-8 h-8 rounded-full bg-blue-50 text-blue-500 flex items-center justify-center group-hover:bg-blue-100 transition-colors">
+                                <i class="fa-solid fa-plane"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-medium text-gray-800 mb-1 group-hover:text-blue-600 transition-colors">停机坪规范</h3>
+                                <p class="text-xs text-gray-500 line-clamp-2">停机坪与突出物的最小水平距离不应小于多少米？</p>
+                            </div>
+                        </div>
+                    </button>
+                    <button onclick="setInput('无障碍坡道的最大坡度是多少？')" class="group p-4 border border-gray-200 rounded-xl hover:bg-white hover:border-purple-300 text-left transition-all shadow-sm hover:shadow-md bg-white">
+                        <div class="flex items-start gap-3">
+                            <div class="mt-1 w-8 h-8 rounded-full bg-purple-50 text-purple-500 flex items-center justify-center group-hover:bg-purple-100 transition-colors">
+                                <i class="fa-solid fa-wheelchair"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-medium text-gray-800 mb-1 group-hover:text-purple-600 transition-colors">无障碍设计</h3>
+                                <p class="text-xs text-gray-500 line-clamp-2">无障碍坡道的最大坡度是多少？</p>
+                            </div>
+                        </div>
+                    </button>
+                    <button onclick="setInput('办公建筑的采光标准是什么？')" class="group p-4 border border-gray-200 rounded-xl hover:bg-white hover:border-orange-300 text-left transition-all shadow-sm hover:shadow-md bg-white">
+                        <div class="flex items-start gap-3">
+                            <div class="mt-1 w-8 h-8 rounded-full bg-orange-50 text-orange-500 flex items-center justify-center group-hover:bg-orange-100 transition-colors">
+                                <i class="fa-regular fa-sun"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-medium text-gray-800 mb-1 group-hover:text-orange-600 transition-colors">办公建筑</h3>
+                                <p class="text-xs text-gray-500 line-clamp-2">办公建筑的采光标准是什么？</p>
+                            </div>
+                        </div>
+                    </button>
+                    <button onclick="setInput('高层建筑防火分区如何划分？')" class="group p-4 border border-gray-200 rounded-xl hover:bg-white hover:border-red-300 text-left transition-all shadow-sm hover:shadow-md bg-white">
+                        <div class="flex items-start gap-3">
+                            <div class="mt-1 w-8 h-8 rounded-full bg-red-50 text-red-500 flex items-center justify-center group-hover:bg-red-100 transition-colors">
+                                <i class="fa-solid fa-fire-extinguisher"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-medium text-gray-800 mb-1 group-hover:text-red-600 transition-colors">防火规范</h3>
+                                <p class="text-xs text-gray-500 line-clamp-2">高层建筑防火分区如何划分？</p>
+                            </div>
+                        </div>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Messages container (hidden initially) -->
+            <div id="messages-list" class="max-w-4xl mx-auto space-y-6 hidden pb-4">
+                <!-- Messages will be injected here -->
+            </div>
+        </div>
+
+        <!-- Input Area -->
+        <div class="bg-white border-t border-gray-200 p-4 shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)]">
+            <div class="max-w-4xl mx-auto relative">
+                <form id="query-form" onsubmit="handleQuery(event)" class="relative">
+                    <div class="relative flex items-center">
+                        <input type="text" id="query-input" 
+                            class="w-full bg-gray-50 border border-gray-300 text-gray-900 rounded-xl pl-5 pr-14 py-4 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none shadow-sm transition-all text-base" 
+                            placeholder="输入您的问题..." required autocomplete="off">
+                        <button type="submit" id="submit-btn" 
+                            class="absolute right-2 bg-blue-600 hover:bg-blue-700 text-white rounded-lg p-2.5 w-10 h-10 transition-all flex items-center justify-center disabled:opacity-50 disabled:cursor-not-allowed hover:shadow-md transform active:scale-95">
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </form>
+                <div class="text-center text-xs text-gray-400 mt-2 flex justify-center items-center gap-1">
+                    <i class="fa-solid fa-shield-halved text-gray-300"></i>
+                    GraphRAG 生成的内容仅供参考，请以官方规范原文为准。
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Document Panel -->
+    <div class="w-80 bg-white border-l border-gray-200 flex flex-col flex-shrink-0 transition-all duration-300 absolute inset-y-0 right-0 z-30 transform translate-x-full xl:translate-x-0 xl:static shadow-xl xl:shadow-none" id="doc-panel">
+        <div class="p-4 border-b border-gray-200 flex items-center justify-between bg-gray-50">
+            <div class="flex items-center gap-2 font-semibold text-gray-700">
+                <i class="fa-solid fa-book text-blue-500"></i>
+                <span>参考规范文档</span>
+            </div>
+            <button onclick="toggleDocPanel()" class="xl:hidden text-gray-400 hover:text-gray-600">
+                <i class="fa-solid fa-times"></i>
+            </button>
+        </div>
+        
+        <div class="flex-1 overflow-y-auto p-0" id="doc-list-container">
+            <!-- Document List -->
+            <div id="doc-list" class="divide-y divide-gray-100">
+                <div class="p-4 text-center text-gray-500 text-sm">正在加载文档列表...</div>
+            </div>
+            
+            <!-- Document Content View (Hidden by default) -->
+            <div id="doc-content-view" class="hidden flex flex-col h-full bg-white absolute inset-0 z-10">
+                <div class="p-3 border-b border-gray-200 flex items-center gap-2 bg-gray-50">
+                    <button onclick="showDocList()" class="text-gray-500 hover:text-blue-600 p-1">
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </button>
+                    <span id="doc-title" class="font-medium text-sm text-gray-800 truncate flex-1"></span>
+                </div>
+                <div id="doc-body" class="flex-1 overflow-y-auto p-4 markdown-body text-sm">
+                    <!-- Markdown content -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Overlay for doc panel mobile -->
+    <div id="doc-overlay" onclick="toggleDocPanel()" class="fixed inset-0 bg-black bg-opacity-50 z-20 hidden xl:hidden glass-effect"></div>
+
+    <script>
+        // --- State Management ---
+        let chatHistory = JSON.parse(localStorage.getItem('graphrag_history')) || [];
+        let currentChatId = null;
+
+        // --- Initialization ---
+        document.addEventListener('DOMContentLoaded', () => {
+            renderHistoryList();
+            fetchDocuments();
+            
+            // Check if there's a current chat session
+            const lastChatId = localStorage.getItem('graphrag_current_chat');
+            if (lastChatId && chatHistory.find(c => c.id === lastChatId)) {
+                loadChat(lastChatId);
+            }
+        });
+
+        // --- Sidebar Toggle ---
+        function toggleSidebar() {
+            const sidebar = document.getElementById('sidebar');
+            const overlay = document.getElementById('sidebar-overlay');
+            
+            if (sidebar.classList.contains('-translate-x-full')) {
+                sidebar.classList.remove('-translate-x-full');
+                overlay.classList.remove('hidden');
+            } else {
+                sidebar.classList.add('-translate-x-full');
+                overlay.classList.add('hidden');
+            }
+        }
+
+        // --- Document Panel Management ---
+        function toggleDocPanel() {
+            const panel = document.getElementById('doc-panel');
+            const overlay = document.getElementById('doc-overlay');
+            
+            if (panel.classList.contains('translate-x-full')) {
+                panel.classList.remove('translate-x-full');
+                overlay.classList.remove('hidden');
+            } else {
+                panel.classList.add('translate-x-full');
+                overlay.classList.add('hidden');
+            }
+        }
+
+        async function fetchDocuments() {
+            const listEl = document.getElementById('doc-list');
+            try {
+                const response = await fetch('/documents');
+                const data = await response.json();
+                
+                if (data.documents && data.documents.length > 0) {
+                    listEl.innerHTML = '';
+                    data.documents.forEach(doc => {
+                        const item = document.createElement('button');
+                        item.className = 'w-full text-left p-3 hover:bg-blue-50 transition-colors flex items-start gap-3 group border-b border-gray-50 last:border-0';
+                        item.onclick = () => loadDocument(doc);
+                        
+                        // Clean up filename for display (remove extension)
+                        const displayName = doc.replace('.md', '');
+                        
+                        item.innerHTML = `
+                            <div class="mt-1 text-gray-400 group-hover:text-blue-500">
+                                <i class="fa-regular fa-file-lines"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="text-sm font-medium text-gray-700 group-hover:text-blue-700 leading-snug">${displayName}</div>
+                                <div class="text-xs text-gray-400 mt-1">点击查看详情</div>
+                            </div>
+                            <div class="text-gray-300 group-hover:text-blue-400">
+                                <i class="fa-solid fa-chevron-right text-xs"></i>
+                            </div>
+                        `;
+                        listEl.appendChild(item);
+                    });
+                } else {
+                    listEl.innerHTML = '<div class="p-4 text-center text-gray-500 text-sm">暂无文档</div>';
+                }
+            } catch (error) {
+                console.error('Failed to fetch documents:', error);
+                listEl.innerHTML = '<div class="p-4 text-center text-red-500 text-sm">加载失败，请刷新重试</div>';
+            }
+        }
+
+        async function loadDocument(filename) {
+            const contentView = document.getElementById('doc-content-view');
+            const titleEl = document.getElementById('doc-title');
+            const bodyEl = document.getElementById('doc-body');
+            
+            // Show loading state
+            contentView.classList.remove('hidden');
+            titleEl.textContent = filename.replace('.md', '');
+            bodyEl.innerHTML = '<div class="flex justify-center py-10"><div class="spinner border-blue-500"></div></div>';
+            
+            try {
+                const response = await fetch(`/documents/${encodeURIComponent(filename)}`);
+                if (!response.ok) throw new Error('Failed to load document');
+                
+                const data = await response.json();
+                bodyEl.innerHTML = marked.parse(data.content);
+            } catch (error) {
+                bodyEl.innerHTML = `<div class="text-red-500 p-4 text-center">加载文档失败: ${error.message}</div>`;
+            }
+        }
+
+        function showDocList() {
+            document.getElementById('doc-content-view').classList.add('hidden');
+        }
+
+        // --- Chat Management ---
+        function startNewChat() {
+            currentChatId = Date.now().toString();
+            const newChat = {
+                id: currentChatId,
+                title: '新对话',
+                timestamp: Date.now(),
+                messages: []
+            };
+            chatHistory.unshift(newChat);
+            saveHistory();
+            
+            // Reset UI
+            document.getElementById('welcome-screen').classList.remove('hidden');
+            document.getElementById('messages-list').classList.add('hidden');
+            document.getElementById('messages-list').innerHTML = '';
+            document.getElementById('query-input').value = '';
+            document.getElementById('query-input').focus();
+            
+            renderHistoryList();
+            
+            // On mobile, close sidebar after starting new chat
+            if (window.innerWidth < 1024) {
+                const sidebar = document.getElementById('sidebar');
+                if (!sidebar.classList.contains('-translate-x-full')) {
+                    toggleSidebar();
+                }
+            }
+        }
+
+        function loadChat(chatId) {
+            currentChatId = chatId;
+            localStorage.setItem('graphrag_current_chat', chatId);
+            
+            const chat = chatHistory.find(c => c.id === chatId);
+            if (!chat) return;
+
+            // Update UI
+            document.getElementById('welcome-screen').classList.add('hidden');
+            const messagesList = document.getElementById('messages-list');
+            messagesList.classList.remove('hidden');
+            messagesList.innerHTML = '';
+
+            chat.messages.forEach(msg => {
+                appendMessageToUI(msg.role, msg.content, false);
+            });
+            
+            renderHistoryList();
+            
+            // On mobile, close sidebar after loading chat
+            if (window.innerWidth < 1024) {
+                const sidebar = document.getElementById('sidebar');
+                if (!sidebar.classList.contains('-translate-x-full')) {
+                    toggleSidebar();
+                }
+            }
+        }
+
+        function renderHistoryList() {
+            const list = document.getElementById('history-list');
+            list.innerHTML = '';
+            
+            if (chatHistory.length === 0) {
+                list.innerHTML = `
+                    <div class="text-center text-slate-500 py-4 text-sm">
+                        暂无历史记录
+                    </div>
+                `;
+                return;
+            }
+
+            chatHistory.forEach(chat => {
+                const isActive = chat.id === currentChatId;
+                const div = document.createElement('div');
+                div.className = `group flex items-center justify-between p-2 rounded-md cursor-pointer transition-colors ${isActive ? 'bg-slate-800 text-blue-400' : 'hover:bg-slate-800 text-slate-300'}`;
+                div.onclick = () => loadChat(chat.id);
+                
+                div.innerHTML = `
+                    <div class="flex items-center gap-2 overflow-hidden">
+                        <i class="fa-regular fa-message text-xs ${isActive ? 'text-blue-400' : 'text-slate-500'}"></i>
+                        <span class="text-sm truncate max-w-[140px]">${chat.title}</span>
+                    </div>
+                    ${isActive ? '' : `
+                    <button onclick="event.stopPropagation(); deleteChat('${chat.id}')" class="text-slate-600 hover:text-red-400 opacity-0 group-hover:opacity-100 transition-opacity p-1">
+                        <i class="fa-solid fa-times text-xs"></i>
+                    </button>
+                    `}
+                `;
+                list.appendChild(div);
+            });
+        }
+
+        function deleteChat(chatId) {
+            chatHistory = chatHistory.filter(c => c.id !== chatId);
+            saveHistory();
+            if (currentChatId === chatId) {
+                startNewChat();
+            } else {
+                renderHistoryList();
+            }
+        }
+
+        function clearHistory() {
+            if (confirm('确定要清空所有历史记录吗？')) {
+                chatHistory = [];
+                localStorage.removeItem('graphrag_history');
+                localStorage.removeItem('graphrag_current_chat');
+                startNewChat();
+            }
+        }
+
+        function saveHistory() {
+            localStorage.setItem('graphrag_history', JSON.stringify(chatHistory));
+            if (currentChatId) {
+                localStorage.setItem('graphrag_current_chat', currentChatId);
+            }
+            renderHistoryList();
+        }
+
+        function setInput(text) {
+            document.getElementById('query-input').value = text;
+            document.getElementById('query-input').focus();
+        }
+
+        // --- Core Query Logic ---
+        async function handleQuery(event) {
+            event.preventDefault();
+            const input = document.getElementById('query-input');
+            const query = input.value.trim();
+            if (!query) return;
+
+            // Ensure we have a current chat
+            if (!currentChatId) {
+                startNewChat();
+                // We need to re-find the new chat since startNewChat resets currentChatId
+                // But startNewChat sets currentChatId already
+            }
+            
+            // Find current chat object
+            let chat = chatHistory.find(c => c.id === currentChatId);
+            if (!chat) {
+                // Should not happen, but recover if it does
+                startNewChat();
+                chat = chatHistory.find(c => c.id === currentChatId);
+            }
+
+            // Update title if it's the first message
+            if (chat.messages.length === 0) {
+                chat.title = query;
+                renderHistoryList();
+            }
+
+            // Add user message
+            const userMsg = { role: 'user', content: query };
+            chat.messages.push(userMsg);
+            appendMessageToUI('user', query);
+            saveHistory();
+
+            // Clear input
+            input.value = '';
+            document.getElementById('welcome-screen').classList.add('hidden');
+            document.getElementById('messages-list').classList.remove('hidden');
+
+            // Show loading
+            const loadingId = showLoading();
+
+            try {
+                const response = await fetch('/query', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ query: query })
+                });
+                
+                const data = await response.json();
+                
+                // Remove loading
+                removeLoading(loadingId);
+                
+                // 双阶段：问题理解 + 知识库回答
+                let cleanAnswer = (data.answer || '').replace(/\u001b\[[0-9;]*m/g, '');
+                let displayContent = cleanAnswer;
+                if (data.question_understanding) {
+                    const cleanUnderstanding = (data.question_understanding || '').replace(/\u001b\[[0-9;]*m/g, '');
+                    displayContent = '**【问题理解】**\n\n' + cleanUnderstanding + '\n\n**【知识库回答】**\n\n' + cleanAnswer;
+                }
+                
+                // Add bot message
+                const botMsg = { role: 'assistant', content: displayContent };
+                chat.messages.push(botMsg);
+                appendMessageToUI('assistant', displayContent);
+                saveHistory();
+                
+            } catch (error) {
+                removeLoading(loadingId);
+                const errorMsg = "请求失败: " + error.message;
+                chat.messages.push({ role: 'assistant', content: errorMsg });
+                appendMessageToUI('assistant', errorMsg);
+                saveHistory();
+            }
+        }
+
+        // --- UI Rendering ---
+        function appendMessageToUI(role, content, animate = true) {
+            const list = document.getElementById('messages-list');
+            const div = document.createElement('div');
+            div.className = `flex ${role === 'user' ? 'justify-end' : 'justify-start'} ${animate ? 'message-appear' : ''}`;
+            
+            let innerHTML = '';
+            
+            if (role === 'user') {
+                innerHTML = `
+                    <div class="flex items-end gap-2 max-w-[85%] sm:max-w-[75%]">
+                        <div class="bg-blue-600 text-white p-3 sm:p-4 rounded-2xl rounded-tr-sm shadow-md text-sm sm:text-base">
+                            ${escapeHtml(content)}
+                        </div>
+                        <div class="w-8 h-8 rounded-full bg-gray-200 flex-shrink-0 flex items-center justify-center overflow-hidden border border-white shadow-sm">
+                            <i class="fa-solid fa-user text-gray-500 text-sm"></i>
+                        </div>
+                    </div>
+                `;
+            } else {
+                // Parse Markdown
+                const htmlContent = marked.parse(content);
+                
+                innerHTML = `
+                    <div class="flex items-start gap-3 max-w-[95%] sm:max-w-[85%]">
+                        <div class="w-8 h-8 rounded-full bg-blue-100 flex-shrink-0 flex items-center justify-center mt-1 border border-blue-200 shadow-sm">
+                            <i class="fa-solid fa-robot text-blue-600 text-sm"></i>
+                        </div>
+                        <div class="bg-white border border-gray-100 p-4 sm:p-5 rounded-2xl rounded-tl-sm shadow-sm markdown-body text-sm sm:text-base overflow-x-hidden">
+                            ${htmlContent}
+                        </div>
+                    </div>
+                `;
+            }
+            
+            div.innerHTML = innerHTML;
+            list.appendChild(div);
+            
+            // Scroll to bottom
+            const container = document.getElementById('chat-container');
+            container.scrollTo({ top: container.scrollHeight, behavior: 'smooth' });
+        }
+
+        function showLoading() {
+            const list = document.getElementById('messages-list');
+            const id = 'loading-' + Date.now();
+            const div = document.createElement('div');
+            div.id = id;
+            div.className = 'flex justify-start message-appear';
+            div.innerHTML = `
+                <div class="flex items-start gap-3 max-w-[85%]">
+                    <div class="w-8 h-8 rounded-full bg-blue-100 flex-shrink-0 flex items-center justify-center mt-1 border border-blue-200 shadow-sm">
+                        <i class="fa-solid fa-robot text-blue-600 text-sm"></i>
+                    </div>
+                    <div class="bg-white border border-gray-100 p-4 rounded-2xl rounded-tl-sm shadow-sm flex items-center gap-1 h-12">
+                        <div class="typing-dot"></div>
+                        <div class="typing-dot"></div>
+                        <div class="typing-dot"></div>
+                    </div>
+                </div>
+            `;
+            list.appendChild(div);
+            const container = document.getElementById('chat-container');
+            container.scrollTo({ top: container.scrollHeight, behavior: 'smooth' });
+            return id;
+        }
+
+        function removeLoading(id) {
+            const el = document.getElementById(id);
+            if (el) el.remove();
+        }
+
+        function escapeHtml(text) {
+            const div = document.createElement('div');
+            div.textContent = text;
+            return div.innerHTML;
+        }
+    </script>
+</body>
+</html>

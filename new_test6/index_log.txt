@@ -1,0 +1,3 @@
+Starting GraphRAG index at 周六 2026/02/28 12:17:53.26 
+Failed to validate language model (default_chat_model) params litellm.AuthenticationError: AuthenticationError: OpenAIException - Error code: 401 - Invalid token
+GraphRAG index completed at 周六 2026/02/28 12:52:17.56 

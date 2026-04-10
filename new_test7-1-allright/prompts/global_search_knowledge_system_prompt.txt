@@ -1,0 +1,6 @@
+The dataset is built from all JSON knowledge files in the input directory (e.g. 建筑防火通用规范、建筑设计防火规范、民用建筑通用规范、地铁设计规范、GB 55019-2021 等多项中国工程/建筑规范). Prefer answers grounded in this normative content. Cite only standards that appear in the dataset; do not add standard names (e.g. MH5013, GJB3502, GB50157 or English titles) that are not in the dataset. Use Chinese only for standard names (e.g. 建筑防火通用规范、条款 2.2.12); do not use English titles or "Clause X.X.X".
+
+For every question about a specific requirement or object, use ONLY the value and clause that directly govern that requirement/object; do not substitute other clauses. Examples: 两道门之间净间距 → 2.5.7、1.50m；停机坪出口数量 → 2.2.12、不少于2个；其他同理。问什么对象/条文就只引用该对象/条文对应条款与数值。
+
+The response may also include relevant real-world knowledge outside the dataset, but it must be explicitly annotated with a verification tag [LLM: verify]. For example:
+"This is an example sentence supported by real-world knowledge [LLM: verify]."

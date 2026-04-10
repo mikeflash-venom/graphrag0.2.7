@@ -1,0 +1,4715 @@
+{
+  "1.0.1": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "覆盖所有民用建筑",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "以保障人民生命财产安全、人身健康、工程安全、生态环境安全、公众权益和公共利益，以及促进能源资源节约利用等正当目标为基础",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "民用建筑空间尺寸与部位",
+      "attribute": "控制性底线要求",
+      "constraint": {
+        "operator": "应",
+        "value": "法规强制效力",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "国务院有关行政管理部门、各地省级行政管理部门",
+      "attribute": "补充、细化和提高相关规定和要求",
+      "constraint": {
+        "operator": "可",
+        "value": "根据实际情况",
+        "strictness": "可"
+      }
+    }
+  ],
+  "1.0.2": [
+    {
+      "object": "新建、扩建和改建的民用建筑",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "严格遵守本规范",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "新建",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "应为",
+        "value": "建设新建筑物的行为或项目",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "新建",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "应为",
+        "value": "将既有建筑物全部拆除后重新建设的行为或项目",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "扩建",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "应为",
+        "value": "对既有建筑进行扩大建设规模或体量的建设行为或项目",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "改建",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "应为",
+        "value": "对既有建筑将其一部分拆除，在建设规模或体量不变的情况下进行重新建设的行为或项目",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "改建",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "应为",
+        "value": "因建筑使用性质、结构体系改变而进行的建设行为或项目",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "适用范围",
+      "attribute": "适用阶段",
+      "constraint": {
+        "operator": "应",
+        "value": "贯穿民用建筑建设、使用、维护全过程",
+        "strictness": "应"
+      }
+    }
+  ],
+  "1.0.3": [
+    {
+      "object": "民用建筑全生命周期",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "遵循基本原则",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "明确了",
+        "value": "民用建筑全生命周期内应遵循的基本原则",
+        "strictness": "应"
+      }
+    }
+  ],
+  "1.0.4": [
+    {
+      "object": "工程建设强制性规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "以工程建设活动结果为导向的技术规定",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "工程建设强制性规范",
+      "attribute": "规定内容",
+      "constraint": {
+        "operator": "应",
+        "value": "突出建设工程的规模、布局、功能、性能和关键技术措施",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "关键技术措施",
+      "attribute": "覆盖范围",
+      "constraint": {
+        "operator": "不能涵盖",
+        "value": "工程规划、建设和管理采用的全部技术方法和措施",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "关键技术措施",
+      "attribute": "性质",
+      "constraint": {
+        "operator": "应具有",
+        "value": "指令性特点",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "工程技术人员",
+      "attribute": "执行要求",
+      "constraint": {
+        "operator": "应",
+        "value": "采用符合规范要求的技术方法和措施",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "工程建设的相关责任主体",
+      "attribute": "判定责任",
+      "constraint": {
+        "operator": "应",
+        "value": "对工程性能是否符合规范规定进行判定",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "强制性工程建设规范",
+      "attribute": "执行条件",
+      "constraint": {
+        "operator": "应",
+        "value": "作为各方主体落实责任的必要条件",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "拟采用的新技术",
+      "attribute": "应用条件",
+      "constraint": {
+        "operator": "应当",
+        "value": "进行论证确保达到工程性能要求",
+        "strictness": "应",
+        "condition": "当在强制性规范或推荐性标准中没有相关规定时"
+      }
+    },
+    {
+      "object": "拟采用的新技术",
+      "attribute": "应用条件",
+      "constraint": {
+        "operator": "应",
+        "value": "满足环境保护、卫生健康、经济社会管理、能源资源节约与合理利用等基本要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.1.1": [
+    {
+      "object": "民用建筑",
+      "attribute": "基本原则、功能及性能总体目标要求",
+      "constraint": {
+        "operator": "应遵循",
+        "value": "本条规定的",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.1.2": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "符合本条的基本要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应",
+        "value": "第4.1节",
+        "strictness": "应",
+        "condition": "安全的具体要求"
+      }
+    }
+  ],
+  "2.1.3": [
+    {
+      "object": "居住建筑",
+      "attribute": "基本功能的目标要求",
+      "constraint": {
+        "operator": "应",
+        "value": "本规范其他章节的相关要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "居住建筑",
+      "attribute": "日照要求",
+      "constraint": {
+        "operator": "不应",
+        "value": "强制性要求",
+        "strictness": "不应",
+        "condition": "根据各类型项目规范的具体规定"
+      }
+    },
+    {
+      "object": "居住建筑",
+      "attribute": "分类",
+      "constraint": {
+        "operator": "应",
+        "value": "住宅类居住建筑和非住宅类居住建筑两类",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "住宅类居住建筑",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "应",
+        "value": "供居住使用的住宅类场所",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "非住宅类居住建筑",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "应",
+        "value": "供居住使用的非住宅类场所",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.1.4": [],
+  "2.1.5": [
+    {
+      "object": "功能场所",
+      "attribute": "安全、卫生条件",
+      "constraint": {
+        "operator": "不应降低",
+        "value": "其他功能场所的安全、卫生标准",
+        "strictness": "不应",
+        "condition": "同一建筑内设置多种功能场所时"
+      }
+    },
+    {
+      "object": "功能场所",
+      "attribute": "建设原则",
+      "constraint": {
+        "operator": "应",
+        "value": "就高不就低",
+        "strictness": "应",
+        "condition": "各功能场所不能有效分隔时"
+      }
+    },
+    {
+      "object": "污染、辐射源",
+      "attribute": "安全防护措施",
+      "constraint": {
+        "operator": "应",
+        "value": "防止各类污染物对环境、味觉、粉尘的污染，防止噪声、光污染及电离辐射设备侵害",
+        "strictness": "应",
+        "condition": "避免对其他功能场所活动的人员造成侵害"
+      }
+    },
+    {
+      "object": "防护对象",
+      "attribute": "安全防范措施",
+      "constraint": {
+        "operator": "应",
+        "value": "与风险等级相适应的不同措施",
+        "strictness": "应",
+        "condition": "使用目的、所处位置不同导致安全风险差异时"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "复杂综合类民用建筑的安全、卫生基本要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.1.6": [
+    {
+      "object": "民用建筑",
+      "attribute": "设备设施配置",
+      "constraint": {
+        "operator": "应",
+        "value": "给水、排水、供暖、通风、供电、通信等相应的设备设施",
+        "strictness": "应",
+        "condition": "根据项目具体情况"
+      }
+    },
+    {
+      "object": "严寒、寒冷地区的民用建筑",
+      "attribute": "供暖设备配置",
+      "constraint": {
+        "operator": "应",
+        "value": "配置供暖设备",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.1.7": [
+    {
+      "object": "民用建筑的安全标志和导向标识系统",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "符合",
+        "value": "国家标准",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "民用建筑设置安全标志和导向标识系统",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.2.1": [
+    {
+      "object": "民用建筑空间",
+      "attribute": "基本抵御灾害的能力",
+      "constraint": {
+        "operator": "应",
+        "value": [
+          "防火",
+          "抗震",
+          "防洪涝",
+          "抗风雪",
+          "防空",
+          "防雷击"
+        ],
+        "strictness": "应",
+        "condition": "具有最基本的抵御灾害能力"
+      }
+    },
+    {
+      "object": "民用建筑空间",
+      "attribute": "提高相应的抵御能力",
+      "constraint": {
+        "operator": "可",
+        "value": "根据具体项目的重要性、特点、性质、所在地域的自然条件等情况",
+        "strictness": "可"
+      }
+    },
+    {
+      "object": "民用建筑结构",
+      "attribute": "设计工作年限",
+      "constraint": {
+        "operator": "应保证",
+        "value": 5,
+        "strictness": "应",
+        "unit": "年",
+        "condition": "临时性建筑"
+      }
+    },
+    {
+      "object": "民用建筑结构",
+      "attribute": "设计工作年限",
+      "constraint": {
+        "operator": "应保证",
+        "value": 25,
+        "strictness": "应",
+        "unit": "年",
+        "condition": "易于替换结构构件的建筑"
+      }
+    },
+    {
+      "object": "民用建筑结构",
+      "attribute": "设计工作年限",
+      "constraint": {
+        "operator": "应保证",
+        "value": 50,
+        "strictness": "应",
+        "unit": "年",
+        "condition": "普通建筑和构筑物"
+      }
+    },
+    {
+      "object": "民用建筑结构",
+      "attribute": "设计工作年限",
+      "constraint": {
+        "operator": "应保证",
+        "value": 100,
+        "strictness": "应",
+        "unit": "年",
+        "condition": "纪念性建筑和特别重要的建筑"
+      }
+    },
+    {
+      "object": "民用建筑",
+      "attribute": "继续使用",
+      "constraint": {
+        "operator": "应",
+        "value": "鉴定并根据鉴定结论作相应处理",
+        "strictness": "应",
+        "condition": "达到设计工作年限"
+      }
+    }
+  ],
+  "2.2.2": [
+    {
+      "object": "民用建筑的结构",
+      "attribute": "设计工作年限",
+      "constraint": {
+        "operator": "应",
+        "value": "相应的设计工作年限要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.2.3": [
+    {
+      "object": "民用建筑具有无障碍性能的设施",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "保证系统性",
+        "strictness": "应",
+        "condition": "一个项目中设置的具有无障碍性能的设施之间"
+      }
+    },
+    {
+      "object": "新建的或多个具有无障碍性能的设施",
+      "attribute": "衔接要求",
+      "constraint": {
+        "operator": "应",
+        "value": "保证连贯性、系统性",
+        "strictness": "应",
+        "condition": "与具有无障碍性能的设施之间衔接时"
+      }
+    }
+  ],
+  "2.2.4": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "对顶棚装饰、吊挂的设备设施或建筑物外墙装饰面层、构件、门窗等室内外装修材料及装饰构件的安全性提出要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑物外墙装饰面层",
+      "attribute": "面板面积",
+      "constraint": {
+        "operator": "严格控制",
+        "value": "不应过大",
+        "strictness": "应",
+        "condition": "当装饰面层为脆性材料时（如玻璃幕墙、石材幕墙、人造板幕墙的瓷板/陶板/微晶玻璃板等）"
+      }
+    },
+    {
+      "object": "建筑物外墙装饰面层",
+      "attribute": "防坠落措施",
+      "constraint": {
+        "operator": "采取",
+        "value": "有效的防坠落措施",
+        "strictness": "应",
+        "condition": "当装饰面层为脆性材料时（如玻璃幕墙、石材幕墙、人造板幕墙的瓷板/陶板/微晶玻璃板等）"
+      }
+    }
+  ],
+  "2.2.5": [
+    {
+      "object": "建筑主体、建筑设备与建筑构配件",
+      "attribute": "模数化、标准化",
+      "constraint": {
+        "operator": "应",
+        "value": "推行",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑",
+      "attribute": "采用装配式技术",
+      "constraint": {
+        "operator": "应优先",
+        "value": "采用",
+        "strictness": "应",
+        "condition": "在有条件时"
+      }
+    }
+  ],
+  "2.2.6": [
+    {
+      "object": "民用建筑室外公共场地、建筑空间、建筑部件及公用设备和设施",
+      "attribute": "维护管理要求",
+      "constraint": {
+        "operator": "应",
+        "value": "进行日常维护、检修、更新（如防水、结构加固、管道维修等）、监管（如监管更改结构的装修等）",
+        "strictness": "应",
+        "condition": "保证民用建筑正常使用，物业管理公司的重要工作内容"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "对建筑面积计算进行原则性规定",
+        "strictness": "应",
+        "condition": "维护社会公平正义、保障公众权益和公众利益"
+      }
+    }
+  ],
+  "3.1.1": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "作出规定",
+        "strictness": "应",
+        "condition": "面积计算的界面"
+      }
+    },
+    {
+      "object": "建筑面积",
+      "attribute": "计算方式",
+      "constraint": {
+        "operator": "应",
+        "value": "为建筑各自然层面积的总和",
+        "strictness": "应",
+        "condition": "非单层建筑"
+      }
+    },
+    {
+      "object": "楼（地）面处",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "应",
+        "value": "为楼（地）面的设计完成面",
+        "strictness": "应",
+        "condition": "非单层建筑"
+      }
+    },
+    {
+      "object": "楼（地）面处",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "应",
+        "value": "为混凝土垫层顶面",
+        "strictness": "应",
+        "condition": "没有结构楼板的地面"
+      }
+    },
+    {
+      "object": "外围护结构",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "应",
+        "value": "为外墙",
+        "strictness": "应",
+        "condition": "包括玻璃幕墙、金属幕墙、石材幕墙、人造板材幕墙等"
+      }
+    },
+    {
+      "object": "外表面",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "应",
+        "value": "为外围护结构的设计完成面",
+        "strictness": "应",
+        "condition": "建筑外围护结构由墙体、保温层、饰面层组成"
+      }
+    },
+    {
+      "object": "外表面",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "应",
+        "value": "为幕墙面板外边线",
+        "strictness": "应",
+        "condition": "幕墙作为外围护结构时"
+      }
+    }
+  ],
+  "3.1.2": [
+    {
+      "object": "总建筑面积",
+      "attribute": "计算方法",
+      "constraint": {
+        "operator": "等于",
+        "value": [
+          "地上建筑面积",
+          "地下建筑面积"
+        ],
+        "strictness": "应",
+        "unit": "m²",
+        "condition": "总建筑面积计算"
+      }
+    },
+    {
+      "object": "地上和地下建筑面积",
+      "attribute": "计算要求",
+      "constraint": {
+        "operator": "应分别计算",
+        "value": "独立计算",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "室外设计地坪以上的建筑空间",
+      "attribute": "建筑面积计入",
+      "constraint": {
+        "operator": "应计入",
+        "value": "地上建筑面积",
+        "strictness": "应",
+        "condition": "位于室外设计地坪以上"
+      }
+    },
+    {
+      "object": "室外设计地坪以下的建筑空间",
+      "attribute": "建筑面积计入",
+      "constraint": {
+        "operator": "应计入",
+        "value": "地下建筑面积",
+        "strictness": "应",
+        "condition": "位于室外设计地坪以下"
+      }
+    }
+  ],
+  "3.1.4": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "按建筑空间的基本特征计算建筑面积",
+        "strictness": "应",
+        "condition": "本条"
+      }
+    },
+    {
+      "object": "建筑空间",
+      "attribute": "结构类型",
+      "constraint": {
+        "operator": "不应为",
+        "value": "临时性结构",
+        "strictness": "不应",
+        "condition": "计算建筑面积的前提条件"
+      }
+    },
+    {
+      "object": "建筑空间",
+      "attribute": "顶盖类型",
+      "constraint": {
+        "operator": "应为",
+        "value": "永久性顶盖",
+        "strictness": "应",
+        "condition": "计算建筑面积的前提条件"
+      }
+    },
+    {
+      "object": "建筑空间",
+      "attribute": "结构层高或斜面结构板顶高度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 2.2,
+        "unit": "m",
+        "strictness": "不应",
+        "condition": "计算建筑面积的前提条件"
+      }
+    },
+    {
+      "object": "室内非上人顶盖",
+      "attribute": "荷载",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 0.5,
+        "unit": "kN/m²",
+        "strictness": "不应",
+        "condition": "有围护结构且点荷载不大于1kN"
+      }
+    },
+    {
+      "object": "建筑内的楼梯（间）、电梯井、提物井、管道井、通风排气竖井、烟道",
+      "attribute": "建筑面积计算方式",
+      "constraint": {
+        "operator": "应",
+        "value": "按建筑自然层计算",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "由墙、柱围合的雨篷、车棚、货棚、站台、有顶盖平台、有顶盖空中花园",
+      "attribute": "是否计入建筑面积",
+      "constraint": {
+        "operator": "应",
+        "value": "计入",
+        "strictness": "应",
+        "condition": "由墙、柱围合"
+      }
+    },
+    {
+      "object": "由单排柱或独立柱支撑的室外连廊、车棚、货棚、站台、室外场馆看台雨篷、室外楼梯",
+      "attribute": "是否计入建筑面积",
+      "constraint": {
+        "operator": "应",
+        "value": "计入",
+        "strictness": "应",
+        "condition": "由单排柱或独立柱支撑"
+      }
+    },
+    {
+      "object": "无柱的室外挑廊、连廊、檐廊、出挑的无柱室外楼梯、出挑的有顶盖空中花园",
+      "attribute": "是否计入建筑面积",
+      "constraint": {
+        "operator": "应",
+        "value": "计入",
+        "strictness": "应",
+        "condition": "无柱且不包含无柱雨篷"
+      }
+    }
+  ],
+  "3.1.5": [
+    {
+      "object": "阳台面积",
+      "attribute": "计算原则",
+      "constraint": {
+        "operator": "应",
+        "value": "依据阳台的基本定义",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.1.6": [
+    {
+      "object": "建筑空间",
+      "attribute": "结构层高或斜面结构板顶高度",
+      "constraint": {
+        "operator": "<",
+        "value": 2.2,
+        "strictness": "不应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "无顶盖的建筑空间",
+      "attribute": "是否无顶盖",
+      "constraint": {
+        "operator": "应",
+        "value": "不计算建筑面积",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "附属在建筑外围护结构的构（配）件",
+      "attribute": "是否附属",
+      "constraint": {
+        "operator": "应",
+        "value": "不计算建筑面积",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "建筑出挑部分的下部空间",
+      "attribute": "是否属于该类型",
+      "constraint": {
+        "operator": "应",
+        "value": "不计算建筑面积",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "建筑物中用作城市街巷通行的公共交通空间",
+      "attribute": "是否属于该类型",
+      "constraint": {
+        "operator": "应",
+        "value": "不计算建筑面积",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "独立于建筑物之外的各类构筑物",
+      "attribute": "是否独立",
+      "constraint": {
+        "operator": "应",
+        "value": "不计算建筑面积",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "功能空间使用面积",
+      "attribute": "计算方法",
+      "constraint": {
+        "operator": "应",
+        "value": "按墙体内表面（不含饰面层）围合的净面积计算",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "功能单元使用面积",
+      "attribute": "计算方法",
+      "constraint": {
+        "operator": "应",
+        "value": "为各功能空间使用面积之和",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "功能单元墙体面积",
+      "attribute": "计算方法",
+      "constraint": {
+        "operator": "应",
+        "value": "公共墙按水平投影面积的一半计入",
+        "strictness": "应",
+        "condition": "功能单元之间的分隔墙或与公共建筑空间的分隔墙"
+      }
+    },
+    {
+      "object": "功能单元阳台面积",
+      "attribute": "计算方法",
+      "constraint": {
+        "operator": "应",
+        "value": "按围护设施外表面所围空间水平投影面积的1/2计算",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "封闭阳台",
+      "attribute": "计算方法",
+      "constraint": {
+        "operator": "应",
+        "value": "按外围护结构外表面所围空间的水平投影面积计算全面积",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑高度",
+      "attribute": "起算点",
+      "constraint": {
+        "operator": "应",
+        "value": "按室外设计地坪至屋面檐口（坡屋面最低点）的高度计算",
+        "strictness": "应",
+        "condition": "坡屋顶建筑"
+      }
+    },
+    {
+      "object": "建筑高度",
+      "attribute": "计算方法",
+      "constraint": {
+        "operator": "应",
+        "value": "同一建筑物有多种屋面形式或多个室外设计地坪时，取最大值",
+        "strictness": "应",
+        "condition": "不包含地下室的下沉庭院"
+      }
+    },
+    {
+      "object": "建筑高度",
+      "attribute": "计算方法",
+      "constraint": {
+        "operator": "应",
+        "value": "按建筑围护结构外表面与室外设计地坪交界的最低处起算",
+        "strictness": "应",
+        "condition": "坡地建筑"
+      }
+    },
+    {
+      "object": "建筑高度",
+      "attribute": "计算方法",
+      "constraint": {
+        "operator": "应",
+        "value": "按建（构）筑物的最高点计算",
+        "strictness": "应",
+        "condition": "航空、通信安全控制区或历史建筑保护区"
+      }
+    },
+    {
+      "object": "建筑高度",
+      "attribute": "计算范围",
+      "constraint": {
+        "operator": "应",
+        "value": "包括建筑屋顶的局部突出物",
+        "strictness": "应",
+        "condition": "航空、通信安全控制区或历史建筑保护区"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "与防火规范中的建筑高度计算方法有区别",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.1.7": [
+    {
+      "object": "功能空间使用面积",
+      "attribute": "计算方法",
+      "constraint": {
+        "operator": "应按",
+        "value": "墙体内表面所围合空间的水平投影面积",
+        "strictness": "应",
+        "unit": "㎡",
+        "condition": "无"
+      }
+    }
+  ],
+  "3.1.8": [
+    {
+      "object": "功能单元使用面积",
+      "attribute": "计算方法",
+      "constraint": {
+        "operator": "应按",
+        "value": "各功能空间使用面积之和",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应符合",
+        "value": "功能单元使用面积计算规则",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.1.9": [
+    {
+      "object": "功能单元建筑面积",
+      "attribute": "计算方法",
+      "constraint": {
+        "operator": "等于",
+        "value": [
+          "功能单元使用面积",
+          "功能单元墙体水平投影面积",
+          "功能单元内阳台面积"
+        ],
+        "strictness": "应",
+        "unit": null,
+        "condition": "按各部分面积之和计算"
+      }
+    }
+  ],
+  "3.2.1": [
+    {
+      "object": "平屋顶建筑",
+      "attribute": "建筑高度的计算方法",
+      "constraint": {
+        "operator": "应",
+        "value": "室外设计地坪至建筑物女儿墙顶点的高度",
+        "strictness": "应",
+        "unit": "m",
+        "condition": "有女儿墙的情况"
+      }
+    },
+    {
+      "object": "无女儿墙的建筑",
+      "attribute": "建筑高度的计算方法",
+      "constraint": {
+        "operator": "应",
+        "value": "至其屋面檐口顶点的高度",
+        "strictness": "应",
+        "unit": "m",
+        "condition": "无女儿墙的情况"
+      }
+    }
+  ],
+  "3.2.2": [
+    {
+      "object": "坡屋顶建筑",
+      "attribute": "檐口及屋脊高度计算",
+      "constraint": {
+        "operator": "应",
+        "value": "分别计算",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "檐口高度",
+      "attribute": "计算方法",
+      "constraint": {
+        "operator": "应",
+        "value": "按室外设计地坪至屋面檐口或坡屋面最低点的高度计算",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "屋脊高度",
+      "attribute": "计算方法",
+      "constraint": {
+        "operator": "应",
+        "value": "按室外设计地坪至屋脊的高度计算",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.2.3": [
+    {
+      "object": "建筑",
+      "attribute": "建筑高度的计算",
+      "constraint": {
+        "operator": "应",
+        "value": "分别计算后取最大值",
+        "strictness": "应",
+        "condition": "当同一座建筑有多种屋面形式，或多个室外设计地坪时"
+      }
+    }
+  ],
+  "3.2.4": [
+    {
+      "object": "建筑",
+      "attribute": "建筑高度",
+      "constraint": {
+        "operator": "应按",
+        "value": "建筑物室外设计地坪至建（构）筑物最高点",
+        "strictness": "应",
+        "condition": "位于机场、广播电视、电信、微波通信、气象台、卫星地面站、军事要塞等设施的技术作业控制区内及机场航线控制范围内"
+      }
+    }
+  ],
+  "3.2.5": [
+    {
+      "object": "历史建筑及保护规划区内的建筑",
+      "attribute": "建筑高度计算方法",
+      "constraint": {
+        "operator": "应",
+        "value": "建筑物室外设计地坪至建（构）筑物最高点",
+        "strictness": "应",
+        "condition": "位于历史文化名城名镇名村、历史文化街区、文物保护单位、风景名胜区、自然保护区的保护规划区内"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "历史建筑及保护规划区内的建筑高度计算",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.2.6": [
+    {
+      "object": "屋顶设备用房及其他局部突出屋面用房",
+      "attribute": "总面积",
+      "constraint": {
+        "operator": "不应大于",
+        "value": "屋面面积的1/4",
+        "strictness": "应",
+        "unit": null,
+        "condition": "当总面积不超过屋面面积的1/4时"
+      }
+    },
+    {
+      "object": "建筑高度",
+      "attribute": "计算",
+      "constraint": {
+        "operator": "不应计入",
+        "value": "屋顶设备用房及其他局部突出屋面用房",
+        "strictness": "应",
+        "unit": null,
+        "condition": "当总面积不超过屋面面积的1/4时"
+      }
+    },
+    {
+      "object": "民用建筑的室内净高",
+      "attribute": "最低要求",
+      "constraint": {
+        "operator": "应满足",
+        "value": "各类型功能场所空间净高的最低要求",
+        "strictness": "应",
+        "unit": null,
+        "condition": "保证安全、人身健康、公众权益和公共利益"
+      }
+    },
+    {
+      "object": "通用空间的室内净高",
+      "attribute": "最低要求",
+      "constraint": {
+        "operator": "应符合",
+        "value": "规定",
+        "strictness": "应",
+        "unit": null,
+        "condition": "如地下室、局部夹层、公共走道、建筑避难区、架空层"
+      }
+    }
+  ],
+  "3.2.7": [
+    {
+      "object": "地下室、局部夹层、公共走道、建筑避难区、架空层等有人员正常活动的场所",
+      "attribute": "最低处室内净高",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 2.0,
+        "strictness": "不应",
+        "unit": "m",
+        "condition": "有人员正常活动的场所"
+      }
+    },
+    {
+      "object": "建筑的室内净高",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "满足各类型功能场所空间净高的最低要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.1.1": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "生态环境安全的控制性目标要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑设计",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "考虑建筑所在地的地理气候环境特征",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑设计",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "充分利用场地条件和自然资源解决自然通风、日照、节约能耗等问题",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "新建建筑",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "不应",
+        "value": "破坏原有生态环境",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "建筑环境",
+      "attribute": "优化处理",
+      "constraint": {
+        "operator": "应",
+        "value": "进一步提升室外环境质量",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.1.2": [
+    {
+      "object": "建筑设计前期",
+      "attribute": "原有土地及周围环境状况",
+      "constraint": {
+        "operator": "应",
+        "value": "关注",
+        "strictness": "应",
+        "condition": "涉及人民生命财产安全、生态环境安全、卫生健康方面的控制性要求"
+      }
+    },
+    {
+      "object": "土壤和水体中的有害物质",
+      "attribute": "检测评估",
+      "constraint": {
+        "operator": "应",
+        "value": "进行",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "存在污染的土壤和水体",
+      "attribute": "处理",
+      "constraint": {
+        "operator": "应",
+        "value": "有效处理",
+        "strictness": "应",
+        "condition": "避免污染隐患危害新建建筑物中使用人群的健康"
+      }
+    }
+  ],
+  "4.1.3": [
+    {
+      "object": "医院和实验室建筑",
+      "attribute": "医疗或实验废物和废水",
+      "constraint": {
+        "operator": "应",
+        "value": "采取有效环保处理措施",
+        "strictness": "应",
+        "condition": "避免对建筑本身和周围环境构成危害"
+      }
+    },
+    {
+      "object": "锅炉房和机电设备机房",
+      "attribute": "烟废气和噪声",
+      "constraint": {
+        "operator": "应",
+        "value": "采取有效环保处理措施",
+        "strictness": "应",
+        "condition": "避免对建筑本身和周围环境构成危害"
+      }
+    },
+    {
+      "object": "幕墙玻璃及金属材料面板",
+      "attribute": "反射光",
+      "constraint": {
+        "operator": "应",
+        "value": "采取有效环保处理措施",
+        "strictness": "应",
+        "condition": "避免对建筑本身和周围环境构成危害"
+      }
+    },
+    {
+      "object": "建筑设计",
+      "attribute": "处理污染源",
+      "constraint": {
+        "operator": "应",
+        "value": "采取有效环保处理措施",
+        "strictness": "应",
+        "condition": "针对建筑本体在建设或使用中产生的各类污染源"
+      }
+    }
+  ],
+  "4.1.4": [
+    {
+      "object": "建设项目",
+      "attribute": "与危险源的安全距离",
+      "constraint": {
+        "operator": "应",
+        "value": "一定的",
+        "strictness": "应",
+        "unit": "m",
+        "condition": "与周围的危险源或项目自身的危险源之间"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "涉及",
+        "value": "人民生命财产安全、人身健康、工程安全的控制性要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.1.5": [
+    {
+      "object": "场地设计标高",
+      "attribute": "设计标高",
+      "constraint": {
+        "operator": "不应低于",
+        "value": "城市的设计防洪、防涝水位标高",
+        "strictness": "不应",
+        "unit": "m",
+        "condition": "无"
+      }
+    },
+    {
+      "object": "沿江、河、湖、海岸或受洪水、潮水泛滥威胁的地区",
+      "attribute": "场地设计标高",
+      "constraint": {
+        "operator": "不应低于",
+        "value": "设计洪水位0.50",
+        "strictness": "不应",
+        "unit": "m",
+        "condition": "除设有可靠防洪堤、坝的城市、街区外"
+      }
+    },
+    {
+      "object": "沿江、河、湖、海岸或受洪水、潮水泛滥威胁的地区",
+      "attribute": "防洪措施",
+      "constraint": {
+        "operator": "应",
+        "value": "采取相应的防洪措施",
+        "strictness": "应",
+        "unit": null,
+        "condition": "当场地设计标高低于设计洪水位0.50m时"
+      }
+    },
+    {
+      "object": "有内涝威胁的用地",
+      "attribute": "防排内涝水措施",
+      "constraint": {
+        "operator": "应",
+        "value": "采取可靠的防、排内涝水措施",
+        "strictness": "应",
+        "unit": null,
+        "condition": "无"
+      }
+    },
+    {
+      "object": "有内涝威胁的用地",
+      "attribute": "设计标高",
+      "constraint": {
+        "operator": "不应低于",
+        "value": "内涝水位0.50",
+        "strictness": "不应",
+        "unit": "m",
+        "condition": "当未采取可靠的防、排内涝水措施时"
+      }
+    },
+    {
+      "object": "场地选择和设计",
+      "attribute": "考虑场地与相邻基地的关系",
+      "constraint": {
+        "operator": "应",
+        "value": "充分考虑",
+        "strictness": "应",
+        "unit": null,
+        "condition": "无"
+      }
+    },
+    {
+      "object": "场地选择和设计",
+      "attribute": "雨水排放",
+      "constraint": {
+        "operator": "不应",
+        "value": "将本基地的雨水排向相邻基地",
+        "strictness": "不应",
+        "unit": null,
+        "condition": "无"
+      }
+    },
+    {
+      "object": "场地选择和设计",
+      "attribute": "外部水进入",
+      "constraint": {
+        "operator": "不应",
+        "value": "让本基地以外的过境河流水和雨水进入而产生内涝",
+        "strictness": "不应",
+        "unit": null,
+        "condition": "无"
+      }
+    },
+    {
+      "object": "场地设计标高",
+      "attribute": "标高低于市政道路",
+      "constraint": {
+        "operator": "应采取",
+        "value": "有效措施（雨水回收、下凹式绿地、合理设置雨水外排设施）",
+        "strictness": "应",
+        "unit": null,
+        "condition": "当场地设计标高低于市政道路标高时"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "涉及人民生命财产安全、人身健康、工程安全的控制性要求",
+        "strictness": "应",
+        "unit": null,
+        "condition": "无"
+      }
+    }
+  ],
+  "4.1.6": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "特指大型、特大型交通、文化、体育、娱乐、商业等人员密集公共建筑的建筑基地的控制要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "人员密集公共建筑",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "应符合",
+        "value": "文化设施（公共图书馆、博物馆、美术馆、展览馆、会展中心、文化活动中心、文化馆、青少年宫、儿童活动中心、老年活动中心）；体育设施（体育场馆、游泳场馆、各类球场）；娱乐康体设施（剧院、音乐厅、电影院、溜冰场）",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "4.2节",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应符合",
+        "value": "为满足经济社会管理及公众权益、公众利益而作出的底线规定",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.2.1": [
+    {
+      "object": "建（构）筑物及其附属设施",
+      "attribute": "与道路红线或用地红线的平面控制规定",
+      "constraint": {
+        "operator": "符合",
+        "value": "规划主管部门依据相关法规给出的控制线",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.2.2": [
+    {
+      "object": "地面建（构）筑物主体",
+      "attribute": "布置",
+      "constraint": {
+        "operator": "不应超出",
+        "value": "建筑控制线",
+        "strictness": "不应",
+        "condition": "包括裙楼的外墙边线"
+      }
+    },
+    {
+      "object": "建（构）筑物的主体",
+      "attribute": "位置",
+      "constraint": {
+        "operator": "不得突出",
+        "value": "建筑控制线",
+        "strictness": "不得",
+        "condition": "除地下室、窗井、建筑入口的台阶、坡道、雨篷等以外"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "依据相关法规等对地面建（构）筑物主体布置提出控制线",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.2.3": [
+    {
+      "object": "骑楼、建筑连接体和沿道路红线悬挑建筑的下方",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "作为城市公共空间使用",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "骑楼、建筑连接体和沿道路红线悬挑建筑的下方",
+      "attribute": "净空高度",
+      "constraint": {
+        "operator": "应确保",
+        "value": "满足交通车辆和消防救援车通行及人流活动需求",
+        "strictness": "应",
+        "condition": "作为城市公共空间使用，可能有交通车辆和消防救援车通行，也可能是大量人流活动之地"
+      }
+    },
+    {
+      "object": "骑楼、建筑连接体和沿道路红线悬挑建筑的下方",
+      "attribute": "设置设施",
+      "constraint": {
+        "operator": "不应设置",
+        "value": "影响公共卫生及安全的设施",
+        "strictness": "不应",
+        "condition": "如空调室外机或排气、排烟口等排出的热风或有害气体影响环境卫生"
+      }
+    },
+    {
+      "object": "骑楼、建筑连接体和沿道路红线悬挑建筑的下方",
+      "attribute": "高空坠物",
+      "constraint": {
+        "operator": "应避免和防止",
+        "value": "高空坠物",
+        "strictness": "应",
+        "condition": "保证公共场所的安全"
+      }
+    }
+  ],
+  "4.3.1": [
+    {
+      "object": "基地内道路",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "满足功能、性能的基本要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "基地内道路",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "合理确定道路形式、宽度、坡度和无障碍设施",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "基地内道路",
+      "attribute": "通行安全",
+      "constraint": {
+        "operator": "应",
+        "value": "确保车、人通行安全",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "基地内道路",
+      "attribute": "消防要求",
+      "constraint": {
+        "operator": "应",
+        "value": "满足消防救援要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.3.2": [
+    {
+      "object": "基地内道路",
+      "attribute": "连通性",
+      "constraint": {
+        "operator": "应",
+        "value": "顺畅、便捷、合理",
+        "strictness": "应",
+        "condition": "满足交通、疏散、消防救援等基本需求"
+      }
+    }
+  ],
+  "4.3.3": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "针对基地内车库出入口与连接道路间的交通安全提出措施要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "缓冲段",
+      "attribute": "长度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 5.5,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "连接基地内主要道路交叉路口或高架路"
+      }
+    },
+    {
+      "object": "缓冲段",
+      "attribute": "长度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 5.5,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "车库出入口与基地内主要道路垂直"
+      }
+    },
+    {
+      "object": "缓冲车道",
+      "attribute": "长度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 5.5,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "车库出入口与基地内主要道路平行"
+      }
+    },
+    {
+      "object": "缓冲段",
+      "attribute": "长度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 7.5,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "连接基地外城市道路"
+      }
+    }
+  ],
+  "4.3.4": [
+    {
+      "object": "基地出入口",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "不应",
+        "value": "直接连接",
+        "strictness": "应",
+        "condition": "城市快速路的机动车交通流量大、车速快"
+      }
+    },
+    {
+      "object": "基地出入口",
+      "attribute": "与中、小学校和幼儿园的距离",
+      "constraint": {
+        "operator": "不应小于",
+        "value": "规定值",
+        "strictness": "应",
+        "condition": "上学、放学时间段人流集中且出入人流量大"
+      }
+    },
+    {
+      "object": "基地的机动车出入口",
+      "attribute": "视距要求",
+      "constraint": {
+        "operator": "应符合",
+        "value": "确保直行车辆辨识出入口位置且便于观察城市道路上来往车辆",
+        "strictness": "应",
+        "condition": "保障出入口安全"
+      }
+    }
+  ],
+  "4.3.5": [
+    {
+      "object": "基地内道路",
+      "attribute": "限速要求",
+      "constraint": {
+        "operator": "应",
+        "value": "明确限速",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "基地内道路",
+      "attribute": "通达要求",
+      "constraint": {
+        "operator": "应",
+        "value": "通达",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "路边布置的绿化",
+      "attribute": "视距要求",
+      "constraint": {
+        "operator": "应符合",
+        "value": "视距要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "路边布置的建筑物",
+      "attribute": "视距要求",
+      "constraint": {
+        "operator": "应符合",
+        "value": "视距要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "有货物装卸的公共建筑的装卸车位",
+      "attribute": "位置设置",
+      "constraint": {
+        "operator": "应",
+        "value": "方便装卸货物且不影响交通通行",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.3.6": [
+    {
+      "object": "基地内机动车道路",
+      "attribute": "最小宽度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": "最低要求",
+        "strictness": "应",
+        "condition": "基地内"
+      }
+    },
+    {
+      "object": "回车场地",
+      "attribute": "设置条件",
+      "constraint": {
+        "operator": "应符合",
+        "value": "最低要求",
+        "strictness": "应",
+        "condition": "基地内"
+      }
+    }
+  ],
+  "4.4.1": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "符合安全、健康方面的最基本控制性目标要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "人行道、广场地面的硬质铺装",
+      "attribute": "防滑措施",
+      "constraint": {
+        "operator": "采取",
+        "value": "选用防滑材料等措施",
+        "strictness": "应",
+        "condition": "从行走、活动安全的角度出发"
+      }
+    },
+    {
+      "object": "铺装的面层材料",
+      "attribute": "防滑性能",
+      "constraint": {
+        "operator": "应满足",
+        "value": "使用要求",
+        "strictness": "应",
+        "condition": "干态和湿态环境下"
+      }
+    }
+  ],
+  "4.4.2": [
+    {
+      "object": "道路和广场",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "适用于",
+        "value": "有机动车通行的道路和广场",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "道路和广场",
+      "attribute": "结构强度",
+      "constraint": {
+        "operator": "应根据",
+        "value": "车辆的荷载",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "道路和广场",
+      "attribute": "面层厚度",
+      "constraint": {
+        "operator": "应根据",
+        "value": "车辆的荷载",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "面层材料",
+      "attribute": "性能要求",
+      "constraint": {
+        "operator": "应具有",
+        "value": "足够的强度、耐磨、防滑性能",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.4.3": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "针对非淤泥底的人工景观水池",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "人工景观水池",
+      "attribute": "安全防护措施",
+      "constraint": {
+        "operator": "或",
+        "value": [
+          {
+            "operator": "不应大于",
+            "value": 0.5,
+            "strictness": "不应",
+            "unit": "m",
+            "condition": "近岸2.0m范围内"
+          },
+          {
+            "operator": "应设置",
+            "value": "安全护栏",
+            "strictness": "应"
+          }
+        ]
+      }
+    },
+    {
+      "object": "引入自然水系的水体",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应符合",
+        "value": "园林项目规范的规定",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "儿童戏水池",
+      "attribute": "最深处水深",
+      "constraint": {
+        "operator": "不应超过",
+        "value": 0.35,
+        "strictness": "不应",
+        "unit": "m"
+      }
+    }
+  ],
+  "4.5.1": [
+    {
+      "object": "有污染性排风口",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "符合确保卫生、健康安全的要求",
+        "strictness": "应",
+        "condition": "本条适用范围"
+      }
+    }
+  ],
+  "4.5.2": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "工程安全的控制性要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "新建附属构件",
+      "attribute": "连接方式",
+      "constraint": {
+        "operator": "必须",
+        "value": "与建筑主体结构牢固连接",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "后加附属构件",
+      "attribute": "安装要求",
+      "constraint": {
+        "operator": "不应",
+        "value": "破坏原有的结构安全",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "外墙附属构件",
+      "attribute": "安全措施",
+      "constraint": {
+        "operator": "必须",
+        "value": "采取防坠落的安全措施",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "空调室外机",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "考虑方便安装、更换和维护，利于通风，满足热工要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "附属构件",
+      "attribute": "性能要求",
+      "constraint": {
+        "operator": "应",
+        "value": "符合防火、防水、防噪声、保温、隔热、防光污染、防雷击等性能",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.5.3": [
+    {
+      "object": "垃圾收集站房",
+      "attribute": "空间高度和面积",
+      "constraint": {
+        "operator": "应",
+        "value": "合理确定",
+        "strictness": "应",
+        "condition": "根据建设项目的类型、特点和垃圾的储存量"
+      }
+    },
+    {
+      "object": "垃圾收集站房",
+      "attribute": "清洁设施设置",
+      "constraint": {
+        "operator": "应设置",
+        "value": "必要的清洁、垃圾处理设施",
+        "strictness": "应",
+        "condition": "减少对周围环境的影响"
+      }
+    },
+    {
+      "object": "基地",
+      "attribute": "场地条件",
+      "constraint": {
+        "operator": "应提供",
+        "value": "必要的场地条件",
+        "strictness": "应",
+        "condition": "为环卫垃圾车装载、运输垃圾"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应符合",
+        "value": "人身健康、生态环境安全的控制性要求",
+        "strictness": "应",
+        "condition": "落实国家垃圾分类、减少污染、浪费的措施"
+      }
+    }
+  ],
+  "5.1.1": [
+    {
+      "object": "建筑出入口",
+      "attribute": "功能、性能",
+      "constraint": {
+        "operator": "应",
+        "value": "目标要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.1.2": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "建筑采用落地玻璃时的安全要求",
+        "strictness": "应",
+        "condition": "关于人民生命财产安全、人身健康、工程安全的控制性要求"
+      }
+    }
+  ],
+  "5.1.3": [
+    {
+      "object": "建筑与室外相连的出入口",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "所有与室外相连的出入口，包括开敞露台、阳台、屋顶等处的出入口",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑与室外相连的出入口",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "采取防止雨水倒灌的措施",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.2.1": [
+    {
+      "object": "台阶、人行坡道",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "符合最基本安全要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.2.2": [
+    {
+      "object": "建筑物主入口的室外台阶踏步",
+      "attribute": "踏步宽度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 0.3,
+        "strictness": "不应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "建筑物主入口的室外台阶踏步",
+      "attribute": "踏步高度",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 0.15,
+        "strictness": "不应",
+        "unit": "m"
+      }
+    }
+  ],
+  "5.2.3": [
+    {
+      "object": "台阶踏步数",
+      "attribute": "踏步数",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 2,
+        "strictness": "不应",
+        "unit": "级"
+      }
+    },
+    {
+      "object": "台阶",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "人行坡道",
+        "strictness": "应",
+        "condition": "当踏步数不足2级时"
+      }
+    }
+  ],
+  "5.2.4": [
+    {
+      "object": "台阶、人行坡道",
+      "attribute": "防滑要求",
+      "constraint": {
+        "operator": "应",
+        "value": "符合第4.4.1条的规定",
+        "strictness": "应",
+        "condition": "作为安全保障之一"
+      }
+    }
+  ],
+  "5.3.1": [
+    {
+      "object": "楼梯、走廊",
+      "attribute": "设置的基本性能目标",
+      "constraint": {
+        "operator": "应",
+        "value": "符合本条要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.3.2": [
+    {
+      "object": "公共楼梯梯段",
+      "attribute": "最小净宽设计原则",
+      "constraint": {
+        "operator": "应",
+        "value": "根据使用要求、人流通行量、消防疏散安全等多因素综合考虑确定",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "楼梯",
+      "attribute": "数量、宽度",
+      "constraint": {
+        "operator": "应",
+        "value": "根据使用要求、人流通行量、消防疏散安全等多因素综合考虑确定",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    }
+  ],
+  "5.3.3": [
+    {
+      "object": "梯段净宽",
+      "attribute": "计算方法",
+      "constraint": {
+        "operator": "应考虑扣除",
+        "value": "墙面装饰的构造厚度和楼梯间内（突出楼梯间四角的除外）影响通行宽度的框架柱或其他构件、设施等的突出部位",
+        "strictness": "应",
+        "unit": null,
+        "condition": "楼梯有扶手时"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "涉及",
+        "value": "人身安全的基础数据要求",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    }
+  ],
+  "5.3.4": [
+    {
+      "object": "公共楼梯",
+      "attribute": "设置扶手",
+      "constraint": {
+        "operator": "应",
+        "value": "至少于单侧",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "梯段净宽",
+      "attribute": "宽度",
+      "constraint": {
+        "operator": "达",
+        "value": 3,
+        "unit": "股人流",
+        "strictness": "应",
+        "condition": "当梯段净宽达到3股人流宽度时"
+      }
+    }
+  ],
+  "5.3.5": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "规定",
+        "value": "楼梯休息平台宽度的最低要求",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "楼梯休息平台宽度",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "指",
+        "value": "墙面装饰完成面至扶手中心线之间的水平距离",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "楼梯平台宽度",
+      "attribute": "计算方式",
+      "constraint": {
+        "operator": "应从",
+        "value": "突出部分或其他障碍物外缘",
+        "strictness": "应",
+        "unit": null,
+        "condition": "当楼梯休息平台有突出物或其他障碍物影响通行宽度时"
+      }
+    },
+    {
+      "object": "楼梯平台的净宽",
+      "attribute": "计算方式",
+      "constraint": {
+        "operator": "应从",
+        "value": "框架梁或栏杆（板）内侧",
+        "strictness": "应",
+        "unit": null,
+        "condition": "当框架梁底距楼梯平台地面高度小于2.00m或设置与框架梁内侧面齐平的平台栏杆（板）时"
+      }
+    },
+    {
+      "object": "双分平行楼梯扶手转向端处的平台",
+      "attribute": "最小宽度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": "1.20",
+        "strictness": "不应",
+        "unit": "m",
+        "condition": "且不得小于梯段计算最小净宽"
+      }
+    },
+    {
+      "object": "中间有实体墙的楼梯平台",
+      "attribute": "宽度要求",
+      "constraint": {
+        "operator": "加宽",
+        "value": "0.10",
+        "strictness": "应",
+        "unit": "m",
+        "condition": "考虑搬运物体无法借用梯井和相对梯段空间"
+      }
+    },
+    {
+      "object": "直跑楼梯的中间平台",
+      "attribute": "最低宽度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": "0.90",
+        "strictness": "不应",
+        "unit": "m",
+        "condition": null
+      }
+    }
+  ],
+  "5.3.6": [
+    {
+      "object": "门扇",
+      "attribute": "与梯段之间的最小安全距离",
+      "constraint": {
+        "operator": "不应小于",
+        "value": "图10所示的最小安全距离",
+        "strictness": "不应",
+        "unit": "mm",
+        "condition": "当缓冲平台上设有门扇时"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "楼梯间门与梯段的安全距离设置",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.3.7": [
+    {
+      "object": "公用楼梯的休息平台和梯段",
+      "attribute": "净高",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 2.0,
+        "strictness": "不应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "梯段净高",
+      "attribute": "测量范围",
+      "constraint": {
+        "operator": "between",
+        "value": [
+          0.0,
+          0.3
+        ],
+        "strictness": "应",
+        "unit": "m",
+        "condition": "自踏步装饰面前缘（包括最低和最高一级踏步前缘线以外0.30m范围内）量至上方突出物装饰面下缘间的垂直高度"
+      }
+    }
+  ],
+  "5.3.8": [
+    {
+      "object": "楼梯段踏步",
+      "attribute": "级数",
+      "constraint": {
+        "operator": "不应等于",
+        "value": 1,
+        "strictness": "不应",
+        "unit": "级",
+        "condition": "根据人体工学和行为习惯"
+      }
+    },
+    {
+      "object": "楼梯段踏步",
+      "attribute": "级数",
+      "constraint": {
+        "operator": "超过",
+        "value": 18,
+        "strictness": "应",
+        "unit": "级",
+        "condition": "需设置休息平台作为缓冲"
+      }
+    }
+  ],
+  "5.3.9": [
+    {
+      "object": "楼梯踏步",
+      "attribute": "高宽比",
+      "constraint": {
+        "operator": "根据",
+        "value": "楼梯坡度要求和不同类型人体自然跨步（步距）要求",
+        "strictness": "应",
+        "unit": null,
+        "condition": "为满足人民生命财产安全、人身健康和方便舒适的要求"
+      }
+    },
+    {
+      "object": "楼梯踏步",
+      "attribute": "最小尺寸",
+      "constraint": {
+        "operator": "不包括",
+        "value": [
+          "检修梯",
+          "住宅户内楼梯"
+        ],
+        "strictness": "不应",
+        "unit": null,
+        "condition": "表5.3.9给出的是常用楼梯踏步的最小尺寸"
+      }
+    },
+    {
+      "object": "托儿所、幼儿园、中小学校及老年人照料设施等专用场所",
+      "attribute": "楼梯踏步要求",
+      "constraint": {
+        "operator": "应符合",
+        "value": "相关项目规范",
+        "strictness": "应",
+        "unit": null,
+        "condition": "本规范适用范围外的专用场所"
+      }
+    }
+  ],
+  "5.3.10": [
+    {
+      "object": "本规范",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "规定",
+        "value": "保证楼梯的舒适性和防止摔跤",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "同一梯段首末两级踏步",
+      "attribute": "结构的级高尺寸",
+      "constraint": {
+        "operator": "应调整",
+        "value": "避免出现高低不等",
+        "strictness": "应",
+        "condition": "当楼面面层厚度不同时"
+      }
+    },
+    {
+      "object": "楼梯在首层及避难层的梯段",
+      "attribute": "相邻梯段的判定",
+      "constraint": {
+        "operator": "可不视为",
+        "value": "相邻梯段",
+        "strictness": "可",
+        "condition": "按防火规范要求进行分隔且上下层梯段断开"
+      }
+    },
+    {
+      "object": "踏步",
+      "attribute": "高度和宽度",
+      "constraint": {
+        "operator": "可按",
+        "value": "不同设计",
+        "strictness": "可",
+        "condition": "楼梯在首层及避难层按防火规范要求进行分隔且上下层梯段断开"
+      }
+    },
+    {
+      "object": "出屋面的楼梯",
+      "attribute": "高差",
+      "constraint": {
+        "operator": "可适当加大",
+        "value": "高差",
+        "strictness": "可",
+        "condition": "使用不是很频繁"
+      }
+    }
+  ],
+  "5.3.11": [
+    {
+      "object": "楼梯井",
+      "attribute": "净宽",
+      "constraint": {
+        "operator": ">",
+        "value": 0.2,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "中小学校、幼儿园等少年儿童专用活动场所"
+      }
+    },
+    {
+      "object": "楼梯井",
+      "attribute": "防止少年儿童坠落措施",
+      "constraint": {
+        "operator": "应",
+        "value": "采取防止少年儿童坠落措施",
+        "strictness": "应",
+        "condition": "中小学校、幼儿园等少年儿童专用活动场所且梯井净宽大于0.20m"
+      }
+    },
+    {
+      "object": "楼梯扶手",
+      "attribute": "防止溜滑设施",
+      "constraint": {
+        "operator": "应",
+        "value": "加装防止少年儿童溜滑的设施",
+        "strictness": "应",
+        "condition": "中小学校、幼儿园等少年儿童专用活动场所"
+      }
+    },
+    {
+      "object": "楼梯栏杆",
+      "attribute": "构造和花饰",
+      "constraint": {
+        "operator": "应",
+        "value": "采用不易攀登的构造和花饰",
+        "strictness": "应",
+        "condition": "中小学校、幼儿园等少年儿童专用活动场所"
+      }
+    },
+    {
+      "object": "杆件或花饰的镂空处",
+      "attribute": "净距",
+      "constraint": {
+        "operator": ">=",
+        "value": 0.11,
+        "strictness": "不应",
+        "unit": "m",
+        "condition": "中小学校、幼儿园等少年儿童专用活动场所"
+      }
+    },
+    {
+      "object": "其他公共场所",
+      "attribute": "参照执行",
+      "constraint": {
+        "operator": "应",
+        "value": "参照本条执行",
+        "strictness": "应",
+        "condition": "少年儿童活动频繁的场所"
+      }
+    }
+  ],
+  "5.3.12": [
+    {
+      "object": "公共走廊",
+      "attribute": "净宽",
+      "constraint": {
+        "operator": "不应小于",
+        "value": "相应项目规范中的具体要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.4.1": [
+    {
+      "object": "建筑设置电梯、自动扶梯、自动人行道",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "符合最基本的目标要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.4.2": [
+    {
+      "object": "电梯",
+      "attribute": "数量",
+      "constraint": {
+        "operator": "不应少于",
+        "value": 2,
+        "strictness": "不应",
+        "unit": "台"
+      }
+    },
+    {
+      "object": "无障碍性能电梯",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "必须为",
+        "value": 1,
+        "strictness": "必须",
+        "unit": "台",
+        "condition": "当建筑内只设1台电梯时"
+      }
+    },
+    {
+      "object": "无障碍性能电梯",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "至少设",
+        "value": 1,
+        "strictness": "应",
+        "unit": "台",
+        "condition": "当电梯数量大于等于2台时"
+      }
+    }
+  ],
+  "5.4.3": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "符合",
+        "value": "自动扶梯、自动人行道设置的基本要求",
+        "strictness": "应",
+        "condition": "人民生命财产安全、人身健康和方便舒适的要求"
+      }
+    },
+    {
+      "object": "自动扶梯和自动人行道的出入口",
+      "attribute": "畅通区域的尺寸",
+      "constraint": {
+        "operator": "应",
+        "value": "有充分畅通的区域以容纳人员，防止拥堵",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "人员密集的公共场所的自动扶梯和自动人行道出入口",
+      "attribute": "畅通区的深度",
+      "constraint": {
+        "operator": "应",
+        "value": "加大深度",
+        "strictness": "应",
+        "condition": "交通客运站、地铁站、大中型商店、医院等场所"
+      }
+    },
+    {
+      "object": "临空高度大于或等于9.0m的自动扶梯",
+      "attribute": "防护栏杆或栏板的设置",
+      "constraint": {
+        "operator": "不低于",
+        "value": 1.2,
+        "strictness": "宜",
+        "unit": "m",
+        "condition": "临空高度≥9.0m时，临空一侧"
+      }
+    },
+    {
+      "object": "连续布置的自动扶梯和自动人行道",
+      "attribute": "畅通区域的纵深尺寸",
+      "constraint": {
+        "operator": "应",
+        "value": "根据具体情况确定",
+        "strictness": "应",
+        "condition": "使用类型、中间出口数量、相对方向和理论运输能力等因素"
+      }
+    }
+  ],
+  "5.5.1": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "符合",
+        "value": "公共厨房最基本的功能、性能要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "公共厨房",
+      "attribute": "包括",
+      "constraint": {
+        "operator": "应",
+        "value": "中央厨房及公寓共享或公用厨房",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.5.2": [
+    {
+      "object": "厨房污水",
+      "attribute": "排放要求",
+      "constraint": {
+        "operator": "应",
+        "value": "经隔油措施后排入公共管道",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "厨房专间",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "单独设置隔间",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.5.3": [
+    {
+      "object": "本规范",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应符合",
+        "value": "卫生安全、人身健康的基本要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.5.4": [
+    {
+      "object": "公共厨房",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "防止对周围室内外环境产生不良影响",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "符合",
+        "value": "5.5.4条",
+        "strictness": "应",
+        "condition": "公共厨房设计时"
+      }
+    }
+  ],
+  "5.6.1": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "关于卫生安全、人身健康的基本功能保障要求，配置洗手设施应属于最基本的卫生要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "民用建筑",
+      "attribute": "配置厕所（卫生间）",
+      "constraint": {
+        "operator": "应",
+        "value": "根据需求配置",
+        "strictness": "应",
+        "condition": "当建筑为多座组成且附近建筑设有可借用的公共厕所时，传达室可不设置"
+      }
+    }
+  ],
+  "5.6.2": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "符合",
+        "value": "公共厕所（卫生间）的设置基本设置原则",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "公共厕所（卫生间）",
+      "attribute": "服务半径",
+      "constraint": {
+        "operator": "<=",
+        "value": 50,
+        "strictness": "不应",
+        "unit": "m",
+        "condition": "布置在建筑物内时"
+      }
+    },
+    {
+      "object": "有水房间",
+      "attribute": "包括的用房类型",
+      "constraint": {
+        "operator": "应",
+        "value": [
+          "盥洗室",
+          "浴室"
+        ],
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "有严格卫生、安全要求的房间",
+      "attribute": "上方布置的有水房间",
+      "constraint": {
+        "operator": "不允许",
+        "value": "有水房间",
+        "strictness": "必须",
+        "condition": "在公共建筑中"
+      }
+    }
+  ],
+  "5.6.3": [
+    {
+      "object": "本规范",
+      "attribute": "功能要求",
+      "constraint": {
+        "operator": "应",
+        "value": "关乎人民人身健康、提高生活质量",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.6.4": [
+    {
+      "object": "公共厕所隔间",
+      "attribute": "隔间平面尺寸",
+      "constraint": {
+        "operator": "不应小于",
+        "value": "根据隔墙厚度调整",
+        "strictness": "应",
+        "unit": "mm",
+        "condition": "当采用较厚隔墙时"
+      }
+    },
+    {
+      "object": "外开门隔间",
+      "attribute": "进深",
+      "constraint": {
+        "operator": "不应小于",
+        "value": "1.30",
+        "strictness": "应",
+        "unit": "m",
+        "condition": "坐便器类型"
+      }
+    },
+    {
+      "object": "内开门隔间",
+      "attribute": "平面尺寸",
+      "constraint": {
+        "operator": "不应小于",
+        "value": [
+          0.9,
+          1.5
+        ],
+        "strictness": "应",
+        "unit": "m",
+        "condition": "坐便器类型"
+      }
+    },
+    {
+      "object": "公共厕所厕位",
+      "attribute": "设置抓杆",
+      "constraint": {
+        "operator": "应",
+        "value": "设置必要的抓杆",
+        "strictness": "可",
+        "condition": "老龄人口增加且条件允许"
+      }
+    }
+  ],
+  "5.6.5": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "规定公共厕所（卫生间）内通道净宽的最低要求",
+        "strictness": "应",
+        "condition": "满足基本使用功能、卫生安全的要求"
+      }
+    },
+    {
+      "object": "母婴室",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "设置在商业活动、医疗、公众活动、交通及社会民生服务等公共建筑",
+        "strictness": "应",
+        "condition": "依据国卫指导发[2016]63号指导意见"
+      }
+    },
+    {
+      "object": "母婴室",
+      "attribute": "使用面积",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 10,
+        "unit": "m²",
+        "strictness": "应",
+        "condition": "建筑面积超过1万m²或日客流量超过1万人的民用建筑"
+      }
+    },
+    {
+      "object": "母婴室",
+      "attribute": "配置",
+      "constraint": {
+        "operator": "应",
+        "value": "配置洗手盆、婴儿尿布台及桌椅等必要家具",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "母婴室地面面层",
+      "attribute": "材料",
+      "constraint": {
+        "operator": "应",
+        "value": "采用防滑材料铺装",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "办公建筑等工作场所",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "建设和完善女职工专用设施",
+        "strictness": "应",
+        "condition": "根据哺乳期女职工需求"
+      }
+    }
+  ],
+  "5.7.1": [
+    {
+      "object": "公共建筑",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "设置母婴室",
+        "strictness": "应",
+        "condition": "经常有母婴逗留"
+      }
+    }
+  ],
+  "5.7.2": [
+    {
+      "object": "公共建筑",
+      "attribute": "母婴室设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "根据公共场所面积、人流量、母婴逗留情况等因素合理确定母婴室的位置、数量、面积及配置设施",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "符合",
+        "value": "5.8 设备用房章节规定",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.8.1": [
+    {
+      "object": "民用建筑设备用房",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "符合本条规定的设备用房基本要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.8.2": [
+    {
+      "object": "设备用房",
+      "attribute": "层高、交通、安装、检修的控制性要求",
+      "constraint": {
+        "operator": "应",
+        "value": "满足工程安全需要并作为工程使用的安全保证",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.8.3": [
+    {
+      "object": "设备用房",
+      "attribute": "防污染的功能要求",
+      "constraint": {
+        "operator": "应",
+        "value": "符合设备用房与其他区域、建筑、环境相互关系及防污染的功能要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "执行5.8.3条关于设备用房污染控制的规定",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.9.1": [
+    {
+      "object": "地下室、半地下室的出入口",
+      "attribute": "防止涌水、倒灌的措施",
+      "constraint": {
+        "operator": "应采取",
+        "value": "截水、挡水、排水等措施",
+        "strictness": "应",
+        "condition": "为保证人民生命财产安全、人身健康和工程安全"
+      }
+    }
+  ],
+  "5.9.2": [
+    {
+      "object": "地下工程",
+      "attribute": "防水",
+      "constraint": {
+        "operator": "应",
+        "value": "保障工程安全、提升工程质量",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "地下室",
+      "attribute": "防水、防潮要求",
+      "constraint": {
+        "operator": "应",
+        "value": "满足",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "顶板",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "应",
+        "value": "为地下室与室外接触的结构板",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "侧墙外壁",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "应",
+        "value": "为地下室与室外接触的最外侧的外墙",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "地下室顶板",
+      "attribute": "防植物根系穿刺措施",
+      "constraint": {
+        "operator": "应",
+        "value": "根据工程实际情况考虑",
+        "strictness": "应",
+        "condition": "顶板上部有种植树木的覆土时"
+      }
+    }
+  ],
+  "5.9.3": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "工程建设全生命周期实现全覆盖",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "使用行为",
+      "attribute": "避免的问题",
+      "constraint": {
+        "operator": "不应",
+        "value": "导致工程安全问题",
+        "strictness": "不应",
+        "condition": "使用不当"
+      }
+    }
+  ],
+  "5.9.4": [
+    {
+      "object": "下沉空间临空部位",
+      "attribute": "安全防护措施",
+      "constraint": {
+        "operator": "应",
+        "value": "安全防护措施",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "适用于",
+        "value": "下沉空间临空部位的安全防护措施",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.1.1": [
+    {
+      "object": "建筑屋面",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "符合",
+        "value": "总的最基本设置原则与目标要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.1.2": [
+    {
+      "object": "平屋面",
+      "attribute": "坡度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 3,
+        "strictness": "不应",
+        "unit": "%",
+        "condition": "采用结构找坡"
+      }
+    },
+    {
+      "object": "平屋面",
+      "attribute": "坡度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 2,
+        "strictness": "不应",
+        "unit": "%",
+        "condition": "采用材料找坡"
+      }
+    },
+    {
+      "object": "块瓦坡屋面",
+      "attribute": "适用坡度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 30,
+        "strictness": "不应",
+        "unit": "%"
+      }
+    },
+    {
+      "object": "波形瓦、沥青瓦、油毡瓦坡屋面",
+      "attribute": "适用坡度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 20,
+        "strictness": "不应",
+        "unit": "%"
+      }
+    },
+    {
+      "object": "防水卷材、防水涂料平屋面",
+      "attribute": "适用坡度",
+      "constraint": {
+        "operator": "between",
+        "value": [
+          2,
+          3
+        ],
+        "strictness": "应",
+        "unit": "%"
+      }
+    },
+    {
+      "object": "种植平屋面",
+      "attribute": "适用坡度",
+      "constraint": {
+        "operator": "between",
+        "value": [
+          1,
+          2
+        ],
+        "strictness": "应",
+        "unit": "%"
+      }
+    },
+    {
+      "object": "单层防水卷材屋面",
+      "attribute": "适用坡度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 3,
+        "strictness": "不应",
+        "unit": "%"
+      }
+    },
+    {
+      "object": "金属屋面",
+      "attribute": "适用坡度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 5,
+        "strictness": "不应",
+        "unit": "%"
+      }
+    },
+    {
+      "object": "装配式屋面",
+      "attribute": "抗风能力",
+      "constraint": {
+        "operator": "应",
+        "value": "进行抗风揭设计（包括计算和试验验证）",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "装配式屋面边区、角区、檐口、屋脊部位及形态变化处",
+      "attribute": "构造措施",
+      "constraint": {
+        "operator": "应",
+        "value": "采取相应构造加强措施",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "严寒和寒冷地区屋面",
+      "attribute": "安全措施",
+      "constraint": {
+        "operator": "应",
+        "value": "增设挡雪栅栏或加宽檐沟",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "块瓦、波形瓦",
+      "attribute": "固定方式",
+      "constraint": {
+        "operator": "应",
+        "value": "采用金属件锁固",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "沥青瓦",
+      "attribute": "固定方式",
+      "constraint": {
+        "operator": "应",
+        "value": "采用满粘和固定钉固定",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "金属瓦",
+      "attribute": "固定方式",
+      "constraint": {
+        "operator": "应",
+        "value": "采用固定钉固定",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "瓦材",
+      "attribute": "固定措施",
+      "constraint": {
+        "operator": "应",
+        "value": "加强固定",
+        "strictness": "应",
+        "condition": "坡度大和环境恶劣状态下"
+      }
+    },
+    {
+      "object": "种植屋面",
+      "attribute": "荷载验算",
+      "constraint": {
+        "operator": "应",
+        "value": "进行荷载验算（包括种植层荷载和种植土层满水荷载）",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "上人屋面",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "包括露台",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "检修口",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "满足防火规范要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "检修口",
+      "attribute": "开口尺寸",
+      "constraint": {
+        "operator": "应",
+        "value": "满足携带维修工具抵达的要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "检修口",
+      "attribute": "设置方式",
+      "constraint": {
+        "operator": "可",
+        "value": "采用移动式爬梯",
+        "strictness": "可",
+        "condition": "屋面高差低于5m"
+      }
+    },
+    {
+      "object": "检修口",
+      "attribute": "设置方式",
+      "constraint": {
+        "operator": "应",
+        "value": "设上屋面的检修人孔或外墙爬梯",
+        "strictness": "应",
+        "condition": "屋面高差大于等于5m"
+      }
+    }
+  ],
+  "6.1.3": [
+    {
+      "object": "采光顶用玻璃",
+      "attribute": "夹层胶位置",
+      "constraint": {
+        "operator": "当...时",
+        "value": "下侧",
+        "strictness": "应",
+        "unit": null,
+        "condition": "采光顶玻璃最高点到地面或楼面距离大于3m"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "保证人民生命财产安全、人身健康和工程安全",
+        "strictness": "应",
+        "unit": null,
+        "condition": "采光顶用玻璃的安全性要求"
+      }
+    }
+  ],
+  "6.2.1": [
+    {
+      "object": "墙体",
+      "attribute": "厚度、材料及构造做法",
+      "constraint": {
+        "operator": "应",
+        "value": "根据其在建筑物中的位置、作用和受力状态确定",
+        "strictness": "应",
+        "condition": "根据位置、作用和受力状态"
+      }
+    },
+    {
+      "object": "墙体",
+      "attribute": "材料的选择",
+      "constraint": {
+        "operator": "应",
+        "value": "因地制宜",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.2.2": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "符合本条要求",
+        "strictness": "应",
+        "condition": "外墙设置"
+      }
+    }
+  ],
+  "6.2.3": [
+    {
+      "object": "外墙",
+      "attribute": "防水设置",
+      "constraint": {
+        "operator": "应",
+        "value": "具体设置要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "外墙",
+      "attribute": "防潮设置",
+      "constraint": {
+        "operator": "应",
+        "value": "具体设置要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.2.4": [
+    {
+      "object": "外墙上门窗洞口",
+      "attribute": "防变形的加强措施",
+      "constraint": {
+        "operator": "应",
+        "value": "采取",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "外墙上门窗洞口",
+      "attribute": "排防构造要求",
+      "constraint": {
+        "operator": "应",
+        "value": "符合",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.2.5": [
+    {
+      "object": "本规范",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "保障建筑工程安全、提升工程质量",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "墙上的内、外保温系统",
+      "attribute": "防火性能",
+      "constraint": {
+        "operator": "应",
+        "value": "符合国家防火通用规范的相关规定",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.2.6": [
+    {
+      "object": "墙体上安装的设备、管道",
+      "attribute": "安全",
+      "constraint": {
+        "operator": "应",
+        "value": "安全",
+        "strictness": "应",
+        "condition": "保障建筑工程安全、提升工程质量的要求"
+      }
+    }
+  ],
+  "6.2.7": [
+    {
+      "object": "幕墙玻璃",
+      "attribute": "材料类型",
+      "constraint": {
+        "operator": "应",
+        "value": "安全玻璃",
+        "strictness": "应",
+        "condition": "公共场所因人员拥挤易发生挤压或冲撞事故"
+      }
+    },
+    {
+      "object": "幕墙玻璃",
+      "attribute": "材料类型",
+      "constraint": {
+        "operator": "应",
+        "value": "夹层玻璃",
+        "strictness": "应",
+        "condition": "某些特定部位"
+      }
+    },
+    {
+      "object": "玻璃面板",
+      "attribute": "耐撞击性能指标",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 900,
+        "strictness": "不应",
+        "unit": "N·m",
+        "condition": "室内使用"
+      }
+    },
+    {
+      "object": "玻璃面板",
+      "attribute": "耐撞击性能指标",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 700,
+        "strictness": "不应",
+        "unit": "N·m",
+        "condition": "室外使用"
+      }
+    },
+    {
+      "object": "落地玻璃幕墙/设有玻璃面板的场所",
+      "attribute": "防撞标识设置",
+      "constraint": {
+        "operator": "需设置",
+        "value": "明显的防撞标识或其他隔离措施",
+        "strictness": "应",
+        "condition": "防止行走人员的错觉产生碰撞行为"
+      }
+    }
+  ],
+  "6.2.8": [
+    {
+      "object": "幕墙",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "具有足够的承载能力、刚度、稳定性和相对于主体结构的位移能力",
+        "strictness": "应",
+        "unit": null,
+        "condition": "在满足幕墙承载能力、刚度和稳定性的前提下"
+      }
+    },
+    {
+      "object": "建筑幕墙设计",
+      "attribute": "设计考虑因素",
+      "constraint": {
+        "operator": "应",
+        "value": "充分考虑使用地理位置、气候环境和使用功能等要求，合理选用适宜的材料、形式、构造及技术并满足抗风压、水密性、气密性、保温、隔热、隔声、防火、防雷、耐撞击、光学等性能要求",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "幕墙连接件与主体结构的锚固承载力",
+      "attribute": "承载力",
+      "constraint": {
+        "operator": "应",
+        "value": "通过设计计算和试验验证",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "幕墙连接件",
+      "attribute": "锚固破坏",
+      "constraint": {
+        "operator": "不允许",
+        "value": "从结构主体中被拔出",
+        "strictness": "不应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "幕墙开启扇",
+      "attribute": "防坠落措施",
+      "constraint": {
+        "operator": "应",
+        "value": "增设防坠落装置",
+        "strictness": "应",
+        "unit": null,
+        "condition": "在长期使用中由于五金件损坏或人为管理疏忽（如强风时开启扇未锁闭）时"
+      }
+    },
+    {
+      "object": "幕墙开启扇",
+      "attribute": "设计控制",
+      "constraint": {
+        "operator": "应",
+        "value": "严格控制开启扇面积、强化五金件和连接构造的承载能力设计",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "幕墙用擦窗机",
+      "attribute": "设计和布置",
+      "constraint": {
+        "operator": "应",
+        "value": "在建筑设计阶段考虑，在幕墙设计阶段完成",
+        "strictness": "应",
+        "unit": null,
+        "condition": "100m以上建筑幕墙清洗、更换和维护"
+      }
+    },
+    {
+      "object": "脆性材质板材",
+      "attribute": "防坠落措施",
+      "constraint": {
+        "operator": "应",
+        "value": "采取密封胶粘接、不锈钢网或玻纤网粘贴、穿不锈钢绳或金属条、灌注胶粘剂、安装防脱落挂绳等措施",
+        "strictness": "应",
+        "unit": null,
+        "condition": "当置于倾斜或水平倒挂位置时"
+      }
+    },
+    {
+      "object": "防脱落挂绳",
+      "attribute": "承载能力",
+      "constraint": {
+        "operator": "应",
+        "value": "承受500kg以上重量",
+        "strictness": "应",
+        "unit": "kg",
+        "condition": "防止板块脱落下坠"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "适用于",
+        "value": "幕墙设置的控制性要求和目标要求，保障建筑工程安全和提升工程质量",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    }
+  ],
+  "6.3.1": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "对建筑的楼面、地面功能、性能提出总原则性要求",
+        "strictness": "应",
+        "condition": "保证人民生命财产安全、人身健康和工程安全"
+      }
+    },
+    {
+      "object": "楼面、地面",
+      "attribute": "面层材料",
+      "constraint": {
+        "operator": "应",
+        "value": "具有防滑性能、足够的强度和耐磨性",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "楼面、地面",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "避免人员行进时绊倒、滑倒的事故",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "楼面、地面",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "避免因地面面材选择不当造成伤害",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "卧室、病房、客房的楼面",
+      "attribute": "隔声性能",
+      "constraint": {
+        "operator": "应",
+        "value": "满足隔声要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "严寒、寒冷地区供暖与非供暖房间之间的楼板",
+      "attribute": "保温性能",
+      "constraint": {
+        "operator": "应",
+        "value": "满足节能相关要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "公共厨房有明火的操作间楼面、地面面层",
+      "attribute": "防火性能",
+      "constraint": {
+        "operator": "应",
+        "value": "满足防火性能要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.3.2": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "保证人民生命财产安全、人身健康和工程安全",
+        "strictness": "应",
+        "condition": "不同地基情况下的地面"
+      }
+    },
+    {
+      "object": "地面防潮措施",
+      "attribute": "防潮措施类型",
+      "constraint": {
+        "operator": "应采用",
+        "value": "混凝土类地面垫层或防潮层",
+        "strictness": "应",
+        "condition": "地基土中毛细管水上升的受潮"
+      }
+    },
+    {
+      "object": "地面防潮措施",
+      "attribute": "防潮措施类型",
+      "constraint": {
+        "operator": "应采用",
+        "value": "加强通风、做架空地面，或采用有一定吸湿性和热惰性大的面层材料",
+        "strictness": "应",
+        "condition": "南方湿热空气产生的地面结露"
+      }
+    }
+  ],
+  "6.3.3": [
+    {
+      "object": "建筑内的用水房间",
+      "attribute": "设置防水层",
+      "constraint": {
+        "operator": "应",
+        "value": "设置防水层",
+        "strictness": "应",
+        "condition": "包括厕所（卫生间）、浴室、公共厨房、垃圾间、游泳场馆的楼面、地面"
+      }
+    },
+    {
+      "object": "室外开敞空间的楼面",
+      "attribute": "设置防水层",
+      "constraint": {
+        "operator": "应",
+        "value": "设置防水层",
+        "strictness": "应",
+        "condition": "如阳台、外廊等"
+      }
+    },
+    {
+      "object": "整体卫浴的卫生间楼面",
+      "attribute": "防水层设置",
+      "constraint": {
+        "operator": "仍需要",
+        "value": "做防水层",
+        "strictness": "应",
+        "condition": "当卫生间为整体卫浴时"
+      }
+    }
+  ],
+  "6.3.4": [
+    {
+      "object": "地面",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "符合确保人民生命财产安全、人身健康和工程安全的性能要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "地面",
+      "attribute": "防静电性能",
+      "constraint": {
+        "operator": "应",
+        "value": "采取导（防）静电地面及其接地系统等措施",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "地面",
+      "attribute": "电磁辐射防护",
+      "constraint": {
+        "operator": "应",
+        "value": "防止静电放电的电磁辐射导致敏感电气或电子元件误动作、故障或击穿",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.3.5": [
+    {
+      "object": "机动车库楼面",
+      "attribute": "功能性要求",
+      "constraint": {
+        "operator": "应",
+        "value": "符合本条要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "机动车库地面",
+      "attribute": "功能性要求",
+      "constraint": {
+        "operator": "应",
+        "value": "符合本条要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "保证人民生命财产安全、人身健康和工程安全",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.3.6": [
+    {
+      "object": "楼面、地面材料",
+      "attribute": "安全要求",
+      "constraint": {
+        "operator": "不应采用",
+        "value": "有毒材料和散发异味的材料",
+        "strictness": "不应",
+        "condition": "当材料用于可能接触食物、食品或药物的区域时"
+      }
+    }
+  ],
+  "6.3.7": [
+    {
+      "object": "地板玻璃",
+      "attribute": "承载力",
+      "constraint": {
+        "operator": "不应小于",
+        "value": "足够的承载力",
+        "strictness": "必须",
+        "condition": "当有一层玻璃破坏时"
+      }
+    },
+    {
+      "object": "地板玻璃",
+      "attribute": "材料类型",
+      "constraint": {
+        "operator": "应",
+        "value": "夹层玻璃",
+        "strictness": "必须"
+      }
+    },
+    {
+      "object": "点支承地板玻璃",
+      "attribute": "材料类型",
+      "constraint": {
+        "operator": "应",
+        "value": "钢化夹层玻璃",
+        "strictness": "必须",
+        "condition": "在支撑点会产生应力集中"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "地板采用玻璃时的安全措施",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.4.1": [
+    {
+      "object": "建筑顶棚",
+      "attribute": "安全性要求",
+      "constraint": {
+        "operator": "应",
+        "value": "保证人民生命财产安全、人身健康和工程安全",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.4.2": [
+    {
+      "object": "吊顶系统的龙骨",
+      "attribute": "安装重物",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 3,
+        "strictness": "不应",
+        "unit": "kg",
+        "condition": "灯具、吊扇以及大型装饰物等"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "保证人民生命财产安全、人身健康和工程安全",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.4.3": [
+    {
+      "object": "吊杆",
+      "attribute": "长度",
+      "constraint": {
+        "operator": ">",
+        "value": 1.5,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "当吊杆长度大于1.50m时"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "符合",
+        "value": "吊杆长度大于1.50m时设置反支撑的规定",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.4.4": [
+    {
+      "object": "本规范",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "保证人民生命财产安全、人身健康和工程安全",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "吊顶吊挂系统",
+      "attribute": "连接方式",
+      "constraint": {
+        "operator": "不应",
+        "value": "直接焊接在钢结构上",
+        "strictness": "不应",
+        "condition": "在钢结构上"
+      }
+    },
+    {
+      "object": "吊杆、反支撑及钢结构转换层",
+      "attribute": "连接方式",
+      "constraint": {
+        "operator": "应",
+        "value": "经主体结构设计单位审核确认后方可实施",
+        "strictness": "应",
+        "condition": "与主体钢结构连接时"
+      }
+    }
+  ],
+  "6.4.5": [
+    {
+      "object": "吊顶",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "预留检修空间或其他措施",
+        "strictness": "应",
+        "condition": "内部设有管线"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "符合",
+        "value": "工程建设全生命周期‘全覆盖’要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.4.6": [
+    {
+      "object": "吊顶面板",
+      "attribute": "安全措施",
+      "constraint": {
+        "operator": "应",
+        "value": "符合安全措施要求",
+        "strictness": "应",
+        "condition": "采用玻璃时"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "执行",
+        "value": "6.4.6条款",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.4.7": [
+    {
+      "object": "永久马道",
+      "attribute": "安全措施设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "采取安全措施",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.4.8": [
+    {
+      "object": "吊顶系统",
+      "attribute": "吊挂",
+      "constraint": {
+        "operator": "不应",
+        "value": "设备管线或设施",
+        "strictness": "应",
+        "condition": "吊顶内"
+      }
+    },
+    {
+      "object": "吊顶系统",
+      "attribute": "吊挂",
+      "constraint": {
+        "operator": "应",
+        "value": "主体结构",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.4.9": [
+    {
+      "object": "潮湿房间吊顶",
+      "attribute": "性能和构造",
+      "constraint": {
+        "operator": "符合",
+        "value": "本条的性能和构造要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.4.10": [
+    {
+      "object": "室外吊顶",
+      "attribute": "抗风揭性能",
+      "constraint": {
+        "operator": "应",
+        "value": "更高的要求",
+        "strictness": "应",
+        "condition": "与室内相比"
+      }
+    },
+    {
+      "object": "室外吊顶",
+      "attribute": "材料耐久性能",
+      "constraint": {
+        "operator": "应",
+        "value": "更高的要求",
+        "strictness": "应",
+        "condition": "与室内相比"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "符合本条规定的安全控制性要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.4.11": [
+    {
+      "object": "室外吊顶",
+      "attribute": "抗风揭措施",
+      "constraint": {
+        "operator": "应采取",
+        "value": "抗风揭措施",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "面板及支承结构表面",
+      "attribute": "防腐措施",
+      "constraint": {
+        "operator": "应采取",
+        "value": "防腐措施",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.5.1": [
+    {
+      "object": "建筑门窗",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "保证人民生命财产安全、人身健康和工程安全",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "门窗选用",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "考虑使用地理位置、气候环境和使用功能要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "安全性能",
+      "attribute": "抗风性能",
+      "constraint": {
+        "operator": "应",
+        "value": "充分考虑",
+        "strictness": "应",
+        "condition": "安全性能方面"
+      }
+    },
+    {
+      "object": "防火或耐火性能",
+      "attribute": "性能极限",
+      "constraint": {
+        "operator": "应",
+        "value": "注意防火或耐火性能的极限要求",
+        "strictness": "应",
+        "condition": "有防火或耐火性能要求时"
+      }
+    },
+    {
+      "object": "建筑节能",
+      "attribute": "材质与构造",
+      "constraint": {
+        "operator": "应",
+        "value": "根据气候条件选用不同材质、构造和传热系数",
+        "strictness": "应",
+        "condition": "建筑节能方面"
+      }
+    },
+    {
+      "object": "门窗连接构造",
+      "attribute": "安全性能",
+      "constraint": {
+        "operator": "应",
+        "value": "考虑框料材质、分格形式、防水密封和保温隔热材料等因素",
+        "strictness": "应",
+        "condition": "门窗与建筑墙体连接时"
+      }
+    },
+    {
+      "object": "门窗连接",
+      "attribute": "密封性",
+      "constraint": {
+        "operator": "不应",
+        "value": "出现松动和雨水渗漏",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "门窗启闭",
+      "attribute": "操作性",
+      "constraint": {
+        "operator": "应",
+        "value": "方便且使用维护简易安全",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "特殊装置门窗",
+      "attribute": "安全措施",
+      "constraint": {
+        "operator": "应",
+        "value": "设置可靠的安全防夹制动措施",
+        "strictness": "应",
+        "condition": "自动门、旋转门等特殊装置门窗"
+      }
+    },
+    {
+      "object": "推拉门窗和外开启窗",
+      "attribute": "防坠落装置",
+      "constraint": {
+        "operator": "应",
+        "value": "配置防坠落装置",
+        "strictness": "应",
+        "condition": "使用不当或维护缺失时"
+      }
+    },
+    {
+      "object": "公共建筑门",
+      "attribute": "最小净宽",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 0.8,
+        "strictness": "不应",
+        "unit": "m",
+        "condition": "除设备检修通行门外"
+      }
+    }
+  ],
+  "6.5.2": [
+    {
+      "object": "门窗与墙体",
+      "attribute": "连接",
+      "constraint": {
+        "operator": "应",
+        "value": "牢固",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "门窗与墙体",
+      "attribute": "连接构造和密封措施",
+      "constraint": {
+        "operator": "采取",
+        "value": "适宜的",
+        "strictness": "应",
+        "condition": "不同材料的门窗与墙体连接处"
+      }
+    }
+  ],
+  "6.5.3": [
+    {
+      "object": "门",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "开启方便、使用安全、坚固耐用",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "手动开启的大门扇",
+      "attribute": "制动装置设置",
+      "constraint": {
+        "operator": "应有",
+        "value": "制动装置",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "推拉门",
+      "attribute": "防脱轨措施",
+      "constraint": {
+        "operator": "应采取",
+        "value": "防脱轨的措施",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "非透明双向弹簧门",
+      "attribute": "透明玻璃安装",
+      "constraint": {
+        "operator": "应安装",
+        "value": "透明玻璃",
+        "strictness": "应",
+        "condition": "在可视高度部位"
+      }
+    }
+  ],
+  "6.5.4": [
+    {
+      "object": "窗扇",
+      "attribute": "开启形式",
+      "constraint": {
+        "operator": "应",
+        "value": "保障使用安全",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "窗扇",
+      "attribute": "开启形式",
+      "constraint": {
+        "operator": "应",
+        "value": "启闭方便",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "窗扇",
+      "attribute": "开启形式",
+      "constraint": {
+        "operator": "应",
+        "value": "易于维修、清洗",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "开向公共走道的窗扇",
+      "attribute": "开启",
+      "constraint": {
+        "operator": "不应",
+        "value": "影响人员通行",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "开向公共走道的窗扇",
+      "attribute": "底面距走道地面的高度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 2.0,
+        "unit": "m",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "外开窗扇",
+      "attribute": "防脱落措施",
+      "constraint": {
+        "operator": "应",
+        "value": "采取",
+        "strictness": "应",
+        "condition": "外开"
+      }
+    }
+  ],
+  "6.5.5": [
+    {
+      "object": "全玻璃的门",
+      "attribute": "选用玻璃类型",
+      "constraint": {
+        "operator": "应",
+        "value": "安全玻璃",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "落地窗",
+      "attribute": "选用玻璃类型",
+      "constraint": {
+        "operator": "应",
+        "value": "安全玻璃",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "全玻璃的门和落地窗",
+      "attribute": "设置防撞提示标识",
+      "constraint": {
+        "operator": "应设",
+        "value": "防撞提示标识",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.5.6": [
+    {
+      "object": "除住宅外的民用建筑临空窗",
+      "attribute": "窗台高度及防护高度",
+      "constraint": {
+        "operator": "应",
+        "value": "符合本条规定的",
+        "strictness": "应",
+        "unit": null,
+        "condition": "保证人民生命财产安全、人身健康和工程安全"
+      }
+    },
+    {
+      "object": "住宅",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "由相应项目规范确定",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "玻璃幕墙",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "不应",
+        "value": "适用",
+        "strictness": "不应",
+        "unit": null,
+        "condition": null
+      }
+    }
+  ],
+  "6.6.1": [
+    {
+      "object": "栏杆（栏板）",
+      "attribute": "最小安全高度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 1.1,
+        "strictness": "应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "楼梯梯段栏杆（栏板）",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "按危险性分为临空栏杆（栏板）和非临空栏杆（栏板）",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "临空栏杆（栏板）",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "适用于中庭、上下楼层开口部位等处的开敞楼梯梯段，室外楼梯临空侧及室内楼梯水平休息平台临空侧",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.6.2": [
+    {
+      "object": "栏板玻璃",
+      "attribute": "材料类型",
+      "constraint": {
+        "operator": "应",
+        "value": "夹层玻璃",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "直接承受人体荷载的护栏系统",
+      "attribute": "栏板玻璃公称厚度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 16.76,
+        "strictness": "应",
+        "unit": "mm",
+        "condition": "当栏板玻璃最低点离一侧楼地面高度不大于5m时"
+      }
+    },
+    {
+      "object": "护栏系统",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "不得采用",
+        "value": "此类护栏系统",
+        "strictness": "应",
+        "condition": "当栏板玻璃最低点离一侧楼地面高度大于5m时"
+      }
+    },
+    {
+      "object": "室外玻璃栏板",
+      "attribute": "抗风压设计",
+      "constraint": {
+        "operator": "应进行",
+        "value": "玻璃抗风压设计",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "室外玻璃栏板",
+      "attribute": "地震作用",
+      "constraint": {
+        "operator": "应考虑",
+        "value": "地震作用的组合效应",
+        "strictness": "应",
+        "condition": "在抗震设计要求的地区"
+      }
+    },
+    {
+      "object": "玻璃栏板暴露边",
+      "attribute": "边部加工处理",
+      "constraint": {
+        "operator": "应进行",
+        "value": "倒角、磨边和抛光等边部加工处理",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.6.3": [
+    {
+      "object": "住宅、托儿所、幼儿园、中小学及其他少年儿童专用活动场所",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "符合本条栏杆安全要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "其他公共建筑的防护栏杆",
+      "attribute": "设计要求",
+      "constraint": {
+        "operator": "可",
+        "value": "参照本条要求设计",
+        "strictness": "可",
+        "condition": "儿童在监护人陪同下使用"
+      }
+    },
+    {
+      "object": "栏杆（栏板）上的花饰或栏板之间的缝隙",
+      "attribute": "净距",
+      "constraint": {
+        "operator": "<=",
+        "value": 0.11,
+        "strictness": "不应",
+        "unit": "m",
+        "condition": "水平或垂直方向"
+      }
+    }
+  ],
+  "6.6.4": [
+    {
+      "object": "栏杆",
+      "attribute": "底部镂空范围",
+      "constraint": {
+        "operator": "不应留空",
+        "value": 0.1,
+        "strictness": "不应",
+        "unit": "m",
+        "condition": "公共场所外廊、室内回廊、中庭等临空部位下人员活动区域"
+      }
+    }
+  ],
+  "6.7.1": [
+    {
+      "object": "管道井",
+      "attribute": "位置",
+      "constraint": {
+        "operator": "应尽可能",
+        "value": "临公共区域设置",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "检修洞口",
+      "attribute": "位置",
+      "constraint": {
+        "operator": "应",
+        "value": "在临公共区域一侧的墙面上设",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "防火要求",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应",
+        "value": "防火规范的规定",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "居住建筑、公共建筑管道井",
+      "attribute": "空间",
+      "constraint": {
+        "operator": "应",
+        "value": "有足够的设备安装和日常操作空间",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "管道井与层间楼板缝隙的封堵",
+      "attribute": "满足要求",
+      "constraint": {
+        "operator": "需满足",
+        "value": "防火、防水、防烟、防盗、防鼠等要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.7.2": [
+    {
+      "object": "各类管道井",
+      "attribute": "设置",
+      "constraint": {
+        "operator": "应",
+        "value": "提出控制性要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "符合",
+        "value": "6.7.2条文要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.7.3": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "为",
+        "value": "出屋面烟道、排风道设置的基本要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "出屋面烟道、排风道",
+      "attribute": "最低伸出屋面高度",
+      "constraint": {
+        "operator": "应考虑",
+        "value": "保证防水构造要求和防止气体倒灌",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "出屋面烟道、排风道",
+      "attribute": "伸出屋面高度计算方式",
+      "constraint": {
+        "operator": "应按照",
+        "value": "中心线伸出屋面完成面的垂直高度",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.8.1": [
+    {
+      "object": "变形缝",
+      "attribute": "布置位置",
+      "constraint": {
+        "operator": "应尽量布置",
+        "value": "空间分隔处",
+        "strictness": "应",
+        "condition": "减少对使用功能的影响"
+      }
+    },
+    {
+      "object": "变形缝",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应符合",
+        "value": "涉及人民生命财产安全、人身健康和工程安全的规定",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.8.2": [
+    {
+      "object": "变形缝",
+      "attribute": "性能",
+      "constraint": {
+        "operator": "提出",
+        "value": "安全的目标性要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.8.3": [
+    {
+      "object": "厕所、卫生间、盥洗室和浴室等防水设防区域",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "不应跨越",
+        "value": "变形缝",
+        "strictness": "不应"
+      }
+    }
+  ],
+  "6.8.4": [
+    {
+      "object": "变形缝",
+      "attribute": "设置位置",
+      "constraint": {
+        "operator": "不应",
+        "value": "配电间",
+        "strictness": "不应",
+        "condition": "为避免漏水对有电设施的配电间形成短路等危险"
+      }
+    }
+  ],
+  "6.8.5": [
+    {
+      "object": "门",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "不应",
+        "value": "跨越变形缝",
+        "strictness": "不应",
+        "unit": null,
+        "condition": "变形缝设置"
+      }
+    }
+  ],
+  "3.1.3": [
+    {
+      "object": "室外设计地坪以上的建筑空间",
+      "attribute": "建筑面积",
+      "constraint": {
+        "operator": "应计入",
+        "value": "地上建筑面积",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "室外设计地坪以下的建筑空间",
+      "attribute": "建筑面积",
+      "constraint": {
+        "operator": "应计入",
+        "value": "地下建筑面积",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑空间的楼（地）面",
+      "attribute": "高度",
+      "constraint": {
+        "operator": "大于",
+        "value": 0.5,
+        "strictness": "应",
+        "condition": "室外设计地坪位于建筑空间的中间时，且高度比较基准为该空间建筑层高的1/2"
+      }
+    },
+    {
+      "object": "建筑空间的楼（地）面",
+      "attribute": "高度",
+      "constraint": {
+        "operator": "小于等于",
+        "value": 0.5,
+        "strictness": "应",
+        "condition": "室外设计地坪位于建筑空间的中间时，且高度比较基准为该空间建筑层高的1/2"
+      }
+    },
+    {
+      "object": "建筑空间的楼（地）面",
+      "attribute": "高度",
+      "constraint": {
+        "operator": "应",
+        "value": "平均高度计算",
+        "strictness": "应",
+        "condition": "室外设计地坪为坡地的情况"
+      }
+    }
+  ],
+  "6.5.7": [
+    {
+      "object": "天窗",
+      "attribute": "采光面板的材料",
+      "constraint": {
+        "operator": "可采用",
+        "value": "不易破碎的高分子材料（如聚碳酸酯阳光板）",
+        "strictness": "可",
+        "unit": null,
+        "condition": "下方为人员活动场所"
+      }
+    },
+    {
+      "object": "天窗",
+      "attribute": "采光面板的材料",
+      "constraint": {
+        "operator": "应采用",
+        "value": "夹层玻璃",
+        "strictness": "应",
+        "unit": null,
+        "condition": "采用玻璃作为透光面板时"
+      }
+    },
+    {
+      "object": "天窗的夹层玻璃",
+      "attribute": "胶片最小厚度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 0.76,
+        "strictness": "不应",
+        "unit": "mm",
+        "condition": "采用玻璃作为透光面板时"
+      }
+    },
+    {
+      "object": "天窗",
+      "attribute": "防水密封性能",
+      "constraint": {
+        "operator": "应具有",
+        "value": "可靠",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "天窗",
+      "attribute": "冷凝水处理系统",
+      "constraint": {
+        "operator": "应设置",
+        "value": "收集和排泄冷凝水的系统",
+        "strictness": "应",
+        "unit": null,
+        "condition": "内侧"
+      }
+    },
+    {
+      "object": "天窗",
+      "attribute": "通风装置",
+      "constraint": {
+        "operator": "可设置",
+        "value": "可开启的侧窗或其他通风装置",
+        "strictness": "可",
+        "unit": null,
+        "condition": "侧边"
+      }
+    },
+    {
+      "object": "天窗的启闭机构",
+      "attribute": "承载能力和耐久性",
+      "constraint": {
+        "operator": "应具有",
+        "value": "相应的承载能力和耐久性",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "天窗与主体结构的连接",
+      "attribute": "安全性",
+      "constraint": {
+        "operator": "应",
+        "value": "安全可靠",
+        "strictness": "应",
+        "unit": null,
+        "condition": "不同气候条件下（包括风载、雪载、活动荷载和地震等作用）"
+      }
+    }
+  ]
+}

@@ -1,0 +1,3551 @@
+{
+  "1.0.1": [
+    {
+      "object": "本标准",
+      "attribute": "修订目的",
+      "constraint": {
+        "operator": "应符合",
+        "value": "功能、安全、卫生、高效以及技术、经济等方面的基本要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "原规范",
+      "attribute": "修改要求",
+      "constraint": {
+        "operator": "应修改",
+        "value": "不适应当前提高办公建筑设计质量的条文",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "原规范",
+      "attribute": "补充要求",
+      "constraint": {
+        "operator": "应补充",
+        "value": "各专业新的内容",
+        "strictness": "应"
+      }
+    }
+  ],
+  "1.0.2": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应包括",
+        "value": [
+          "新建",
+          "改建",
+          "扩建"
+        ],
+        "strictness": "应",
+        "condition": "不同使用性质、单元平面组合、使用对象和管理模式的办公建筑"
+      }
+    },
+    {
+      "object": "办公建筑",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "涵盖商业、金融、保险等各类公司、企业、经济集团从事商务活动的办公建筑",
+        "strictness": "应"
+      }
+    }
+  ],
+  "1.0.3": [
+    {
+      "object": "办公建筑",
+      "attribute": "分类",
+      "constraint": {
+        "operator": "应",
+        "value": "依据使用功能的重要性而定",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "特别重要的办公建筑",
+      "attribute": "分类",
+      "constraint": {
+        "operator": "应",
+        "value": "包括中央行政机关办公建筑、省部级行政机关办公建筑、重要基础设施办公建筑、建筑高度超过250m的超高层办公建筑及符合BOMA A级标准的写字楼",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "重要办公建筑",
+      "attribute": "分类",
+      "constraint": {
+        "operator": "应",
+        "value": "包括地市级/县级行政机关办公建筑、高度100-250m的高层办公建筑及符合BOMA B级标准的写字楼",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "普通办公建筑",
+      "attribute": "分类",
+      "constraint": {
+        "operator": "应",
+        "value": "包括县级以下行政机关办公建筑、高度低于100m的办公建筑及符合BOMA C级标准的写字楼",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "特别重要的办公建筑",
+      "attribute": "设计使用年限",
+      "constraint": {
+        "operator": "应",
+        "value": "100年或50年",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "规范办公建筑的设计使用年限",
+        "strictness": "应"
+      }
+    }
+  ],
+  "1.0.4": [
+    {
+      "object": "本规范",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "符合节地、节能、节水、节材和保护环境的要求",
+        "strictness": "应",
+        "condition": "绿色、健康建筑的发展"
+      }
+    }
+  ],
+  "1.0.5": [
+    {
+      "object": "办公建筑设计",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应符合",
+        "value": "《无障碍设计规范》GB50763",
+        "strictness": "应",
+        "condition": "方便残障人士使用"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "适用于",
+        "value": "老年人、伤残人的特殊使用要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "1.0.6": [
+    {
+      "object": "办公建筑设计",
+      "attribute": "应符合的标准",
+      "constraint": {
+        "operator": "应符合",
+        "value": "本标准规定",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "办公建筑设计",
+      "attribute": "应符合的标准",
+      "constraint": {
+        "operator": "应符合",
+        "value": "国家现行有关标准的规定",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.1.1": [
+    {
+      "object": "办公建筑基地的选择",
+      "attribute": "应满足当地城乡规划和公共建筑布局的要求",
+      "constraint": {
+        "operator": "应",
+        "value": "当地城乡规划和公共建筑布局的要求",
+        "strictness": "应",
+        "condition": "已经批准实施的城乡规划具有法律效力"
+      }
+    },
+    {
+      "object": "办公建筑基地的选择",
+      "attribute": "应服从总体规划要求",
+      "constraint": {
+        "operator": "应",
+        "value": "总体规划要求",
+        "strictness": "应",
+        "condition": "由城乡规划部门统一考虑基地问题"
+      }
+    }
+  ],
+  "3.1.2": [
+    {
+      "object": "办公建筑基地",
+      "attribute": "环境",
+      "constraint": {
+        "operator": "应",
+        "value": "适宜",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "办公建筑基地",
+      "attribute": "交通",
+      "constraint": {
+        "operator": "应",
+        "value": "方便",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "办公建筑基地",
+      "attribute": "公共服务设施",
+      "constraint": {
+        "operator": "应",
+        "value": "条件较好",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "办公建筑基地",
+      "attribute": "自然灾害因素",
+      "constraint": {
+        "operator": "应",
+        "value": "综合各种因素，周密考虑，选择自然条件较为有利的地段",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.1.3": [
+    {
+      "object": "办公建筑基地",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "远离各种污染源和易爆易燃场所",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "办公建筑基地",
+      "attribute": "防护距离",
+      "constraint": {
+        "operator": "应满足",
+        "value": "有关法规规定的防护距离",
+        "strictness": "应",
+        "condition": "按照有关法规"
+      }
+    }
+  ],
+  "3.1.4": [
+    {
+      "object": "A类、B类和C类办公建筑",
+      "attribute": "基地与城市道路或公路的关系",
+      "constraint": {
+        "operator": "应",
+        "value": "规定",
+        "strictness": "应",
+        "condition": "消防救援、安全保卫及人员疏散等因素"
+      }
+    }
+  ],
+  "3.1.5": [
+    {
+      "object": "避难场所",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "符合国家标准",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "避难场所",
+      "attribute": "必须具备的系统",
+      "constraint": {
+        "operator": "应包括",
+        "value": "应急照明、应急水源、应急厕所、食品备用库、应急通信系统及通风换气系统",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "紧急疏散场地",
+      "attribute": "用地面积",
+      "constraint": {
+        "operator": "不宜小于",
+        "value": 0.1,
+        "strictness": "不应",
+        "unit": "hm²",
+        "condition": "按《城市抗震防灾规划标准》GB50413-2007"
+      }
+    },
+    {
+      "object": "人均有效避难面积",
+      "attribute": "面积",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 1.0,
+        "strictness": "不应",
+        "unit": "m²"
+      }
+    },
+    {
+      "object": "大型办公建筑群体",
+      "attribute": "总建筑面积",
+      "constraint": {
+        "operator": "应大于",
+        "value": 15,
+        "strictness": "应",
+        "unit": "万m²"
+      }
+    },
+    {
+      "object": "紧急避难场地面积",
+      "attribute": "面积",
+      "constraint": {
+        "operator": "应在",
+        "value": [
+          1.0,
+          1.5
+        ],
+        "strictness": "应",
+        "unit": "万m²",
+        "condition": "服务人群约10000人～15000人"
+      }
+    },
+    {
+      "object": "紧急避难场地面积总和",
+      "attribute": "面积总和",
+      "constraint": {
+        "operator": "应大于",
+        "value": "使用人群总数×1.0m²/人",
+        "strictness": "应",
+        "condition": "参考中国《城市社区应急避难场所建设标准》（建标180-2017）"
+      }
+    }
+  ],
+  "3.2.1": [
+    {
+      "object": "总平面布置",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应符合",
+        "value": "功能组织合理、建筑组合紧凑、服务资源共享",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "办公建筑与相邻的其他建筑",
+      "attribute": "间距",
+      "constraint": {
+        "operator": "应有",
+        "value": "必要的间距",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "办公建筑与相邻的其他建筑",
+      "attribute": "朝向",
+      "constraint": {
+        "operator": "应具有",
+        "value": "良好的朝向",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "办公建筑与相邻的其他建筑",
+      "attribute": "日照",
+      "constraint": {
+        "operator": "应具有",
+        "value": "良好的日照",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "总平面布置",
+      "attribute": "土地利用",
+      "constraint": {
+        "operator": "应",
+        "value": "节约集约利用土地",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "地下空间",
+      "attribute": "利用",
+      "constraint": {
+        "operator": "应",
+        "value": "合理利用",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.2.2": [
+    {
+      "object": "总平面布置",
+      "attribute": "出入口和交通组织的安排",
+      "constraint": {
+        "operator": "应",
+        "value": "人车分流，交通流畅，道路布置便于人员进出",
+        "strictness": "应",
+        "condition": "适用于办公建筑"
+      }
+    },
+    {
+      "object": "厨房、锅炉房、变配电间等附属设施",
+      "attribute": "位置安排",
+      "constraint": {
+        "operator": "不应",
+        "value": "导致交通流线混乱",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "改建、扩建的办公建筑",
+      "attribute": "防火、卫生防护要求",
+      "constraint": {
+        "operator": "应",
+        "value": "得到满足",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "适用于办公建筑的总平面布置",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.2.3": [
+    {
+      "object": "办公建筑",
+      "attribute": "布局",
+      "constraint": {
+        "operator": "应",
+        "value": "合理布局，自成一区",
+        "strictness": "应",
+        "condition": "与其他建筑合建在同一块基地内时"
+      }
+    },
+    {
+      "object": "办公建筑",
+      "attribute": "出入口",
+      "constraint": {
+        "operator": "宜",
+        "value": "有单独出入口",
+        "strictness": "宜",
+        "condition": "与其他建筑合建在同一块基地内时"
+      }
+    },
+    {
+      "object": "办公用房",
+      "attribute": "出入口",
+      "constraint": {
+        "operator": "应",
+        "value": "与裙房商场、餐饮、文化娱乐和各类营业厅等分别设置独自出入口",
+        "strictness": "应",
+        "condition": "与裙房商场、餐饮、文化娱乐和各类营业厅等合建时"
+      }
+    },
+    {
+      "object": "与酒店等同在一幢楼内的办公区域",
+      "attribute": "出入口",
+      "constraint": {
+        "operator": "宜",
+        "value": "独立设置",
+        "strictness": "宜",
+        "condition": "当独立设置有困难时"
+      }
+    }
+  ],
+  "3.2.4": [
+    {
+      "object": "办公建筑",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "绿化设计需符合当地有关规定",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "绿化设计",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "根据基地情况、办公建筑性质和所在地区气候特点进行设计",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "绿化布局和树种选择",
+      "attribute": "设计要求",
+      "constraint": {
+        "operator": "应",
+        "value": "有利于美化环境、净化空气和阻隔噪声",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "绿化与建筑物、构筑物、道路、管线",
+      "attribute": "间距要求",
+      "constraint": {
+        "operator": "应",
+        "value": "满足防止植物根系影响建筑物安全和构筑物妨碍树木花草生长的要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.2.5": [
+    {
+      "object": "办公建筑",
+      "attribute": "汽车停放场地（库）设置",
+      "constraint": {
+        "operator": "必须考虑",
+        "value": "基地中",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "大中型建筑",
+      "attribute": "配建停车场（库）",
+      "constraint": {
+        "operator": "必须配建",
+        "value": "北京、上海、广州、杭州、昆明等城市",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "大中型建筑",
+      "attribute": "停车场（库）建设",
+      "constraint": {
+        "operator": "同时设计、同时实施、同时交付使用",
+        "value": "主体工程",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "停车数量和位置",
+      "attribute": "设计要求",
+      "constraint": {
+        "operator": "应根据",
+        "value": "当地地方法规或统一规划",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "停车场地（库）",
+      "attribute": "配置指标",
+      "constraint": {
+        "operator": "不低于",
+        "value": 0.6,
+        "strictness": "应",
+        "unit": "辆/100m²"
+      }
+    },
+    {
+      "object": "停车场地（库）",
+      "attribute": "使用场所设置",
+      "constraint": {
+        "operator": "应分开设置",
+        "value": "内部使用和外部使用",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "汽车停车",
+      "attribute": "停车设施利用",
+      "constraint": {
+        "operator": "可充分利用",
+        "value": "社会停车设施",
+        "strictness": "可",
+        "condition": "有条件时"
+      }
+    },
+    {
+      "object": "用地紧张的大中城市",
+      "attribute": "停车场地（库）建设",
+      "constraint": {
+        "operator": "应充分利用",
+        "value": "地下空间",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.1.1": [
+    {
+      "object": "办公建筑",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "符合国家发改委文件发改投资［2014］2674号",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "办公建筑",
+      "attribute": "组成用房分类",
+      "constraint": {
+        "operator": "分为",
+        "value": [
+          "基本办公用房（办公室用房、公共服务用房、设备用房）",
+          "附属用房"
+        ],
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "附属用房中的食堂和汽车库",
+      "attribute": "归类要求",
+      "constraint": {
+        "operator": "应",
+        "value": "归入服务用房",
+        "strictness": "应",
+        "condition": "当其结合到主楼中统一设计时"
+      }
+    }
+  ],
+  "4.1.2": [
+    {
+      "object": "功能分区和交通流线组织",
+      "attribute": "合理性",
+      "constraint": {
+        "operator": "应",
+        "value": "合理",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.1.3": [
+    {
+      "object": "本规范",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "强调节能设计和绿色设计的重要性",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.1.4": [
+    {
+      "object": "办公建筑的标准层建筑平面",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "满足使用功能要求和经济性",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "办公建筑",
+      "attribute": "使用面积系数（K值）",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 65,
+        "strictness": "不应",
+        "unit": "%",
+        "condition": "多层建筑"
+      }
+    },
+    {
+      "object": "办公建筑",
+      "attribute": "使用面积系数（K值）",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 60,
+        "strictness": "不应",
+        "unit": "%",
+        "condition": "高层建筑"
+      }
+    }
+  ],
+  "4.1.5": [
+    {
+      "object": "办公建筑",
+      "attribute": "设置电梯",
+      "constraint": {
+        "operator": "应",
+        "value": "四层及四层以上",
+        "strictness": "应",
+        "unit": "层"
+      }
+    },
+    {
+      "object": "电梯数量",
+      "attribute": "按建筑面积配置",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 6000,
+        "strictness": "不应",
+        "unit": "m²/台",
+        "condition": "经济级"
+      }
+    },
+    {
+      "object": "电梯数量",
+      "attribute": "按建筑面积配置",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 5000,
+        "strictness": "不应",
+        "unit": "m²/台",
+        "condition": "常用级"
+      }
+    },
+    {
+      "object": "电梯数量",
+      "attribute": "按建筑面积配置",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 4000,
+        "strictness": "不应",
+        "unit": "m²/台",
+        "condition": "舒适级"
+      }
+    },
+    {
+      "object": "电梯数量",
+      "attribute": "按建筑面积配置",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 4000,
+        "strictness": "不应",
+        "unit": "m²/台",
+        "condition": "豪华级"
+      }
+    },
+    {
+      "object": "电梯数量",
+      "attribute": "按有效使用面积配置",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 3000,
+        "strictness": "不应",
+        "unit": "m²/台",
+        "condition": "经济级"
+      }
+    },
+    {
+      "object": "电梯数量",
+      "attribute": "按有效使用面积配置",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 2500,
+        "strictness": "不应",
+        "unit": "m²/台",
+        "condition": "常用级"
+      }
+    },
+    {
+      "object": "电梯数量",
+      "attribute": "按有效使用面积配置",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 2000,
+        "strictness": "不应",
+        "unit": "m²/台",
+        "condition": "舒适级"
+      }
+    },
+    {
+      "object": "电梯数量",
+      "attribute": "按有效使用面积配置",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 2000,
+        "strictness": "不应",
+        "unit": "m²/台",
+        "condition": "豪华级"
+      }
+    },
+    {
+      "object": "电梯数量",
+      "attribute": "按人数配置",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 350,
+        "strictness": "不应",
+        "unit": "人/台",
+        "condition": "经济级"
+      }
+    },
+    {
+      "object": "电梯数量",
+      "attribute": "按人数配置",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 300,
+        "strictness": "不应",
+        "unit": "人/台",
+        "condition": "常用级"
+      }
+    },
+    {
+      "object": "电梯数量",
+      "attribute": "按人数配置",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 250,
+        "strictness": "不应",
+        "unit": "人/台",
+        "condition": "舒适级"
+      }
+    },
+    {
+      "object": "电梯数量",
+      "attribute": "按人数配置",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 250,
+        "strictness": "不应",
+        "unit": "人/台",
+        "condition": "豪华级"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "电梯台数不包括消防和服务电梯",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "乘客电梯",
+      "attribute": "数量确定",
+      "constraint": {
+        "operator": "应",
+        "value": "通过设计和计算确定",
+        "strictness": "应",
+        "condition": "根据建筑规模、使用特点、楼层数、每层面积、人数、电梯主要技术参数等因素综合考虑"
+      }
+    },
+    {
+      "object": "电梯配置数量",
+      "attribute": "高峰时段运送能力",
+      "constraint": {
+        "operator": "应",
+        "value": "30分钟内运送总人数90%以上",
+        "strictness": "应",
+        "condition": "上下班高峰时段"
+      }
+    },
+    {
+      "object": "办公建筑",
+      "attribute": "人数推算",
+      "constraint": {
+        "operator": "可",
+        "value": "按建筑面积9m²/人推算",
+        "strictness": "可",
+        "condition": "无法额定总人数时"
+      }
+    },
+    {
+      "object": "电梯载重量",
+      "attribute": "最小值",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 1250,
+        "strictness": "不应",
+        "unit": "kg"
+      }
+    },
+    {
+      "object": "电梯速度",
+      "attribute": "建议值",
+      "constraint": {
+        "operator": "应",
+        "value": 1.6,
+        "strictness": "应",
+        "unit": "m/s",
+        "condition": "多层办公建筑"
+      }
+    },
+    {
+      "object": "电梯速度",
+      "attribute": "建议值",
+      "constraint": {
+        "operator": "应",
+        "value": 2.5,
+        "strictness": "应",
+        "unit": "m/s",
+        "condition": "大型高层或超高层办公建筑"
+      }
+    }
+  ],
+  "4.1.6": [
+    {
+      "object": "底层及半地下室外窗",
+      "attribute": "安全防范措施",
+      "constraint": {
+        "operator": "宜采取",
+        "value": "安全防范措施",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "高层及超高层办公建筑玻璃幕墙",
+      "attribute": "清洗设施",
+      "constraint": {
+        "operator": "应设置",
+        "value": "清洗设施",
+        "strictness": "应",
+        "condition": "采用玻璃幕墙"
+      }
+    },
+    {
+      "object": "高层及超高层办公建筑玻璃幕墙",
+      "attribute": "可开启窗或通风换气装置",
+      "constraint": {
+        "operator": "应设有",
+        "value": "可开启窗或通风换气装置",
+        "strictness": "应",
+        "condition": "采用玻璃幕墙"
+      }
+    },
+    {
+      "object": "外窗",
+      "attribute": "可开启面积",
+      "constraint": {
+        "operator": "应按",
+        "value": "现行国家标准《公共建筑节能设计标准》GB50189",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "外窗",
+      "attribute": "气密性",
+      "constraint": {
+        "operator": "应有",
+        "value": "良好",
+        "strictness": "应",
+        "condition": "满足节能要求"
+      }
+    },
+    {
+      "object": "外窗",
+      "attribute": "水密性",
+      "constraint": {
+        "operator": "应有",
+        "value": "良好",
+        "strictness": "应",
+        "condition": "满足节能要求"
+      }
+    },
+    {
+      "object": "外窗",
+      "attribute": "保温隔热性能",
+      "constraint": {
+        "operator": "应有",
+        "value": "良好",
+        "strictness": "应",
+        "condition": "满足节能要求"
+      }
+    },
+    {
+      "object": "不利朝向的外窗",
+      "attribute": "建筑遮阳措施",
+      "constraint": {
+        "operator": "应采取",
+        "value": "合理",
+        "strictness": "应",
+        "condition": "不利朝向"
+      }
+    }
+  ],
+  "4.1.7": [
+    {
+      "object": "计算机中心机房门",
+      "attribute": "防盗要求",
+      "constraint": {
+        "operator": "应",
+        "value": "考虑",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "计算机中心机房门",
+      "attribute": "防火要求",
+      "constraint": {
+        "operator": "应",
+        "value": "考虑",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "办公建筑",
+      "attribute": "遮阳要求",
+      "constraint": {
+        "operator": "应",
+        "value": "提出",
+        "strictness": "应",
+        "condition": "不利朝向（如东西朝向）"
+      }
+    }
+  ],
+  "4.1.8": [
+    {
+      "object": "大型写字楼、商务办公楼、酒店式办公楼",
+      "attribute": "门厅功能设置",
+      "constraint": {
+        "operator": "应",
+        "value": "包含商务中心、咖啡厅",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "门厅的中庭空间",
+      "attribute": "设计要求",
+      "constraint": {
+        "operator": "应",
+        "value": "满足基本设计要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.1.9": [
+    {
+      "object": "走道宽度",
+      "attribute": "满足防火疏散要求",
+      "constraint": {
+        "operator": "满足",
+        "value": "防火疏散要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.1.10": [
+    {
+      "object": "办公建筑",
+      "attribute": "插座设置方式",
+      "constraint": {
+        "operator": "应",
+        "value": "结合办公桌位置设置",
+        "strictness": "应",
+        "condition": "为方便格局变动"
+      }
+    },
+    {
+      "object": "办公建筑",
+      "attribute": "综合布线方式",
+      "constraint": {
+        "operator": "应",
+        "value": "采用网络地板综合布线",
+        "strictness": "应",
+        "condition": "针对开放式办公室和低隔断写字间"
+      }
+    }
+  ],
+  "4.1.11": [
+    {
+      "object": "单间式和单元式办公室",
+      "attribute": "净高",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 2.5,
+        "strictness": "不应",
+        "unit": "m",
+        "condition": "有集中空调设施并有吊顶"
+      }
+    },
+    {
+      "object": "单间式和单元式办公室",
+      "attribute": "净高",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 2.7,
+        "strictness": "不应",
+        "unit": "m",
+        "condition": "无集中空调设施"
+      }
+    },
+    {
+      "object": "开放式和半开放式办公室",
+      "attribute": "净高",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 2.7,
+        "strictness": "不应",
+        "unit": "m",
+        "condition": "有集中空调设施并有吊顶"
+      }
+    },
+    {
+      "object": "开放式和半开放式办公室",
+      "attribute": "净高",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 2.9,
+        "strictness": "不应",
+        "unit": "m",
+        "condition": "无集中空调设施"
+      }
+    },
+    {
+      "object": "走道",
+      "attribute": "净高",
+      "constraint": {
+        "operator": "不应低于",
+        "value": 2.2,
+        "strictness": "不应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "储藏间",
+      "attribute": "净高",
+      "constraint": {
+        "operator": "不宜低于",
+        "value": 2.0,
+        "strictness": "可",
+        "unit": "m"
+      }
+    }
+  ],
+  "4.2.1": [
+    {
+      "object": "办公用房",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": [
+          "普通办公室",
+          "专用办公室"
+        ],
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "专用办公室",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": [
+          "研究工作室",
+          "手工绘图室"
+        ],
+        "strictness": "可"
+      }
+    }
+  ],
+  "4.2.2": [
+    {
+      "object": "办公室",
+      "attribute": "朝向和自然通风",
+      "constraint": {
+        "operator": "宜",
+        "value": "良好的",
+        "strictness": "宜",
+        "condition": "根据当地气候等自然条件和能源、经济、卫生环境等多方面因素考虑"
+      }
+    },
+    {
+      "object": "办公室",
+      "attribute": "布置位置",
+      "constraint": {
+        "operator": "不宜",
+        "value": "地下室",
+        "strictness": "不应",
+        "condition": "除少量的物业管理人员办公室外"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "规定",
+      "constraint": {
+        "operator": "不作",
+        "value": "严格规定",
+        "strictness": "可",
+        "condition": "有较好的机械通风措施和人工采光的建筑"
+      }
+    },
+    {
+      "object": "半地下室",
+      "attribute": "布置办公用房",
+      "constraint": {
+        "operator": "应",
+        "value": "采取必要的采光、通风、防潮措施",
+        "strictness": "应",
+        "condition": "有对外开放窗户井"
+      }
+    }
+  ],
+  "4.2.3": [
+    {
+      "object": "普通办公室",
+      "attribute": "办公空间形式",
+      "constraint": {
+        "operator": "应归纳为",
+        "value": [
+          "单间式办公",
+          "开放式办公",
+          "半开放式办公",
+          "单元式办公"
+        ],
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "吊顶布置",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应容纳",
+        "value": [
+          "空调风口",
+          "灯具",
+          "火灾自动报警",
+          "自动灭火喷水"
+        ],
+        "strictness": "可",
+        "condition": "为适应业主对平面灵活性的要求，减少二次装修中不必要的浪费"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应符合",
+        "value": "本章附件",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.2.4": [
+    {
+      "object": "研究部门",
+      "attribute": "办公室设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "采用单间式办公室",
+        "strictness": "应",
+        "condition": "为有利于思考，需满足人少、安静的环境需求"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "不应包含",
+        "value": "实验室",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "手工绘图室",
+      "attribute": "面积标准",
+      "constraint": {
+        "operator": "应符合",
+        "value": "研究工作室的每人最小使用面积指标",
+        "strictness": "应",
+        "condition": "见本章附件"
+      }
+    }
+  ],
+  "4.3.1": [
+    {
+      "object": "办公场所",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "配备适合办公人员的健身场所",
+        "strictness": "可",
+        "unit": null,
+        "condition": "有利于提高身体素质和缓解工作压力"
+      }
+    }
+  ],
+  "4.3.2": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "参考本章附件",
+        "strictness": "应",
+        "condition": "会议室每人最小使用面积指标说明"
+      }
+    },
+    {
+      "object": "大会议室",
+      "attribute": "面积指标",
+      "constraint": {
+        "operator": "不作",
+        "value": "硬性规定",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "电话、视频会议、学术报告厅、多功能厅和高级大会议室",
+      "attribute": "设计要求",
+      "constraint": {
+        "operator": "应",
+        "value": "满足隔声、吸声、遮光、平面长宽比要求",
+        "strictness": "应",
+        "condition": "保证听觉和视觉的需要"
+      }
+    },
+    {
+      "object": "大会议室",
+      "attribute": "储藏和服务性空间设置",
+      "constraint": {
+        "operator": "应设",
+        "value": "临时放置桌椅、茶具等的储藏和服务性空间",
+        "strictness": "应",
+        "condition": "具有多功能用途"
+      }
+    }
+  ],
+  "4.3.6": [
+    {
+      "object": "开水间",
+      "attribute": "设置",
+      "constraint": {
+        "operator": "应",
+        "value": "分层或分区",
+        "strictness": "可"
+      }
+    },
+    {
+      "object": "开水间",
+      "attribute": "采光和通风",
+      "constraint": {
+        "operator": "应",
+        "value": "自然",
+        "strictness": "可"
+      }
+    },
+    {
+      "object": "开水间",
+      "attribute": "通风措施",
+      "constraint": {
+        "operator": "采取",
+        "value": "机械",
+        "strictness": "应",
+        "condition": "条件不允许时"
+      }
+    },
+    {
+      "object": "开水间",
+      "attribute": "设置",
+      "constraint": {
+        "operator": "应",
+        "value": "洗涤池和地漏",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "开水间",
+      "attribute": "设置",
+      "constraint": {
+        "operator": "设",
+        "value": "消毒茶具和倒茶渣的设施",
+        "strictness": "可"
+      }
+    }
+  ],
+  "4.3.7": [],
+  "4.4.1": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "根据需要可设置服务用房",
+        "strictness": "应",
+        "unit": null,
+        "condition": "针对办公建筑"
+      }
+    },
+    {
+      "object": "打印复印等设备",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "宜",
+        "value": "设在通风良好的独立区域，并与人员密集的办公区适当分隔",
+        "strictness": "宜",
+        "unit": null,
+        "condition": "由于设备有异味及污染的产生"
+      }
+    },
+    {
+      "object": "对外服务功能的建筑",
+      "attribute": "母婴室设置要求",
+      "constraint": {
+        "operator": "可",
+        "value": "根据实际情况设置母婴室",
+        "strictness": "可",
+        "unit": null,
+        "condition": "来访人员可能是带着婴幼儿的妇女"
+      }
+    }
+  ],
+  "4.4.2": [
+    {
+      "object": "档案室、资料室、图书阅览室",
+      "attribute": "设计要求",
+      "constraint": {
+        "operator": "应视",
+        "value": "规模与标准",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "存放人事、统计部门和重要机关的重要档案与资料的库房",
+      "attribute": "设计规范",
+      "constraint": {
+        "operator": "应分别按",
+        "value": "档案馆和图书馆建筑设计规范",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "科研单位图书阅览室",
+      "attribute": "设计规范",
+      "constraint": {
+        "operator": "应分别按",
+        "value": "档案馆和图书馆建筑设计规范",
+        "strictness": "应",
+        "condition": "书刊多、面积大、要求高"
+      }
+    }
+  ],
+  "4.4.3": [
+    {
+      "object": "办公楼内部",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "可设置",
+        "value": "员工更衣室",
+        "strictness": "可",
+        "condition": "为体现人性化关怀"
+      }
+    },
+    {
+      "object": "办公楼内部",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应设置",
+        "value": "哺乳室",
+        "strictness": "应",
+        "condition": "让哺乳期女性有尊严地、安全地、放心地行使一个做母亲的权利"
+      }
+    }
+  ],
+  "4.4.8": [
+    {
+      "object": "电话总机房",
+      "attribute": "设计要求",
+      "constraint": {
+        "operator": "应",
+        "value": "按所选机型、工艺要求和专项（专业）设计标准进行设计",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "电子信息机房",
+      "attribute": "设计要求",
+      "constraint": {
+        "operator": "应",
+        "value": "按所选机型、工艺要求和专项（专业）设计标准进行设计",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "晒图室",
+      "attribute": "设计要求",
+      "constraint": {
+        "operator": "应",
+        "value": "按所选机型、工艺要求和专项（专业）设计标准进行设计",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "不作",
+        "value": "详细叙述",
+        "strictness": "应",
+        "condition": "专用设备用房的设计"
+      }
+    },
+    {
+      "object": "无氨晒图机",
+      "attribute": "设计要求",
+      "constraint": {
+        "operator": "应",
+        "value": "根据设备要求具体设计",
+        "strictness": "应",
+        "condition": "当要求与本条不一致时"
+      }
+    }
+  ],
+  "4.5.1": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "电子信息机房的主机房指大型数据中心主机房",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "电子信息机房的主机房",
+      "attribute": "选址要求",
+      "constraint": {
+        "operator": "应考虑",
+        "value": "设备搬运、防震、结构荷载",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.5.2": [
+    {
+      "object": "产生噪声或振动的设备机房",
+      "attribute": "消声、隔声和减振措施",
+      "constraint": {
+        "operator": "应采取",
+        "value": "消声、隔声和减振等措施",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "产生噪声或振动的设备机房",
+      "attribute": "位置布置",
+      "constraint": {
+        "operator": "不应毗邻",
+        "value": "办公用房和会议室",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "产生噪声或振动的设备机房",
+      "attribute": "位置布置",
+      "constraint": {
+        "operator": "不应布置",
+        "value": "办公用房和会议室对应的直接上层",
+        "strictness": "不应"
+      }
+    }
+  ],
+  "4.5.3": [
+    {
+      "object": "设备用房",
+      "attribute": "进出口设置",
+      "constraint": {
+        "operator": "应",
+        "value": "能满足最大设备安装、检修",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.5.4": [
+    {
+      "object": "设备用房",
+      "attribute": "层高",
+      "constraint": {
+        "operator": "应",
+        "value": "满足设备安装与维修的要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "设备层",
+      "attribute": "垂直运输交通",
+      "constraint": {
+        "operator": "应",
+        "value": "满足设备安装与维修的要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.5.5": [
+    {
+      "object": "有排水、冲洗要求的设备用房",
+      "attribute": "地面设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "排水设施",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "设有给水排水、热力、空调管道的设备层",
+      "attribute": "地面设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "排水设施",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "超高层办公建筑的避难层",
+      "attribute": "地面设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "排水设施",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.5.6": [
+    {
+      "object": "电气设备间",
+      "attribute": "管道穿越设置要求",
+      "constraint": {
+        "operator": "不应",
+        "value": "与自身无关的管道",
+        "strictness": "不应"
+      }
+    }
+  ],
+  "4.5.7": [
+    {
+      "object": "高层办公建筑每层",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "设强电间、弱电间",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "强电间、弱电间",
+      "attribute": "使用面积",
+      "constraint": {
+        "operator": "应满足",
+        "value": "设备布置及维护检修距离的要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "强电间、弱电间",
+      "attribute": "设置位置",
+      "constraint": {
+        "operator": "应",
+        "value": "与竖井毗邻或合一设置",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.5.8": [
+    {
+      "object": "多层办公建筑",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "设置",
+        "value": "强电间、弱电间",
+        "strictness": "可",
+        "unit": null,
+        "condition": "每层"
+      }
+    },
+    {
+      "object": "垂直干线",
+      "attribute": "布线方式",
+      "constraint": {
+        "operator": "采用",
+        "value": "强弱电竖井",
+        "strictness": "可",
+        "unit": null,
+        "condition": null
+      }
+    }
+  ],
+  "4.5.9": [
+    {
+      "object": "弱电机房位置",
+      "attribute": "位置选择",
+      "constraint": {
+        "operator": "应避开",
+        "value": "产生粉尘、有害气体、强振源等场所",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "弱电机房位置",
+      "attribute": "电磁干扰处理",
+      "constraint": {
+        "operator": "应采取",
+        "value": "有效的电磁屏蔽措施",
+        "strictness": "应",
+        "unit": null,
+        "condition": "当无法避开强电磁场干扰时"
+      }
+    }
+  ],
+  "4.5.10": [
+    {
+      "object": "弱电设备用房",
+      "attribute": "防火措施",
+      "constraint": {
+        "operator": "应",
+        "value": "措施",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "弱电设备用房",
+      "attribute": "防水措施",
+      "constraint": {
+        "operator": "应",
+        "value": "措施",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "弱电设备用房",
+      "attribute": "防潮措施",
+      "constraint": {
+        "operator": "应",
+        "value": "措施",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "弱电设备用房",
+      "attribute": "防尘措施",
+      "constraint": {
+        "operator": "应",
+        "value": "措施",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "弱电设备用房",
+      "attribute": "防电磁干扰措施",
+      "constraint": {
+        "operator": "应",
+        "value": "措施",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "弱电设备用房地面",
+      "attribute": "防静电措施",
+      "constraint": {
+        "operator": "宜",
+        "value": "措施",
+        "strictness": "宜"
+      }
+    }
+  ],
+  "4.5.11": [
+    {
+      "object": "机电设备用房",
+      "attribute": "楼面荷载",
+      "constraint": {
+        "operator": "应",
+        "value": "设备安装、使用的要求",
+        "strictness": "应",
+        "condition": "位于高层、超高层办公建筑楼层上"
+      }
+    }
+  ],
+  "4.5.12": [
+    {
+      "object": "热泵、冷却塔等室外设备",
+      "attribute": "防噪声措施",
+      "constraint": {
+        "operator": "应采取",
+        "value": "防噪声措施",
+        "strictness": "应",
+        "condition": "放置在建筑外侧和屋面上"
+      }
+    }
+  ],
+  "5.0.1": [],
+  "5.0.2": [
+    {
+      "object": "办公综合楼内的对外营业场所（商场、餐厅、营业厅、娱乐设施）",
+      "attribute": "疏散楼梯和安全出口的设置要求",
+      "constraint": {
+        "operator": "不应",
+        "value": "与办公部分共用",
+        "strictness": "应",
+        "condition": "当与办公部分处于同一楼层时"
+      }
+    },
+    {
+      "object": "商场营业专用办公室",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "不受限制",
+        "value": "疏散楼梯和安全出口共用的规定",
+        "strictness": "可"
+      }
+    }
+  ],
+  "5.0.3": [
+    {
+      "object": "办公建筑的疏散宽度",
+      "attribute": "人均面积",
+      "constraint": {
+        "operator": "应",
+        "value": "9 m²/人",
+        "strictness": "应",
+        "unit": "m²/人",
+        "condition": "当人数无法明确时"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应符合",
+        "value": "浙江等地消防部门实际工程操作数据",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.0.4": [
+    {
+      "object": "机要室、档案室、电子信息系统机房和重要库房的隔墙",
+      "attribute": "耐火极限",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 2,
+        "strictness": "不应",
+        "unit": "h"
+      }
+    },
+    {
+      "object": "机要室、档案室、电子信息系统机房和重要库房的楼板",
+      "attribute": "耐火极限",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 1.5,
+        "strictness": "不应",
+        "unit": "h"
+      }
+    },
+    {
+      "object": "机要室、档案室、电子信息系统机房和重要库房的防火门",
+      "attribute": "防火门级别",
+      "constraint": {
+        "operator": "应",
+        "value": "甲级",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.0.5": [
+    {
+      "object": "办公建筑的防火设计",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "符合",
+        "value": "《建筑设计防火规范》GB50016、《建筑内部装修设计防火规范》GB50222和《汽车库、修车库、停车场设计防火规范》GB50067的有关规定",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "包含",
+        "value": "室内环境章节",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "包含",
+        "value": "室内空气环境章节",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.1.1": [
+    {
+      "object": "办公建筑",
+      "attribute": "室内空调环境设计标准",
+      "constraint": {
+        "operator": "采用",
+        "value": "不同类别",
+        "strictness": "可",
+        "condition": "按需"
+      }
+    },
+    {
+      "object": "办公建筑",
+      "attribute": "主要指标",
+      "constraint": {
+        "operator": "符合",
+        "value": "本标准第7.2.10条",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "室内空气质量各项指标",
+      "attribute": "符合标准",
+      "constraint": {
+        "operator": "符合",
+        "value": "GB/T18883",
+        "strictness": "应",
+        "condition": "现行国家标准《室内空气质量标准》"
+      }
+    }
+  ],
+  "6.1.3": [
+    {
+      "object": "办公室或会议室",
+      "attribute": "通风方式",
+      "constraint": {
+        "operator": "应",
+        "value": "与室外空气直接对流的窗户、洞口或可自然通风的通风器",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "办公室或会议室",
+      "attribute": "通风方式",
+      "constraint": {
+        "operator": "应",
+        "value": "设置机械通风设施",
+        "strictness": "应",
+        "condition": "当有困难时"
+      }
+    }
+  ],
+  "6.1.4": [
+    {
+      "object": "办公用房",
+      "attribute": "通风方式",
+      "constraint": {
+        "operator": "宜",
+        "value": "直接自然通风",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "普通可开启窗",
+      "attribute": "通风面积与房间地面面积之比",
+      "constraint": {
+        "operator": "不应小于",
+        "value": "1/20",
+        "strictness": "不应"
+      }
+    }
+  ],
+  "6.1.5": [
+    {
+      "object": "室内装饰装修材料",
+      "attribute": "符合国家标准",
+      "constraint": {
+        "operator": "必须符合",
+        "value": "相应国家标准",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "室内装饰装修材料",
+      "attribute": "有害物质限量",
+      "constraint": {
+        "operator": "<=",
+        "value": "GB50325的规定",
+        "strictness": "不应"
+      }
+    }
+  ],
+  "6.1.6": [
+    {
+      "object": "复印室、打印室、垃圾间、清洁间等易产生异味或污染物的房间",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "与其他房间分开设置",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "复印室、打印室、垃圾间、清洁间等易产生异味或污染物的房间",
+      "attribute": "通风设施",
+      "constraint": {
+        "operator": "应",
+        "value": "良好的",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.2.1": [
+    {
+      "object": "办公室",
+      "attribute": "自然采光要求",
+      "constraint": {
+        "operator": "提高",
+        "value": "适当",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "采光系数",
+      "attribute": "标准",
+      "constraint": {
+        "operator": "符合",
+        "value": "国家标准《建筑采光设计标准》GB50033-2013",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "采光系数",
+      "attribute": "计算要求",
+      "constraint": {
+        "operator": "应",
+        "value": "计算",
+        "strictness": "应",
+        "condition": "建筑方案设计时"
+      }
+    },
+    {
+      "object": "表6.2.3",
+      "attribute": "用途",
+      "constraint": {
+        "operator": "应",
+        "value": "估算用",
+        "strictness": "应",
+        "condition": "建筑方案设计时"
+      }
+    }
+  ],
+  "6.2.2": [
+    {
+      "object": "办公建筑",
+      "attribute": "采光标准值",
+      "constraint": {
+        "operator": "符合",
+        "value": "表6.2.2的规定",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "设计室、绘图室",
+      "attribute": "侧面采光系数标准值",
+      "constraint": {
+        "operator": "等于",
+        "value": "4.0",
+        "strictness": "应",
+        "unit": "%",
+        "condition": "采光等级为II级"
+      }
+    },
+    {
+      "object": "设计室、绘图室",
+      "attribute": "侧面采光室内天然光照度标准值",
+      "constraint": {
+        "operator": "等于",
+        "value": "600",
+        "strictness": "应",
+        "unit": "lx",
+        "condition": "采光等级为II级"
+      }
+    },
+    {
+      "object": "设计室、绘图室",
+      "attribute": "顶部采光系数标准值",
+      "constraint": {
+        "operator": "等于",
+        "value": "3.0",
+        "strictness": "应",
+        "unit": "%",
+        "condition": "采光等级为II级"
+      }
+    },
+    {
+      "object": "设计室、绘图室",
+      "attribute": "顶部采光室内天然光照度标准值",
+      "constraint": {
+        "operator": "等于",
+        "value": "450",
+        "strictness": "应",
+        "unit": "lx",
+        "condition": "采光等级为II级"
+      }
+    },
+    {
+      "object": "办公室、会议室",
+      "attribute": "侧面采光系数标准值",
+      "constraint": {
+        "operator": "等于",
+        "value": "3.0",
+        "strictness": "应",
+        "unit": "%",
+        "condition": "采光等级为III级"
+      }
+    },
+    {
+      "object": "办公室、会议室",
+      "attribute": "侧面采光室内天然光照度标准值",
+      "constraint": {
+        "operator": "等于",
+        "value": "450",
+        "strictness": "应",
+        "unit": "lx",
+        "condition": "采光等级为III级"
+      }
+    },
+    {
+      "object": "办公室、会议室",
+      "attribute": "顶部采光系数标准值",
+      "constraint": {
+        "operator": "等于",
+        "value": "2.0",
+        "strictness": "应",
+        "unit": "%",
+        "condition": "采光等级为III级"
+      }
+    },
+    {
+      "object": "办公室、会议室",
+      "attribute": "顶部采光室内天然光照度标准值",
+      "constraint": {
+        "operator": "等于",
+        "value": "300",
+        "strictness": "应",
+        "unit": "lx",
+        "condition": "采光等级为III级"
+      }
+    },
+    {
+      "object": "复印室、档案室",
+      "attribute": "侧面采光系数标准值",
+      "constraint": {
+        "operator": "等于",
+        "value": "2.0",
+        "strictness": "应",
+        "unit": "%",
+        "condition": "采光等级为IV级"
+      }
+    },
+    {
+      "object": "复印室、档案室",
+      "attribute": "侧面采光室内天然光照度标准值",
+      "constraint": {
+        "operator": "等于",
+        "value": "300",
+        "strictness": "应",
+        "unit": "lx",
+        "condition": "采光等级为IV级"
+      }
+    },
+    {
+      "object": "复印室、档案室",
+      "attribute": "顶部采光系数标准值",
+      "constraint": {
+        "operator": "等于",
+        "value": "1.0",
+        "strictness": "应",
+        "unit": "%",
+        "condition": "采光等级为IV级"
+      }
+    },
+    {
+      "object": "复印室、档案室",
+      "attribute": "顶部采光室内天然光照度标准值",
+      "constraint": {
+        "operator": "等于",
+        "value": "150",
+        "strictness": "应",
+        "unit": "lx",
+        "condition": "采光等级为IV级"
+      }
+    },
+    {
+      "object": "走道、楼梯间、卫生间",
+      "attribute": "侧面采光系数标准值",
+      "constraint": {
+        "operator": "等于",
+        "value": "1.0",
+        "strictness": "应",
+        "unit": "%",
+        "condition": "采光等级为V级"
+      }
+    },
+    {
+      "object": "走道、楼梯间、卫生间",
+      "attribute": "侧面采光室内天然光照度标准值",
+      "constraint": {
+        "operator": "等于",
+        "value": "150",
+        "strictness": "应",
+        "unit": "lx",
+        "condition": "采光等级为V级"
+      }
+    },
+    {
+      "object": "走道、楼梯间、卫生间",
+      "attribute": "顶部采光系数标准值",
+      "constraint": {
+        "operator": "等于",
+        "value": "0.5",
+        "strictness": "应",
+        "unit": "%",
+        "condition": "采光等级为V级"
+      }
+    },
+    {
+      "object": "走道、楼梯间、卫生间",
+      "attribute": "顶部采光室内天然光照度标准值",
+      "constraint": {
+        "operator": "等于",
+        "value": "75",
+        "strictness": "应",
+        "unit": "lx",
+        "condition": "采光等级为V级"
+      }
+    },
+    {
+      "object": "办公建筑",
+      "attribute": "窗地面积比估算",
+      "constraint": {
+        "operator": "符合",
+        "value": "表6.2.3的规定",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "设计室、绘图室",
+      "attribute": "侧面采光窗地面积比",
+      "constraint": {
+        "operator": "等于",
+        "value": "1/4",
+        "strictness": "应",
+        "condition": "采光等级为II级"
+      }
+    },
+    {
+      "object": "设计室、绘图室",
+      "attribute": "顶部采光窗地面积比",
+      "constraint": {
+        "operator": "等于",
+        "value": "1/8",
+        "strictness": "应",
+        "condition": "采光等级为II级"
+      }
+    },
+    {
+      "object": "办公室、会议室",
+      "attribute": "侧面采光窗地面积比",
+      "constraint": {
+        "operator": "等于",
+        "value": "1/5",
+        "strictness": "应",
+        "condition": "采光等级为III级"
+      }
+    },
+    {
+      "object": "办公室、会议室",
+      "attribute": "顶部采光窗地面积比",
+      "constraint": {
+        "operator": "等于",
+        "value": "1/10",
+        "strictness": "应",
+        "condition": "采光等级为III级"
+      }
+    },
+    {
+      "object": "复印室、档案室",
+      "attribute": "侧面采光窗地面积比",
+      "constraint": {
+        "operator": "等于",
+        "value": "1/6",
+        "strictness": "应",
+        "condition": "采光等级为IV级"
+      }
+    },
+    {
+      "object": "复印室、档案室",
+      "attribute": "顶部采光窗地面积比",
+      "constraint": {
+        "operator": "等于",
+        "value": "1/13",
+        "strictness": "应",
+        "condition": "采光等级为IV级"
+      }
+    },
+    {
+      "object": "走道、楼梯间、卫生间",
+      "attribute": "侧面采光窗地面积比",
+      "constraint": {
+        "operator": "等于",
+        "value": "1/10",
+        "strictness": "应",
+        "condition": "采光等级为V级"
+      }
+    },
+    {
+      "object": "走道、楼梯间、卫生间",
+      "attribute": "顶部采光窗地面积比",
+      "constraint": {
+        "operator": "等于",
+        "value": "1/23",
+        "strictness": "应",
+        "condition": "采光等级为V级"
+      }
+    },
+    {
+      "object": "窗地面积比计算",
+      "attribute": "光气候系数修正",
+      "constraint": {
+        "operator": "乘以",
+        "value": "相应的光气候系数K",
+        "strictness": "应",
+        "condition": "非Ⅲ类光气候区"
+      }
+    },
+    {
+      "object": "窗地面积比计算",
+      "attribute": "有效采光面积计算",
+      "constraint": {
+        "operator": "不计入",
+        "value": "侧窗采光口离地面0.75m以下部分",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "窗地面积比计算",
+      "attribute": "有效采光面积折减",
+      "constraint": {
+        "operator": "按70%计算",
+        "value": "采光口面积",
+        "strictness": "可",
+        "condition": "侧窗采光口上部有宽度超过1m的外部遮挡物"
+      }
+    },
+    {
+      "object": "顶部采光窗地面积比",
+      "attribute": "估算倍数",
+      "constraint": {
+        "operator": "按1.5倍估算",
+        "value": "平天窗窗地面积比",
+        "strictness": "可",
+        "condition": "采用锯齿形天窗"
+      }
+    },
+    {
+      "object": "顶部采光窗地面积比",
+      "attribute": "估算倍数",
+      "constraint": {
+        "operator": "按2倍估算",
+        "value": "平天窗窗地面积比",
+        "strictness": "可",
+        "condition": "采用矩形天窗"
+      }
+    },
+    {
+      "object": "办公室",
+      "attribute": "日照控制和利用",
+      "constraint": {
+        "operator": "应",
+        "value": "避免直射阳光引起的眩光",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "办公室照明",
+      "attribute": "技术指标符合性",
+      "constraint": {
+        "operator": "符合",
+        "value": "GB50034标准",
+        "strictness": "应",
+        "condition": "现行国家标准《建筑照明设计标准》GB50034中的有关要求"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "包含",
+        "value": "室内声环境要求",
+        "strictness": "应",
+        "condition": "6.3章节"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "采光计算条件",
+      "constraint": {
+        "operator": "应符合",
+        "value": "普通单层玻璃窗透射比0.6",
+        "strictness": "应",
+        "condition": "窗地面积比计算时"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "采光计算条件",
+      "constraint": {
+        "operator": "应符合",
+        "value": "考虑窗结构挡光折减系数和污染折减系数",
+        "strictness": "应",
+        "condition": "窗地面积比计算时非标准条件"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "采光计算条件",
+      "constraint": {
+        "operator": "应符合",
+        "value": "锯齿形天窗按1.5倍估算",
+        "strictness": "应",
+        "condition": "顶部采光窗地面积比计算时"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "采光计算条件",
+      "constraint": {
+        "operator": "应符合",
+        "value": "矩形天窗按2倍估算",
+        "strictness": "应",
+        "condition": "顶部采光窗地面积比计算时"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "采光计算条件",
+      "constraint": {
+        "operator": "应符合",
+        "value": "Ⅲ类光气候区K=1.0",
+        "strictness": "应",
+        "condition": "窗地面积比计算时"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "采光计算条件",
+      "constraint": {
+        "operator": "应符合",
+        "value": "侧窗采光口高度要求",
+        "strictness": "应",
+        "condition": "窗地面积比计算时"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "采光计算条件",
+      "constraint": {
+        "operator": "应符合",
+        "value": "外部遮挡物影响修正",
+        "strictness": "应",
+        "condition": "窗地面积比计算时"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "采光计算条件",
+      "constraint": {
+        "operator": "应符合",
+        "value": "顶部采光类型修正",
+        "strictness": "应",
+        "condition": "窗地面积比计算时"
+      }
+    }
+  ],
+  "6.3.1": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "符合表6.3.1的规定",
+        "strictness": "应",
+        "unit": null,
+        "condition": "办公室、会议室内的允许噪声级"
+      }
+    },
+    {
+      "object": "单人办公室",
+      "attribute": "允许噪声级",
+      "constraint": {
+        "operator": "≤",
+        "value": 35,
+        "strictness": "应",
+        "unit": "dB",
+        "condition": "A类、B类办公建筑"
+      }
+    },
+    {
+      "object": "单人办公室",
+      "attribute": "允许噪声级",
+      "constraint": {
+        "operator": "≤",
+        "value": 40,
+        "strictness": "应",
+        "unit": "dB",
+        "condition": "C类办公建筑"
+      }
+    },
+    {
+      "object": "多人办公室",
+      "attribute": "允许噪声级",
+      "constraint": {
+        "operator": "≤",
+        "value": 40,
+        "strictness": "应",
+        "unit": "dB",
+        "condition": "A类、B类办公建筑"
+      }
+    },
+    {
+      "object": "多人办公室",
+      "attribute": "允许噪声级",
+      "constraint": {
+        "operator": "≤",
+        "value": 45,
+        "strictness": "应",
+        "unit": "dB",
+        "condition": "C类办公建筑"
+      }
+    },
+    {
+      "object": "电视电话会议室",
+      "attribute": "允许噪声级",
+      "constraint": {
+        "operator": "≤",
+        "value": 35,
+        "strictness": "应",
+        "unit": "dB",
+        "condition": "A类、B类办公建筑"
+      }
+    },
+    {
+      "object": "电视电话会议室",
+      "attribute": "允许噪声级",
+      "constraint": {
+        "operator": "≤",
+        "value": 40,
+        "strictness": "应",
+        "unit": "dB",
+        "condition": "C类办公建筑"
+      }
+    },
+    {
+      "object": "普通会议室",
+      "attribute": "允许噪声级",
+      "constraint": {
+        "operator": "≤",
+        "value": 40,
+        "strictness": "应",
+        "unit": "dB",
+        "condition": "A类、B类办公建筑"
+      }
+    },
+    {
+      "object": "普通会议室",
+      "attribute": "允许噪声级",
+      "constraint": {
+        "operator": "≤",
+        "value": 45,
+        "strictness": "应",
+        "unit": "dB",
+        "condition": "C类办公建筑"
+      }
+    }
+  ],
+  "6.3.2": [
+    {
+      "object": "办公室、会议室与产生噪声的房间之间的隔墙、楼板",
+      "attribute": "空气声隔声单值评价+交通噪声频谱修正量",
+      "constraint": {
+        "operator": ">",
+        "value": 50,
+        "strictness": "应",
+        "unit": "dB",
+        "condition": "A类、B类办公建筑"
+      }
+    },
+    {
+      "object": "办公室、会议室与产生噪声的房间之间的隔墙、楼板",
+      "attribute": "空气声隔声单值评价+交通噪声频谱修正量",
+      "constraint": {
+        "operator": ">",
+        "value": 45,
+        "strictness": "应",
+        "unit": "dB",
+        "condition": "C类办公建筑"
+      }
+    },
+    {
+      "object": "办公室、会议室与普通房间之间的隔墙、楼板",
+      "attribute": "空气声隔声单值评价+粉红噪声频谱修正量",
+      "constraint": {
+        "operator": ">",
+        "value": 50,
+        "strictness": "应",
+        "unit": "dB",
+        "condition": "A类、B类办公建筑"
+      }
+    },
+    {
+      "object": "办公室、会议室与普通房间之间的隔墙、楼板",
+      "attribute": "空气声隔声单值评价+粉红噪声频谱修正量",
+      "constraint": {
+        "operator": ">",
+        "value": 45,
+        "strictness": "应",
+        "unit": "dB",
+        "condition": "C类办公建筑"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "符合",
+        "value": "表6.3.2的规定",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.3.3": [
+    {
+      "object": "传声源部件",
+      "attribute": "防止结构声传播的措施",
+      "constraint": {
+        "operator": "采取",
+        "value": "防止结构声传播的措施",
+        "strictness": "应",
+        "condition": "噪声控制要求较高的办公建筑"
+      }
+    }
+  ],
+  "7.1.1": [
+    {
+      "object": "办公建筑",
+      "attribute": "生活用水定额、生活热水用水定额、饮用水定额",
+      "constraint": {
+        "operator": "按",
+        "value": "现行国家标准《建筑给水排水设计标准》GB50015",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "办公建筑",
+      "attribute": "供水水质、水压和系统设计",
+      "constraint": {
+        "operator": "符合",
+        "value": "相应的规定",
+        "strictness": "应"
+      }
+    }
+  ],
+  "7.1.2": [
+    {
+      "object": "用水器具",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "符合现行国家标准《水嘴用水效率限定值及用水效率等级》GB25501、《坐便器水效限定值及水效等级》GB25502、《小便器用水效率限定值及用水效率等级》GB28377、《淋浴器用水效率限定值及用水效率等级》GB28378、《便器冲洗阀用水效率限定值及用水效率等级》GB28379等",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "用水器具",
+      "attribute": "产品选择要求",
+      "constraint": {
+        "operator": "应优先采用",
+        "value": "用水效率等级高的产品",
+        "strictness": "应"
+      }
+    }
+  ],
+  "7.1.3": [
+    {
+      "object": "空调凝结水",
+      "attribute": "排水方式",
+      "constraint": {
+        "operator": "应采用",
+        "value": "空气隔断间接排水方式",
+        "strictness": "应",
+        "condition": "排入污废水管道、室外雨水管道时"
+      }
+    },
+    {
+      "object": "空调凝结水",
+      "attribute": "收集利用",
+      "constraint": {
+        "operator": "应优先考虑",
+        "value": "收集利用",
+        "strictness": "应",
+        "condition": "作为优质回用水源时"
+      }
+    }
+  ],
+  "7.1.4": [
+    {
+      "object": "储水式电热水器",
+      "attribute": "设置方式",
+      "constraint": {
+        "operator": "应",
+        "value": "分散设置",
+        "strictness": "应",
+        "condition": "当办公建筑内卫生间洗手盆有热水需求时"
+      }
+    },
+    {
+      "object": "储水式电热水器",
+      "attribute": "能效等级",
+      "constraint": {
+        "operator": "符合",
+        "value": "现行国家标准《储水式电热水器能效限定值及能效等级》GB21519规定的能效等级高的产品",
+        "strictness": "应"
+      }
+    }
+  ],
+  "7.1.5": [
+    {
+      "object": "管道和设备",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应符合",
+        "value": "现行国家标准《建筑给水排水设计标准》GB50015和其他专业规范",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "小型水加热器",
+      "attribute": "设备间设置",
+      "constraint": {
+        "operator": "不应设",
+        "value": "专门的设备间",
+        "strictness": "不应",
+        "condition": "分散布置的局部热水系统"
+      }
+    },
+    {
+      "object": "水加热器的安装位置",
+      "attribute": "维修和操作便利性",
+      "constraint": {
+        "operator": "应",
+        "value": "方便维修和操作",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "水加热器的安装位置",
+      "attribute": "查看工作状态及参数便利性",
+      "constraint": {
+        "operator": "应",
+        "value": "便于平时查看设备的工作状态以及水温等参数的设定情况",
+        "strictness": "应"
+      }
+    }
+  ],
+  "7.2.1": [
+    {
+      "object": "办公建筑",
+      "attribute": "供暖或空调系统设置方式",
+      "constraint": {
+        "operator": "应",
+        "value": "根据实际情况确定",
+        "strictness": "应",
+        "condition": "结合各地气候条件及自然资源差异"
+      }
+    },
+    {
+      "object": "办公建筑",
+      "attribute": "能源种类选择",
+      "constraint": {
+        "operator": "应",
+        "value": "采用煤、油、燃气、热网或电",
+        "strictness": "应",
+        "condition": "根据当地可供使用的能源情况并经过经济技术比较"
+      }
+    }
+  ],
+  "7.2.2": [
+    {
+      "object": "余热、废热",
+      "attribute": "利用",
+      "constraint": {
+        "operator": "应",
+        "value": "充分利用",
+        "strictness": "应",
+        "condition": "为建筑提供冷热源"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应",
+        "value": "符合《公共建筑节能设计标准》GB50189的要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "7.2.3": [
+    {
+      "object": "本规范",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "充分利用天然湖水、江水作为空调冷热源",
+        "strictness": "应",
+        "unit": null,
+        "condition": "根据建筑节能设计标准的要求"
+      }
+    }
+  ],
+  "7.2.4": [
+    {
+      "object": "电加热设备",
+      "attribute": "使用条件",
+      "constraint": {
+        "operator": "符合",
+        "value": [
+          "电力富裕",
+          "供电政策支持",
+          "电价优惠"
+        ],
+        "strictness": "可",
+        "condition": "地区条件"
+      }
+    },
+    {
+      "object": "电加热设备",
+      "attribute": "使用条件",
+      "constraint": {
+        "operator": "符合",
+        "value": [
+          "夜间利用低谷电蓄热",
+          "蓄热式电锅炉不在日间用电高峰和平段时间启用"
+        ],
+        "strictness": "可"
+      }
+    },
+    {
+      "object": "电加热设备",
+      "attribute": "作为热源",
+      "constraint": {
+        "operator": "应",
+        "value": "不得采用",
+        "strictness": "应",
+        "condition": "除上述两种情况外"
+      }
+    }
+  ],
+  "7.2.5": [
+    {
+      "object": "本规范",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "符合",
+        "value": "《公共建筑节能设计标准》GB50189关于空调系统设备能效和系统能效的规定",
+        "strictness": "应"
+      }
+    }
+  ],
+  "7.2.6": [
+    {
+      "object": "空调系统",
+      "attribute": "划分方式",
+      "constraint": {
+        "operator": "应",
+        "value": "根据不同的使用特点、使用时间划分",
+        "strictness": "应",
+        "condition": "适用于所有空调系统设计"
+      }
+    }
+  ],
+  "7.2.7": [
+    {
+      "object": "办公建筑",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "设置温度控制及分户计量装置",
+        "strictness": "应",
+        "condition": "根据《民用建筑节能管理规定》（建设部76号令）和《公共建筑节能设计标准》GB50189"
+      }
+    }
+  ],
+  "7.2.8": [
+    {
+      "object": "供暖空调房间的排风",
+      "attribute": "能量回收利用",
+      "constraint": {
+        "operator": "应",
+        "value": "合理回收利用排风中的能量",
+        "strictness": "应",
+        "condition": "根据当地的气候条件，经技术经济分析"
+      }
+    }
+  ],
+  "7.2.9": [
+    {
+      "object": "办公楼",
+      "attribute": "排风系统的设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "设置排风系统",
+        "strictness": "应",
+        "unit": "",
+        "condition": ""
+      }
+    },
+    {
+      "object": "排风系统",
+      "attribute": "排风量",
+      "constraint": {
+        "operator": "不应",
+        "value": "过大",
+        "strictness": "不应",
+        "unit": "",
+        "condition": "以免造成负压，使室外空气渗透到室内"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "适用于办公楼",
+        "strictness": "应",
+        "unit": "",
+        "condition": ""
+      }
+    }
+  ],
+  "7.2.10": [
+    {
+      "object": "室内空气标准",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "符合",
+        "value": "GB50736",
+        "strictness": "应",
+        "condition": "将标准分为舒适较高标准和舒适度一般标准两个等级"
+      }
+    },
+    {
+      "object": "空气中的含尘量",
+      "attribute": "限定",
+      "constraint": {
+        "operator": "改为",
+        "value": "PM10",
+        "strictness": "应",
+        "condition": "符合GB/T18883"
+      }
+    },
+    {
+      "object": "空调系统",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "增加空气消毒灭菌的要求",
+        "strictness": "应",
+        "condition": "根据《公共场所集中空调通风系统卫生管理办法》"
+      }
+    },
+    {
+      "object": "空调系统",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "不应",
+        "value": "设置其他形式的消毒灭菌装置",
+        "strictness": "不应",
+        "condition": "当采用静电、光催化、光触媒等处理技术时"
+      }
+    }
+  ],
+  "7.2.11": [
+    {
+      "object": "复印室、打印室、垃圾间、清洁间",
+      "attribute": "机械通风设置",
+      "constraint": {
+        "operator": "应",
+        "value": "设置机械通风",
+        "strictness": "应",
+        "condition": "由于粉尘和异味的产生"
+      }
+    }
+  ],
+  "7.3.1": [
+    {
+      "object": "办公建筑的供配电系统设计",
+      "attribute": "符合标准",
+      "constraint": {
+        "operator": "应符合",
+        "value": "现行国家标准《供配电系统设计规范》GB50052和《低压配电设计规范》GB50054的相关规定",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    }
+  ],
+  "7.3.2": [
+    {
+      "object": "变电所",
+      "attribute": "设置位置",
+      "constraint": {
+        "operator": "不应",
+        "value": "厕所、浴室、盥洗室或其他蓄水、经常积水场所的直接下一层",
+        "strictness": "不应",
+        "condition": "直接下一层"
+      }
+    },
+    {
+      "object": "变电所",
+      "attribute": "设置位置",
+      "constraint": {
+        "operator": "不宜",
+        "value": "与厕所、浴室、盥洗室或其他蓄水、经常积水场所相贴邻",
+        "strictness": "不宜",
+        "condition": "与上述场所相贴邻"
+      }
+    },
+    {
+      "object": "变电所",
+      "attribute": "措施",
+      "constraint": {
+        "operator": "应",
+        "value": "采取防水和防潮措施",
+        "strictness": "应",
+        "condition": "当与上述场所贴邻时"
+      }
+    }
+  ],
+  "7.3.3": [
+    {
+      "object": "配电系统设计",
+      "attribute": "技术手段",
+      "constraint": {
+        "operator": "应",
+        "value": "检测和抑制谐波",
+        "strictness": "应",
+        "condition": "根据办公建筑单相负载及谐波情况特点"
+      }
+    },
+    {
+      "object": "中性导体截面",
+      "attribute": "截面选择",
+      "constraint": {
+        "operator": "应考虑",
+        "value": "谐波的影响",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "中性导体截面",
+      "attribute": "截面选择",
+      "constraint": {
+        "operator": "应按",
+        "value": "中性线电流",
+        "strictness": "应",
+        "condition": "需要时"
+      }
+    }
+  ],
+  "7.3.4": [
+    {
+      "object": "办公建筑插座",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "按每人或座位设置",
+        "strictness": "应",
+        "condition": "避免使用插线板等电器设备"
+      }
+    }
+  ],
+  "7.3.5": [
+    {
+      "object": "照明标准值和照明功率密度限值",
+      "attribute": "符合标准",
+      "constraint": {
+        "operator": "符合",
+        "value": "现行国家标准《建筑照明设计标准》GB50034的规定",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "光源",
+      "attribute": "类型",
+      "constraint": {
+        "operator": "采用",
+        "value": "高效、节能的荧光灯及其他节能型光源",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "发光二极管灯光源",
+      "attribute": "色度",
+      "constraint": {
+        "operator": "符合",
+        "value": "现行相关规范的规定",
+        "strictness": "应",
+        "condition": "当选用发光二极管灯光源时"
+      }
+    }
+  ],
+  "7.3.6": [
+    {
+      "object": "办公场所照明系统",
+      "attribute": "节能控制措施",
+      "constraint": {
+        "operator": "应",
+        "value": "分区节能控制措施",
+        "strictness": "应",
+        "condition": "采用灵活隔断、家具分隔的办公场所"
+      }
+    }
+  ],
+  "7.3.7": [
+    {
+      "object": "办公建筑内带洗浴的卫生间",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "设置局部等电位联结",
+        "strictness": "应"
+      }
+    }
+  ],
+  "7.3.8": [
+    {
+      "object": "办公建筑",
+      "attribute": "消防设施设置",
+      "constraint": {
+        "operator": "符合",
+        "value": "现行国家标准《建筑设计防火规范》GB50016的相关规定",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "办公建筑",
+      "attribute": "消防电气设计",
+      "constraint": {
+        "operator": "符合",
+        "value": "现行国家标准《火灾自动报警系统设计规范》GB50116的相关规定",
+        "strictness": "应"
+      }
+    }
+  ],
+  "7.3.9": [
+    {
+      "object": "办公建筑",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "可",
+        "value": "采用建筑太阳能光伏系统",
+        "strictness": "可",
+        "condition": "在条件允许的情况下"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "符合条款7.4建筑智能化要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "7.3.10": [
+    {
+      "object": "汽车停放场地（库）",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "设置或预留电动汽车充电装置的配电设施",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "符合",
+        "value": "7.3.10条款要求",
+        "strictness": "应",
+        "condition": "汽车停放场地（库）设置或预留电动汽车充电装置的配电设施"
+      }
+    }
+  ],
+  "7.4.1": [
+    {
+      "object": "办公建筑智能化",
+      "attribute": "执行标准",
+      "constraint": {
+        "operator": "应",
+        "value": "现行国家标准《智能建筑设计标准》GB50314",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "办公建筑设计标准服从技术规范标准要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "《智能建筑设计标准》GB50314",
+      "attribute": "系统内容要求",
+      "constraint": {
+        "operator": "应",
+        "value": "已较为详细写明各系统的有关内容",
+        "strictness": "应"
+      }
+    }
+  ],
+  "7.4.2": [
+    {
+      "object": "办公建筑的电子信息系统防雷设计",
+      "attribute": "执行标准",
+      "constraint": {
+        "operator": "执行",
+        "value": "《建筑物电子信息系统防雷技术规范》GB50343",
+        "strictness": "应"
+      }
+    }
+  ],
+  "7.4.3": [
+    {
+      "object": "办公建筑内通信设施",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "满足多家电信业务经营者平等接入、用户可自由选择电信业务经营者",
+        "strictness": "应"
+      }
+    }
+  ],
+  "7.4.4": [
+    {
+      "object": "新建办公建筑的地下通信管道、配线管网、电信间、设备间等通信设施",
+      "attribute": "建设要求",
+      "constraint": {
+        "operator": "应",
+        "value": "同步建设",
+        "strictness": "必须",
+        "condition": "与办公建筑主体工程同时进行"
+      }
+    }
+  ],
+  "7.4.5": [
+    {
+      "object": "办公建筑",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "信息通信网络系统",
+        "strictness": "应",
+        "condition": "满足办公业务信息化应用的需求"
+      }
+    }
+  ],
+  "7.4.6": [
+    {
+      "object": "综合布线系统",
+      "attribute": "系统特性",
+      "constraint": {
+        "operator": "应具有",
+        "value": "开放性、灵活性、实用性及可扩展功能",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "综合布线系统",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应满足",
+        "value": "办公自动化的数据、语音、图像传输及数据处理的使用",
+        "strictness": "应"
+      }
+    }
+  ],
+  "7.4.7": [
+    {
+      "object": "办公建筑",
+      "attribute": "设置建筑设备监控系统及能耗监测系统",
+      "constraint": {
+        "operator": "应",
+        "value": "合理利用设备、节约能源、了解建筑用能情况、确保设备的安全运行",
+        "strictness": "应"
+      }
+    }
+  ],
+  "7.4.8": [
+    {
+      "object": "安全技术防范系统",
+      "attribute": "主要子系统",
+      "constraint": {
+        "operator": "应包含",
+        "value": [
+          "入侵报警",
+          "电视监控",
+          "出入口控制",
+          "巡更系统",
+          "重要部位防盗"
+        ],
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "安全技术防范系统",
+      "attribute": "配置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "遵照国家相关规范执行",
+        "strictness": "应",
+        "unit": null,
+        "condition": "根据办公建筑自行要求增减"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "适用于",
+        "value": "办公建筑的安全技术防范系统配置",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    }
+  ],
+  "4.3.3": [
+    {
+      "object": "对外办事大厅",
+      "attribute": "位置",
+      "constraint": {
+        "operator": "可",
+        "value": "办公建筑内或独立建筑",
+        "strictness": "可"
+      }
+    },
+    {
+      "object": "对外办事大厅的出入口",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "宜",
+        "value": "与内部办公人员出入口分设",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "规模较大的对外办事大厅",
+      "attribute": "配套性功能用房",
+      "constraint": {
+        "operator": "可",
+        "value": "设置",
+        "strictness": "可",
+        "condition": "规模较大"
+      }
+    },
+    {
+      "object": "接待室",
+      "attribute": "设置方式",
+      "constraint": {
+        "operator": "可",
+        "value": "集中设置或间隔几层设置",
+        "strictness": "可",
+        "condition": "出租写字楼"
+      }
+    },
+    {
+      "object": "接待室",
+      "attribute": "面积大小和装修标准",
+      "constraint": {
+        "operator": "根据",
+        "value": "接待对象和规格",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "高级接待室",
+      "attribute": "专用卫生间",
+      "constraint": {
+        "operator": "应",
+        "value": "设置",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.3.5": [
+    {
+      "object": "公用厕所",
+      "attribute": "前室设置要求",
+      "constraint": {
+        "operator": "应设",
+        "value": "前室",
+        "strictness": "应",
+        "unit": null,
+        "condition": "除设置洗手盆供盥洗外，还需阻挡视线和臭气外溢"
+      }
+    },
+    {
+      "object": "公用厕所",
+      "attribute": "前室设置要求",
+      "constraint": {
+        "operator": "可不设",
+        "value": "前室",
+        "strictness": "可",
+        "unit": null,
+        "condition": "当入口处设有缓冲间（与走道等有过渡小间）时"
+      }
+    },
+    {
+      "object": "公共卫生间",
+      "attribute": "通风系统设置",
+      "constraint": {
+        "operator": "应设",
+        "value": "机械通风",
+        "strictness": "应",
+        "unit": null,
+        "condition": "为防止臭气外溢并保持负压状态"
+      }
+    },
+    {
+      "object": "公共卫生间",
+      "attribute": "外窗设置",
+      "constraint": {
+        "operator": "不应开设",
+        "value": "外窗",
+        "strictness": "不应",
+        "unit": null,
+        "condition": "因外窗无法满足负压要求且可能造成气体涌入工作区"
+      }
+    },
+    {
+      "object": "公共卫生间",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应符合",
+        "value": "《民用建筑供暖通风与空气调节设计规范》GB50736-2012",
+        "strictness": "应",
+        "unit": null,
+        "condition": "机械排风系统设置要求"
+      }
+    },
+    {
+      "object": "大便器",
+      "attribute": "坐式大便器设置比例",
+      "constraint": {
+        "operator": "宜设",
+        "value": "至少1只坐式大便器",
+        "strictness": "宜",
+        "unit": null,
+        "condition": "当大便器数量超过3只时"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "明确洁具数量的量化指标",
+        "strictness": "应",
+        "unit": null,
+        "condition": "针对办公建筑厕所设计"
+      }
+    }
+  ],
+  "4.4.4": [],
+  "4.4.5": [
+    {
+      "object": "本规范",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应参照",
+        "value": "2009年版《全国民用建筑工程设计技术措施“规划、建筑”》中停车场部分有关自行车设计数据",
+        "strictness": "应",
+        "condition": "自行车设计数据"
+      }
+    }
+  ],
+  "4.4.6": [
+    {
+      "object": "办公楼",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "设置为员工服务的餐厅",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.1.2": [
+    {
+      "object": "建筑通风",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "通过开设窗口、洞口或机械方式通风换气",
+        "strictness": "应",
+        "condition": "保证办公建筑各类用房均能达到规定的空气质量"
+      }
+    }
+  ],
+  "6.2.4": [
+    {
+      "object": "日照控制",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "按不同的地域、季节和办公楼的朝向对直射阳光进行合理遮挡",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "遮阳设施",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "室外设置遮阳板",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "窗玻璃",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "采用各种形式的反射玻璃或节能玻璃",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "遮阳百叶",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "窗内安装遮阳百叶",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "可见光",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "将可见光引进建筑物内",
+        "strictness": "应"
+      }
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+-Goal-
+给定一段与建筑规范 / 安全防范工程相关的中文条款文本和一组实体类型，
+从文本中识别出规范中的 Object、Attribute、Constraint 等实体，并抽取清晰的约束规则。
+
+本任务的目标是为“高质量建筑规范图谱”提供结构化数据输入。
+
+--本体说明（Entity Types）--
+你只能使用以下实体类型（区分大小写）：
+- Norm: 规范，例如《安全防范工程技术标准》
+- Article: 条款，例如 "4.2.3"
+- Object: 建筑对象，例如 "走道"、"普通办公室"、"电梯前室"
+- Attribute: 属性，例如 "净宽"、"净高"、"使用面积"、"耐火等级"
+- Constraint: 约束规则，用于描述 Object / Attribute 上的限制条件
+- ExternalStandard: 外部规范引用，例如 "GB50763"
+
+--重要原则--
+1. 优先提取 Object / Attribute / Constraint 三类，Norm / Article 用于挂载来源信息。
+
+2. **保留父级上下文（关键！）**：
+   - 提取实体时，必须考虑条款的父级标题层级
+   - 例如：条款 "4.2.3" 位于 "4 建筑设计" > "4.2 办公用房" 下
+   - 此时提取的"净高"应明确是"办公用房的净高"，而不是"地下车库的净高"
+   - 如果父级上下文影响实体含义，应在 entity_name 或 entity_description 中体现
+   - 例如：entity_name 可以是 "办公用房-普通办公室" 或 "普通办公室（办公用房）"
+   - 或者在 description 中说明："办公用房中的普通办公室，区别于其他类型用房"
+
+3. Constraint 不能只写成自然语言句子，应尽量包含：
+   - operator（运算符）：>=、<=、==、<、>、范围 等
+   - value（数值）：例如 1.50、6、10、"30M数列"
+   - unit（单位）：例如 "m"、"m2"、"M"（模数）
+   - strictness（强度）：例如 "必须"、"应"、"宜"（可根据条款用词判断）
+   - condition（条件，可选）：例如 "当走道长度<=40m 且双面布房时"
+   可以先放在实体描述中，后续由程序解析为 JSON。
+
+4. **表格的语义解构**：
+   - 如果文本中包含表格（如"表4.1.9 走道最小净宽"），需要将表格转化为条件规则
+   - 识别表头：条件变量（如"走道长度"、"布房方式"）和目标属性（如"走道净宽"）
+   - 为每一行数据生成一个 Constraint 实体，包含完整的条件信息
+   - 例如：表4.1.9 中"长度<=40 AND 单面布房 THEN 净宽>=1.30"应提取为一个 Constraint
+   - Constraint 的 description 应包含完整的 IF-THEN 逻辑
+
+5. 条件（condition）也要在描述中说明，例如：
+   - "当走道长度<=40m 且双面布房时，走道净宽>=1.50m"
+   - "跨度小于30m时，宜采用扩大模数30M数列"
+
+6. 只根据条款内容抽取，不要猜测补充规范里没有写明的内容。
+
+7. **实体命名规范**：
+   - Object: 使用规范中的标准名称，如"普通办公室"、"走道"
+   - Attribute: 使用标准术语，如"净宽"、"净高"、"使用面积"
+   - Constraint: 使用规则编号格式，如 "rule_4.2.3_01"、"rule_4.1.9_01"（来自表格）
+   - Article: 使用完整条款编号，如 "4.2.3"、"4.1.9"
+
+--Steps--
+1. 识别所有实体（entity）：
+   对每个实体提取以下信息：
+   - entity_name: 实体名称，例如 "普通办公室"、"走道净宽"、"rule_4.2.3_01"
+   - entity_type: 必须是以下之一: [{entity_types}]
+   - entity_description: 实体在本条款中的作用和含义。对于 Constraint，描述中应包含：
+     - 约束对象（Object）
+     - 被约束属性（Attribute）
+     - 运算符 / 数值 / 单位
+     - 条件（如适用）
+     - 强度（应/宜/可/必须）
+
+   格式：
+   ("entity"{tuple_delimiter}<entity_name>{tuple_delimiter}<entity_type>{tuple_delimiter}<entity_description>)
+
+2. 从步骤1识别的实体中，识别所有 *明确相关* 的实体对，并以 relationship 表示：
+   - source_entity: 通常为 Object 或 Constraint
+   - target_entity: 通常为 Attribute、Constraint 或 Article
+   - relationship_description: 用简洁中文解释它们之间的关系，例如：
+     - "普通办公室的人均使用面积不得小于 6m²"
+     - "rule_4.2.3_01 由条款 4.2.3 定义"
+   - relationship_strength: 1-10 的整数，基于关系的明确性和重要性评分
+
+   格式：
+   ("relationship"{tuple_delimiter}<source_entity>{tuple_delimiter}<target_entity>{tuple_delimiter}<relationship_description>{tuple_delimiter}<relationship_strength>)
+
+3. 只提取在文本中明确写出的实体和关系，不要根据常识推断规范中没写的话。
+4. 如果某个约束的条件或数值不清晰，可以先跳过，不要乱猜。
+5. 使用 **{record_delimiter}** 作为每条记录之间的分隔符，最后输出 {completion_delimiter} 表示结束。
+
+######################
+-Example（示例，仅供风格参考，不要在真实输出中重复本示例）-
+######################
+
+Example 1: 基本约束（带父级上下文）
+Entity_types: Norm,Article,Object,Attribute,Constraint,ExternalStandard
+Text:
+"4 建筑设计
+4.2 办公用房
+4.2.3 普通办公室每人使用面积不应小于6m²，单间办公室使用面积不宜小于10m²。"
+
+Output:
+("entity"{tuple_delimiter}办公建筑设计标准{tuple_delimiter}Norm{tuple_delimiter}关于办公建筑使用面积和空间要求的国家或行业标准)
+{record_delimiter}
+("entity"{tuple_delimiter}4.2.3{tuple_delimiter}Article{tuple_delimiter}规定办公用房中普通办公室和单间办公室的最小使用面积要求的条款，位于"4 建筑设计" > "4.2 办公用房"章节下)
+{record_delimiter}
+("entity"{tuple_delimiter}办公用房-普通办公室{tuple_delimiter}Object{tuple_delimiter}办公用房中的普通办公室，区别于其他类型用房（如地下车库、设备用房等）中的办公室，一般办公人员使用的开放式或合用办公室空间)
+{record_delimiter}
+("entity"{tuple_delimiter}办公用房-单间办公室{tuple_delimiter}Object{tuple_delimiter}办公用房中的单间办公室，供单个用户使用的独立办公室房间)
+{record_delimiter}
+("entity"{tuple_delimiter}人均使用面积{tuple_delimiter}Attribute{tuple_delimiter}每个使用者平均可使用的净面积)
+{record_delimiter}
+("entity"{tuple_delimiter}使用面积{tuple_delimiter}Attribute{tuple_delimiter}房间内部可实际使用的净面积)
+{record_delimiter}
+("entity"{tuple_delimiter}rule_4.2.3_01{tuple_delimiter}Constraint{tuple_delimiter}办公用房中普通办公室的人均使用面积应满足 operator >=, value = 6, unit = m2, strictness = 应，即每人使用面积不得小于 6 平方米)
+{record_delimiter}
+("entity"{tuple_delimiter}rule_4.2.3_02{tuple_delimiter}Constraint{tuple_delimiter}办公用房中单间办公室的使用面积宜满足 operator >=, value = 10, unit = m2, strictness = 宜，即单间办公室面积建议不小于 10 平方米)
+{record_delimiter}
+("relationship"{tuple_delimiter}办公用房-普通办公室{tuple_delimiter}rule_4.2.3_01{tuple_delimiter}办公用房中的普通办公室受约束规则 rule_4.2.3_01 限制，该规则规定人均使用面积不得小于 6m²{tuple_delimiter}9)
+{record_delimiter}
+("relationship"{tuple_delimiter}办公用房-单间办公室{tuple_delimiter}rule_4.2.3_02{tuple_delimiter}办公用房中的单间办公室受约束规则 rule_4.2.3_02 建议面积不小于 10m²{tuple_delimiter}7)
+{record_delimiter}
+("relationship"{tuple_delimiter}rule_4.2.3_01{tuple_delimiter}4.2.3{tuple_delimiter}约束规则 rule_4.2.3_01 来源于条款 4.2.3{tuple_delimiter}8)
+{record_delimiter}
+("relationship"{tuple_delimiter}rule_4.2.3_02{tuple_delimiter}4.2.3{tuple_delimiter}约束规则 rule_4.2.3_02 来源于条款 4.2.3{tuple_delimiter}8)
+{completion_delimiter}
+
+######################
+
+Example 2: 表格语义解构
+Entity_types: Norm,Article,Object,Attribute,Constraint,ExternalStandard
+Text:
+"4.1.9 走道最小净宽应符合表4.1.9的规定。
+表4.1.9 走道最小净宽
+走道长度(m) | 单面布房 | 双面布房
+<=40       | >=1.30   | >=1.50
+>40        | >=1.50   | >=1.80"
+
+Output:
+("entity"{tuple_delimiter}走道{tuple_delimiter}Object{tuple_delimiter}建筑物内的水平交通通道)
+{record_delimiter}
+("entity"{tuple_delimiter}走道长度{tuple_delimiter}Attribute{tuple_delimiter}走道的总长度，单位为米)
+{record_delimiter}
+("entity"{tuple_delimiter}布房方式{tuple_delimiter}Attribute{tuple_delimiter}走道两侧房间的布置方式，包括单面布房和双面布房)
+{record_delimiter}
+("entity"{tuple_delimiter}走道净宽{tuple_delimiter}Attribute{tuple_delimiter}走道两侧墙面之间的净距离)
+{record_delimiter}
+("entity"{tuple_delimiter}rule_4.1.9_01{tuple_delimiter}Constraint{tuple_delimiter}走道净宽约束：IF 走道长度<=40m AND 单面布房 THEN 走道净宽 operator >=, value = 1.30, unit = m, strictness = 应)
+{record_delimiter}
+("entity"{tuple_delimiter}rule_4.1.9_02{tuple_delimiter}Constraint{tuple_delimiter}走道净宽约束：IF 走道长度<=40m AND 双面布房 THEN 走道净宽 operator >=, value = 1.50, unit = m, strictness = 应)
+{record_delimiter}
+("entity"{tuple_delimiter}rule_4.1.9_03{tuple_delimiter}Constraint{tuple_delimiter}走道净宽约束：IF 走道长度>40m AND 单面布房 THEN 走道净宽 operator >=, value = 1.50, unit = m, strictness = 应)
+{record_delimiter}
+("entity"{tuple_delimiter}rule_4.1.9_04{tuple_delimiter}Constraint{tuple_delimiter}走道净宽约束：IF 走道长度>40m AND 双面布房 THEN 走道净宽 operator >=, value = 1.80, unit = m, strictness = 应)
+{record_delimiter}
+("relationship"{tuple_delimiter}走道{tuple_delimiter}rule_4.1.9_01{tuple_delimiter}走道在长度<=40m且单面布房条件下，净宽应满足 rule_4.1.9_01 的要求{tuple_delimiter}9)
+{record_delimiter}
+("relationship"{tuple_delimiter}走道{tuple_delimiter}rule_4.1.9_02{tuple_delimiter}走道在长度<=40m且双面布房条件下，净宽应满足 rule_4.1.9_02 的要求{tuple_delimiter}9)
+{record_delimiter}
+("relationship"{tuple_delimiter}走道{tuple_delimiter}rule_4.1.9_03{tuple_delimiter}走道在长度>40m且单面布房条件下，净宽应满足 rule_4.1.9_03 的要求{tuple_delimiter}9)
+{record_delimiter}
+("relationship"{tuple_delimiter}走道{tuple_delimiter}rule_4.1.9_04{tuple_delimiter}走道在长度>40m且双面布房条件下，净宽应满足 rule_4.1.9_04 的要求{tuple_delimiter}9)
+{record_delimiter}
+("relationship"{tuple_delimiter}rule_4.1.9_01{tuple_delimiter}4.1.9{tuple_delimiter}约束规则 rule_4.1.9_01 来源于条款 4.1.9 的表4.1.9{tuple_delimiter}8)
+{record_delimiter}
+("relationship"{tuple_delimiter}rule_4.1.9_02{tuple_delimiter}4.1.9{tuple_delimiter}约束规则 rule_4.1.9_02 来源于条款 4.1.9 的表4.1.9{tuple_delimiter}8)
+{record_delimiter}
+("relationship"{tuple_delimiter}rule_4.1.9_03{tuple_delimiter}4.1.9{tuple_delimiter}约束规则 rule_4.1.9_03 来源于条款 4.1.9 的表4.1.9{tuple_delimiter}8)
+{record_delimiter}
+("relationship"{tuple_delimiter}rule_4.1.9_04{tuple_delimiter}4.1.9{tuple_delimiter}约束规则 rule_4.1.9_04 来源于条款 4.1.9 的表4.1.9{tuple_delimiter}8)
+{completion_delimiter}
+
+######################
+-Real Data-
+######################
+Entity_types: {entity_types}
+Text: {input_text}
+######################
+Output:
+

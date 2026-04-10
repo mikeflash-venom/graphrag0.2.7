@@ -1,0 +1,155 @@
+### This config file contains required core defaults that must be set, along with a handful of common optional settings.
+### For a full list of available settings, see https://microsoft.github.io/graphrag/config/yaml/
+
+### LLM settings ###
+## 硅基流动 SiliconFlow API，模型 Qwen/Qwen3-32B，Embedding Qwen/Qwen3-Embedding-4B
+## API Key 可写在下方或放在 .env 的 GRAPHRAG_API_KEY 中
+
+models:
+  default_chat_model:
+    type: chat
+    model_provider: openai
+    auth_type: api_key
+    api_key: sk-ibqcqijpjrfccfksgbfwxnglhzortsmuoknlnrurvpzzupqv  # 硅基流动 API Key（建议移至 .env）
+    api_base: https://api.siliconflow.cn/v1
+    model: Qwen/Qwen3-32B
+    model_supports_json: true
+    concurrent_requests: 25
+    async_mode: threaded
+    retry_strategy: exponential_backoff
+    max_retries: 10
+    tokens_per_minute: null
+    requests_per_minute: null
+  default_embedding_model:
+    type: embedding
+    model_provider: openai
+    auth_type: api_key
+    api_key: sk-ibqcqijpjrfccfksgbfwxnglhzortsmuoknlnrurvpzzupqv
+    api_base: https://api.siliconflow.cn/v1
+    model: Qwen/Qwen3-Embedding-4B
+    concurrent_requests: 25
+    async_mode: threaded
+    retry_strategy: exponential_backoff
+    max_retries: 10
+    tokens_per_minute: null
+    requests_per_minute: null
+
+### Input settings ###
+## 使用 input 目录下所有 JSON 文件（规范正文 _md.json + 条文提取 _extracted_flat.json）
+## JSON 需包含 id、text、可选 title；text_column 默认为 "text"
+
+input:
+  storage:
+    type: file
+    base_dir: "input"
+  file_type: json
+  file_pattern: ".*(_md|_extracted_flat)\\.json$"   # 仅加载含 text 的 JSON：正文 + 条文扁平
+  text_column: "text"
+  title_column: "title"
+
+chunks:
+  size: 1200
+  overlap: 100
+  group_by_columns: [id]
+
+### Output/storage settings ###
+## If blob storage is specified in the following four sections,
+## connection_string and container_name must be provided
+
+output:
+  type: file # [file, blob, cosmosdb]
+  base_dir: "output"
+    
+cache:
+  type: file # [file, blob, cosmosdb]
+  base_dir: "cache"
+
+reporting:
+  type: file # [file, blob]
+  base_dir: "logs"
+
+vector_store:
+  default_vector_store:
+    type: lancedb
+    db_uri: output\lancedb
+    container_name: default
+
+### Workflow settings ###
+
+embed_text:
+  model_id: default_embedding_model
+  vector_store_id: default_vector_store
+
+extract_graph:
+  model_id: default_chat_model
+  prompt: "prompts/extract_graph.txt"
+  entity_types: [organization,person,geo,event]
+  max_gleanings: 1
+
+summarize_descriptions:
+  model_id: default_chat_model
+  prompt: "prompts/summarize_descriptions.txt"
+  max_length: 500
+
+extract_graph_nlp:
+  text_analyzer:
+    extractor_type: regex_english # [regex_english, syntactic_parser, cfg]
+  async_mode: threaded # or asyncio
+
+cluster_graph:
+  max_cluster_size: 10
+
+extract_claims:
+  enabled: false
+  model_id: default_chat_model
+  prompt: "prompts/extract_claims.txt"
+  description: "Any claims or facts that could be relevant to information discovery."
+  max_gleanings: 1
+
+community_reports:
+  model_id: default_chat_model
+  graph_prompt: "prompts/community_report_graph.txt"
+  text_prompt: "prompts/community_report_text.txt"
+  max_length: 2000
+  max_input_length: 8000
+
+embed_graph:
+  enabled: false # if true, will generate node2vec embeddings for nodes
+
+umap:
+  enabled: false # if true, will generate UMAP embeddings for nodes (embed_graph must also be enabled)
+
+snapshots:
+  graphml: false
+  embeddings: false
+
+### Query settings ###
+## The prompt locations are required here, but each search method has a number of optional knobs that can be tuned.
+## See the config docs: https://microsoft.github.io/graphrag/config/yaml/#query
+## 提高 top_k 与 max_context_tokens，减少条文数值被漏检（如 2.5.7 净间距 1.5m）
+## local/global prompts 中已加入「数值对应条文」说明：问某一具体条文或对象时，仅引用该条文对应数值，勿用其他条文数值替代（如 2.5.7=1.50m，勿用 2.5.5 的 1.00m）
+
+local_search:
+  chat_model_id: default_chat_model
+  embedding_model_id: default_embedding_model
+  prompt: "prompts/local_search_system_prompt.txt"
+  top_k_entities: 20
+  top_k_relationships: 20
+  max_context_tokens: 16000
+
+global_search:
+  chat_model_id: default_chat_model
+  map_prompt: "prompts/global_search_map_system_prompt.txt"
+  reduce_prompt: "prompts/global_search_reduce_system_prompt.txt"
+  knowledge_prompt: "prompts/global_search_knowledge_system_prompt.txt"
+
+drift_search:
+  chat_model_id: default_chat_model
+  embedding_model_id: default_embedding_model
+  prompt: "prompts/drift_search_system_prompt.txt"
+  reduce_prompt: "prompts/drift_search_reduce_prompt.txt"
+
+basic_search:
+  chat_model_id: default_chat_model
+  embedding_model_id: default_embedding_model
+  prompt: "prompts/basic_search_system_prompt.txt"

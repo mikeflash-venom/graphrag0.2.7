@@ -1,0 +1,1870 @@
+{
+  "4.5.4": [],
+  "3.3.3": [],
+  "4.1.2": [],
+  "5.3.4": [],
+  "3.3.2": [],
+  "4.5.5": [],
+  "4.5.2": [],
+  "4.1.1": [],
+  "5.4.1": [],
+  "2.3.1": [],
+  "4.2.2": [],
+  "4.6.2": [],
+  "2.2.2": [],
+  "4.2.1": [],
+  "2.4.1": [],
+  "4.6.3": [],
+  "4.7.1": [],
+  "4.2.4": [
+    {
+      "object": "城市广场",
+      "attribute": "场地面积",
+      "constraint": {
+        "operator": ">=",
+        "value": 5000,
+        "unit": "平方米",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "城市广场",
+      "attribute": "场地面积",
+      "constraint": {
+        "operator": "<=",
+        "value": 10000,
+        "unit": "平方米",
+        "strictness": "宜"
+      }
+    }
+  ],
+  "5.4.3": [
+    {
+      "object": "大型街旁空间",
+      "attribute": "面积",
+      "constraint": {
+        "operator": ">=",
+        "value": 3000,
+        "unit": "平方米",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "中型街旁空间",
+      "attribute": "面积",
+      "constraint": {
+        "operator": "<",
+        "value": 3000,
+        "unit": "平方米",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "小型街旁空间",
+      "attribute": "面积",
+      "constraint": {
+        "operator": "<",
+        "value": 100,
+        "unit": "平方米",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "日常生活型街旁空间",
+      "attribute": "功能配置",
+      "constraint": {
+        "operator": "包含",
+        "value": "健身设施、儿童活动场地、小微休闲园与娱乐角",
+        "unit": "",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "商业休闲型街旁空间",
+      "attribute": "功能配置",
+      "constraint": {
+        "operator": "包含",
+        "value": "花池座椅、街头外摆",
+        "unit": "",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "文教互动型街旁空间",
+      "attribute": "功能配置",
+      "constraint": {
+        "operator": "包含",
+        "value": "科普标识、文化展墙、互动景墙、趣味坐阶与可移动展架",
+        "unit": "",
+        "strictness": "宜"
+      }
+    }
+  ],
+  "4.7.2": [],
+  "5.3.5": [],
+  "5.4.4": [
+    {
+      "object": "桥下空间",
+      "attribute": "人行和车行安全",
+      "constraint": {
+        "operator": "",
+        "value": "",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "桥下空间",
+      "attribute": "进入方式",
+      "constraint": {
+        "operator": "",
+        "value": "",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "桥下空间",
+      "attribute": "机动车流量",
+      "constraint": {
+        "operator": ">",
+        "value": 1200,
+        "unit": "辆/小时",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "桥下空间",
+      "attribute": "限速",
+      "constraint": {
+        "operator": ">",
+        "value": 40,
+        "unit": "km/h",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "桥下空间",
+      "attribute": "夜间照明",
+      "constraint": {
+        "operator": "",
+        "value": "",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "桥下空间",
+      "attribute": "设施和植物高度",
+      "constraint": {
+        "operator": "",
+        "value": "",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "桥下空间",
+      "attribute": "净高",
+      "constraint": {
+        "operator": ">=",
+        "value": 2.2,
+        "unit": "米",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "桥下空间",
+      "attribute": "宽度",
+      "constraint": {
+        "operator": ">=",
+        "value": 3,
+        "unit": "米",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "桥下空间",
+      "attribute": "面积",
+      "constraint": {
+        "operator": ">",
+        "value": 500,
+        "unit": "平米",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.4.2": [
+    {
+      "object": "地段城市设计成果",
+      "attribute": "文本",
+      "constraint": {
+        "operator": "包含",
+        "value": "地段特色定位、空间布局、建筑群体、开放空间、绿化景观、交通空间的控制与引导内容",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "地段城市设计成果",
+      "attribute": "图纸",
+      "constraint": {
+        "operator": "包含",
+        "value": "城市设计总平面图、开放空间导控图、交通组织导控图、建筑界面导控图、街区城市设计图则、区域位置图、地下空间导控图、环境景观设施导控图、效果图",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "地段城市设计成果",
+      "attribute": "附件",
+      "constraint": {
+        "operator": "包含",
+        "value": "重要节点汇报材料、专题研究报告、三维模型",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.4.2": [
+    {
+      "object": "儿童活动场地",
+      "attribute": "设施面积",
+      "constraint": {
+        "operator": ">=",
+        "value": 100,
+        "unit": "m2/处",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "儿童活动场地",
+      "attribute": "设施面积",
+      "constraint": {
+        "operator": "<=",
+        "value": 300,
+        "unit": "m2/处",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "儿童活动场地",
+      "attribute": "服务半径",
+      "constraint": {
+        "operator": "<=",
+        "value": 300,
+        "unit": "m",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "青少年活动场地",
+      "attribute": "设施面积",
+      "constraint": {
+        "operator": ">",
+        "value": 200,
+        "unit": "m2/处",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "青少年活动场地",
+      "attribute": "服务半径",
+      "constraint": {
+        "operator": "<=",
+        "value": 1000,
+        "unit": "m",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "老年人活动场地",
+      "attribute": "设施面积",
+      "constraint": {
+        "operator": ">",
+        "value": 200,
+        "unit": "m2/处",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "老年人活动场地",
+      "attribute": "服务半径",
+      "constraint": {
+        "operator": "<=",
+        "value": 500,
+        "unit": "m",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "街区绿地",
+      "attribute": "绿地率",
+      "constraint": {
+        "operator": ">=",
+        "value": 20,
+        "unit": "%",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "片区绿地",
+      "attribute": "整体绿地率",
+      "constraint": {
+        "operator": ">=",
+        "value": 20,
+        "unit": "%",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.4.6": [
+    {
+      "object": "低效闲置用地",
+      "attribute": "临街界面围墙",
+      "constraint": {
+        "operator": "不设",
+        "value": null,
+        "unit": null,
+        "strictness": "原则上"
+      }
+    },
+    {
+      "object": "低效闲置用地",
+      "attribute": "空间隔离方式",
+      "constraint": {
+        "operator": "=",
+        "value": "景观绿篱",
+        "unit": null,
+        "strictness": "如需要"
+      }
+    },
+    {
+      "object": "低效闲置用地",
+      "attribute": "土地裸露处理",
+      "constraint": {
+        "operator": "=",
+        "value": "播种生长快、观赏性强的花卉和常绿草坪",
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "低效闲置用地",
+      "attribute": "改造后功能",
+      "constraint": {
+        "operator": "包括",
+        "value": "小游园、微绿地、小型运动场地、文化活动场地、社区菜地、临时停车场",
+        "unit": null,
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "低效闲置用地",
+      "attribute": "不宜改造为的功能",
+      "constraint": {
+        "operator": "不包括",
+        "value": "建筑垃圾堆放点、各类永久性构筑设施",
+        "unit": null,
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.6.1": [
+    {
+      "object": "城市门户地区",
+      "attribute": "15分钟便民生活圈",
+      "constraint": {
+        "operator": "打造",
+        "value": null,
+        "unit": null,
+        "strictness": null
+      }
+    },
+    {
+      "object": "城市门户地区",
+      "attribute": "设施短板补齐",
+      "constraint": {
+        "operator": "在适宜步行的范围内优先配备",
+        "value": "养老、托幼、便民服务、医疗健康、体育健身、文化休闲等基本服务",
+        "unit": null,
+        "strictness": null
+      }
+    },
+    {
+      "object": "城市门户地区",
+      "attribute": "服务品质提升",
+      "constraint": {
+        "operator": "整合优势资源，补充完善并提档升级",
+        "value": "社区养老、社区食堂、家政服务等业态",
+        "unit": null,
+        "strictness": null
+      }
+    },
+    {
+      "object": "公共服务设施",
+      "attribute": "可达性",
+      "constraint": [
+        {
+          "operator": "<=",
+          "value": 5,
+          "unit": "分钟",
+          "strictness": null
+        },
+        {
+          "operator": "<=",
+          "value": 10,
+          "unit": "分钟",
+          "strictness": null
+        },
+        {
+          "operator": "<=",
+          "value": 15,
+          "unit": "分钟",
+          "strictness": null
+        }
+      ]
+    },
+    {
+      "object": "社区资产",
+      "attribute": "梳理盘活",
+      "constraint": {
+        "operator": "系统梳理并通过创新转化",
+        "value": "人力、生态、物质、文化和社会等资源",
+        "unit": null,
+        "strictness": null
+      }
+    },
+    {
+      "object": "社区更新",
+      "attribute": "居民需求精准诊断",
+      "constraint": {
+        "operator": "通过调研访谈、居民议事会和社区工作坊等方式",
+        "value": "构建畅通的沟通渠道，系统识别居民核心诉求",
+        "unit": null,
+        "strictness": null
+      }
+    },
+    {
+      "object": "社区生活",
+      "attribute": "设施均衡布局与全覆盖",
+      "constraint": {
+        "operator": "运用数字技术，精准配置",
+        "value": "基础便民设施的均衡布点与服务半径全覆盖",
+        "unit": null,
+        "strictness": null
+      }
+    }
+  ],
+  "3.1.3": [],
+  "5.4.7": [
+    {
+      "object": "地下过街通道",
+      "attribute": "通道净宽",
+      "constraint": {
+        "operator": ">=",
+        "value": 3.75,
+        "unit": "米",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "地下过街通道",
+      "attribute": "通行净高",
+      "constraint": {
+        "operator": ">=",
+        "value": 3,
+        "unit": "米",
+        "strictness": "宜"
+      }
+    }
+  ],
+  "5.4.5": [
+    {
+      "object": "铁路两侧空间",
+      "attribute": "安全保障",
+      "constraint": {
+        "operator": "",
+        "value": "",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "铁路两侧空间",
+      "attribute": "景观一体",
+      "constraint": {
+        "operator": "",
+        "value": "",
+        "unit": "",
+        "strictness": ""
+      }
+    },
+    {
+      "object": "铁路两侧空间",
+      "attribute": "功能融合",
+      "constraint": {
+        "operator": "",
+        "value": "",
+        "unit": "",
+        "strictness": ""
+      }
+    },
+    {
+      "object": "邻避设施周边空间",
+      "attribute": "建筑物和隔离物美化",
+      "constraint": {
+        "operator": "",
+        "value": "",
+        "unit": "",
+        "strictness": ""
+      }
+    },
+    {
+      "object": "邻避设施周边空间",
+      "attribute": "建筑形式与处理工艺升级",
+      "constraint": {
+        "operator": "",
+        "value": "",
+        "unit": "",
+        "strictness": ""
+      }
+    },
+    {
+      "object": "人行天桥空间",
+      "attribute": "整体造型艺术化",
+      "constraint": {
+        "operator": "",
+        "value": "",
+        "unit": "",
+        "strictness": ""
+      }
+    },
+    {
+      "object": "人行天桥空间",
+      "attribute": "桥面空间景观化",
+      "constraint": {
+        "operator": "",
+        "value": "",
+        "unit": "",
+        "strictness": ""
+      }
+    },
+    {
+      "object": "人行天桥空间",
+      "attribute": "落地空间复合化",
+      "constraint": {
+        "operator": "",
+        "value": "",
+        "unit": "",
+        "strictness": ""
+      }
+    }
+  ],
+  "5.5.1": [],
+  "4.2.3": [
+    {
+      "object": "标志性建筑群落",
+      "attribute": "序列感",
+      "constraint": {
+        "operator": "具有",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "开敞空间",
+      "attribute": "尺度",
+      "constraint": {
+        "operator": "匹配",
+        "value": "相应",
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "公共建筑",
+      "attribute": "体量",
+      "constraint": {
+        "operator": "大",
+        "value": null,
+        "unit": null,
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "公共建筑",
+      "attribute": "特色化",
+      "constraint": {
+        "operator": "是",
+        "value": null,
+        "unit": null,
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "建筑群落",
+      "attribute": "体量高度",
+      "constraint": {
+        "operator": "变化",
+        "value": "富有",
+        "unit": null,
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "建筑群落",
+      "attribute": "布局",
+      "constraint": {
+        "operator": "避免",
+        "value": "过于杂乱和无序",
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑群落",
+      "attribute": "同一高度",
+      "constraint": {
+        "operator": "避免",
+        "value": "大面积",
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "地标性建筑",
+      "attribute": "个性特征",
+      "constraint": {
+        "operator": "强化",
+        "value": null,
+        "unit": null,
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "一般建筑",
+      "attribute": "风格",
+      "constraint": {
+        "operator": "具有",
+        "value": "相似性和统一性",
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "中心区建筑",
+      "attribute": "风格",
+      "constraint": {
+        "operator": "体现",
+        "value": "现代风貌",
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "特色建筑景观",
+      "attribute": "特色塑造",
+      "constraint": {
+        "operator": "鼓励",
+        "value": "体现地域自然资源、气候特征、人文历史等因素",
+        "unit": null,
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.1.2": [],
+  "4.3.3": [],
+  "5.1.1": [],
+  "3.1.1": [],
+  "5.5.2": [
+    {
+      "object": "服务综合体",
+      "attribute": "配置要求",
+      "constraint": {
+        "operator": "至少选",
+        "value": 2,
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "嵌入式服务设施",
+      "attribute": "配置要求",
+      "constraint": {
+        "operator": "选",
+        "value": "N",
+        "unit": "",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.1.2": [],
+  "4.2.5": [
+    {
+      "object": "城市中心区道路网",
+      "attribute": "密度",
+      "constraint": {
+        "operator": ">",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "慢行系统",
+      "attribute": "连续性、安全性、舒适性",
+      "constraint": {
+        "operator": "=",
+        "value": "高",
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "中心区停车供给",
+      "attribute": "容量",
+      "constraint": {
+        "operator": ">",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "地下空间",
+      "attribute": "土地综合利用效率",
+      "constraint": {
+        "operator": ">",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "地下空间",
+      "attribute": "功能地下化",
+      "constraint": {
+        "operator": "=",
+        "value": "市政基础设施、民防工程、应急防灾设施等",
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "地下空间",
+      "attribute": "公共活动功能地下化",
+      "constraint": {
+        "operator": "=",
+        "value": "商业、餐饮、休闲、文化等",
+        "unit": null,
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "地下空间",
+      "attribute": "空间意象特征",
+      "constraint": {
+        "operator": "=",
+        "value": "差异化",
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "地下空间",
+      "attribute": "设计品质",
+      "constraint": {
+        "operator": "=",
+        "value": "高",
+        "unit": null,
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.3.4": [],
+  "4.7.3": [
+    {
+      "object": "游客服务中心等建筑",
+      "attribute": "风貌与景区主题协调",
+      "constraint": {
+        "operator": "=",
+        "value": "是",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "游客服务中心等建筑外观",
+      "attribute": "与自然环境相融合",
+      "constraint": {
+        "operator": "=",
+        "value": "是",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "游客服务中心等建筑造型",
+      "attribute": "消隐体量、地景化设计",
+      "constraint": {
+        "operator": "=",
+        "value": "是",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "游客服务中心等建筑材料",
+      "attribute": "使用本地石材、木材、生土等",
+      "constraint": {
+        "operator": "=",
+        "value": "是",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "游客服务中心等建筑色彩",
+      "attribute": "提取自然色系，控制人工色饱和度",
+      "constraint": {
+        "operator": "=",
+        "value": "是",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "游客服务中心等建筑设计和空间布局",
+      "attribute": "规避不利气候条件，展现气候特征",
+      "constraint": {
+        "operator": "=",
+        "value": "是",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "景观意象",
+      "attribute": "因地制宜塑造",
+      "constraint": {
+        "operator": "=",
+        "value": "是",
+        "unit": "",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.7.4": [
+    {
+      "object": "风景旅游区集中建设区的建筑",
+      "attribute": "与周边整体风貌的协同",
+      "constraint": {
+        "operator": "=",
+        "value": "一致",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "风景旅游区集中建设区的建筑",
+      "attribute": "地域文化特色的展现",
+      "constraint": {
+        "operator": "=",
+        "value": "具有地域特色的建筑语汇、色彩体系及可视化要素",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "风景旅游区集中建设区的建筑",
+      "attribute": "文化地标的强化",
+      "constraint": {
+        "operator": "=",
+        "value": "建筑本身成为文化符号的实体化表达",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "风景旅游区集中建设区的建筑",
+      "attribute": "在地文化体验的强调",
+      "constraint": {
+        "operator": "=",
+        "value": "沉浸式文化场所",
+        "unit": "",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.1.4": [],
+  "2.2.1": [
+    {
+      "object": "城市中心体系",
+      "attribute": "人口规模",
+      "constraint": {
+        "operator": ">=",
+        "value": 100,
+        "unit": "万人",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "城市中心体系",
+      "attribute": "人口规模",
+      "constraint": {
+        "operator": ">=",
+        "value": 50,
+        "unit": "万人",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "城市中心体系",
+      "attribute": "人口规模",
+      "constraint": {
+        "operator": "<",
+        "value": 50,
+        "unit": "万人",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.2.2": [],
+  "3.2.2": [],
+  "3.2.1": [],
+  "4.4.1": [],
+  "3.2.3": [],
+  "2.3.2": [
+    {
+      "object": "地标",
+      "attribute": "位置、高度、体量、形式",
+      "constraint": {
+        "operator": "指定",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "景观风貌节点",
+      "attribute": "作用、位置、影响范围",
+      "constraint": {
+        "operator": "明确",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "轴线骨架",
+      "attribute": "位置、影响范围",
+      "constraint": {
+        "operator": "明确",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "视线通廊",
+      "attribute": "高度、风貌、色彩",
+      "constraint": {
+        "operator": "控制",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑风貌",
+      "attribute": "高度、体量、色彩、风格",
+      "constraint": {
+        "operator": "根据",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "水绿廊道",
+      "attribute": "植被类型、滨水空间形态、慢行系统布局、两侧建筑界面",
+      "constraint": {
+        "operator": "控制",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "开敞空间",
+      "attribute": "位置、范围、设计要求",
+      "constraint": {
+        "operator": "明确",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "重要街道",
+      "attribute": "环境设计、用地功能、开发强度、建筑形式、后退距离、街廓比、面廓比、界面密度、退道路红线",
+      "constraint": {
+        "operator": "确定",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.3.1": [],
+  "3.2.4": [],
+  "4.4.3": [],
+  "3.3.1": [],
+  "5.3.3": [],
+  "4.3.5": [
+    {
+      "object": "历史文化风貌区业态规划",
+      "attribute": "业态特征",
+      "constraint": {
+        "operator": "=",
+        "value": "低强度、公益性、文化性",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "历史文化风貌区业态功能时空配置",
+      "attribute": "运营模式",
+      "constraint": {
+        "operator": "=",
+        "value": "低强度",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "历史文化风貌区业态功能时空配置",
+      "attribute": "噪音、灯光污染",
+      "constraint": {
+        "operator": "=",
+        "value": "避免",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "历史文化风貌区业态功能时空配置",
+      "attribute": "大规模促销、演艺活动",
+      "constraint": {
+        "operator": "=",
+        "value": "严格管控",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "喀什古城鼓励的业态类型",
+      "attribute": "业态内容",
+      "constraint": {
+        "operator": "=",
+        "value": "商、学、研、养、闲特色旅游新业态; 文艺活动、旅游演艺、民俗和旅游节事; 传统特色产业和现代文化创意产业; 民间工艺品研发、收藏、展示、交易; 主题酒店、民俗客栈、特色餐饮",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.3.2": [
+    {
+      "object": "不可移动文物",
+      "attribute": "修缮原则",
+      "constraint": {
+        "operator": "=",
+        "value": "保护优先、最小干预",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "不可移动文物",
+      "attribute": "修缮活动",
+      "constraint": {
+        "operator": "=",
+        "value": "仅开展必要修缮",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "不可移动文物",
+      "attribute": "改变历史形制与风貌",
+      "constraint": {
+        "operator": "=",
+        "value": "严禁",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "历史建筑和传统风貌建筑",
+      "attribute": "修缮改善",
+      "constraint": {
+        "operator": "=",
+        "value": "以修缮、改善为主要手段",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "历史建筑和传统风貌建筑",
+      "attribute": "保留历史特征",
+      "constraint": {
+        "operator": "=",
+        "value": "保留历史特征的同时优化使用功能",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "其他建（构）筑物",
+      "attribute": "风貌协调",
+      "constraint": {
+        "operator": "=",
+        "value": "保留、修缮或改善",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "其他建（构）筑物",
+      "attribute": "风貌不协调",
+      "constraint": {
+        "operator": "=",
+        "value": "实施整治（拆除重建或拆除不建）",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "新建、改建、扩建建筑",
+      "attribute": "体量控制",
+      "constraint": {
+        "operator": "=",
+        "value": "严格控制",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "毗邻历史建筑的新建建筑",
+      "attribute": "体量变化",
+      "constraint": {
+        "operator": "=",
+        "value": "体量宜以组合方式呈现，建筑高度、体量应逐步降低变小",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "新建、改建、扩建建筑",
+      "attribute": "外立面色彩",
+      "constraint": {
+        "operator": "=",
+        "value": "以传统色系为主，不得采用大面积鲜艳突兀的色彩",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "南疆与东疆新建、改建、扩建建筑",
+      "attribute": "主体基调色彩",
+      "constraint": {
+        "operator": "=",
+        "value": "生土色为主体基调（南疆局部可采用白色基调）",
+        "unit": "",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "北疆新建、改建、扩建建筑",
+      "attribute": "主体基调色彩",
+      "constraint": {
+        "operator": "=",
+        "value": "蓝、绿色系为主基调",
+        "unit": "",
+        "strictness": "宜"
+      }
+    }
+  ],
+  "5.2.3": [
+    {
+      "object": "沿街建筑界面",
+      "attribute": "设计",
+      "constraint": {
+        "operator": "=",
+        "value": "开放、通透",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "街道建筑立面",
+      "attribute": "精细化设计范围",
+      "constraint": {
+        "operator": "介于",
+        "value": [
+          6,
+          9
+        ],
+        "unit": "米",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "商业界面贴线率",
+      "attribute": "范围",
+      "constraint": {
+        "operator": "介于",
+        "value": [
+          80,
+          90
+        ],
+        "unit": "%",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "商务办公界面贴线率",
+      "attribute": "范围",
+      "constraint": {
+        "operator": "介于",
+        "value": [
+          70,
+          80
+        ],
+        "unit": "%",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "街道绿化连续度",
+      "attribute": "最小值",
+      "constraint": {
+        "operator": ">=",
+        "value": 90,
+        "unit": "%",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.4.2": [
+    {
+      "object": "主街",
+      "attribute": "长度",
+      "constraint": {
+        "operator": "介于",
+        "value": [
+          300,
+          500
+        ],
+        "unit": "m",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "总游线",
+      "attribute": "长度",
+      "constraint": {
+        "operator": "介于",
+        "value": [
+          500,
+          800
+        ],
+        "unit": "m",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "核心游览街道",
+      "attribute": "高宽比",
+      "constraint": {
+        "operator": "介于",
+        "value": [
+          1,
+          1.5
+        ],
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "次要街道",
+      "attribute": "高宽比",
+      "constraint": {
+        "operator": "介于",
+        "value": [
+          1.5,
+          2
+        ],
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "步行驻足点",
+      "attribute": "间隔",
+      "constraint": {
+        "operator": "介于",
+        "value": [
+          50,
+          100
+        ],
+        "unit": "m",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.3.1": [
+    {
+      "object": "历史文化风貌区",
+      "attribute": "整体空间格局",
+      "constraint": {
+        "operator": "保护",
+        "value": null,
+        "unit": null,
+        "strictness": null
+      }
+    },
+    {
+      "object": "传统街巷",
+      "attribute": "宽度、高宽比、街巷走向、转弯和收放关系",
+      "constraint": {
+        "operator": "保护",
+        "value": null,
+        "unit": null,
+        "strictness": null
+      }
+    },
+    {
+      "object": "南疆传统街巷",
+      "attribute": "布局",
+      "constraint": {
+        "operator": "呈现",
+        "value": "低层高密度格局，均质平行布局或自由布局",
+        "unit": null,
+        "strictness": null
+      }
+    },
+    {
+      "object": "南疆传统街巷",
+      "attribute": "主街巷走向",
+      "constraint": {
+        "operator": "以",
+        "value": "南北走向",
+        "unit": null,
+        "strictness": null
+      }
+    },
+    {
+      "object": "北疆传统街巷",
+      "attribute": "布局",
+      "constraint": {
+        "operator": "呈现",
+        "value": "规则的网格状布局",
+        "unit": null,
+        "strictness": null
+      }
+    },
+    {
+      "object": "历史文化风貌区",
+      "attribute": "原真性和完整性",
+      "constraint": {
+        "operator": "保护",
+        "value": null,
+        "unit": null,
+        "strictness": null
+      }
+    },
+    {
+      "object": "喀什高台民居",
+      "attribute": "边坡景观展示面",
+      "constraint": {
+        "operator": "保护",
+        "value": "土崖原貌",
+        "unit": null,
+        "strictness": null
+      }
+    },
+    {
+      "object": "喀什高台民居",
+      "attribute": "组团式空间格局",
+      "constraint": {
+        "operator": "保护",
+        "value": null,
+        "unit": null,
+        "strictness": null
+      }
+    },
+    {
+      "object": "喀什高台民居历史街巷",
+      "attribute": "空间尺度",
+      "constraint": {
+        "operator": "严格保护",
+        "value": "不得拓宽",
+        "unit": null,
+        "strictness": null
+      }
+    },
+    {
+      "object": "喀什高台民居主要街巷",
+      "attribute": "走向、宽度",
+      "constraint": {
+        "operator": "保护",
+        "value": "5条",
+        "unit": null,
+        "strictness": null
+      }
+    },
+    {
+      "object": "喀什高台民居次要街巷",
+      "attribute": "走向",
+      "constraint": {
+        "operator": "保护",
+        "value": "11条",
+        "unit": null,
+        "strictness": null
+      }
+    }
+  ],
+  "5.2.1": [
+    {
+      "object": "城市建成区",
+      "attribute": "平均路网密度",
+      "constraint": {
+        "operator": ">=",
+        "value": 8,
+        "unit": "公里/平方公里",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "城市核心区",
+      "attribute": "平均路网密度",
+      "constraint": {
+        "operator": ">=",
+        "value": 10,
+        "unit": "公里/平方公里",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "基本居住街区",
+      "attribute": "边长",
+      "constraint": {
+        "operator": "=",
+        "value": 150,
+        "unit": "米",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "基本居住街区",
+      "attribute": "面积",
+      "constraint": {
+        "operator": "=",
+        "value": 2,
+        "unit": "公顷",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "较大居住街区",
+      "attribute": "边长",
+      "constraint": {
+        "operator": "<=",
+        "value": 200,
+        "unit": "米",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "较大居住街区",
+      "attribute": "面积",
+      "constraint": {
+        "operator": "范围",
+        "value": [
+          0.5,
+          1
+        ],
+        "unit": "公顷",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "商业街区",
+      "attribute": "边长",
+      "constraint": {
+        "operator": "范围",
+        "value": [
+          100,
+          150
+        ],
+        "unit": "米",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "商业街区",
+      "attribute": "面积",
+      "constraint": {
+        "operator": "范围",
+        "value": [
+          1,
+          2
+        ],
+        "unit": "公顷",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "研发类街区",
+      "attribute": "边长",
+      "constraint": {
+        "operator": "范围",
+        "value": [
+          100,
+          150
+        ],
+        "unit": "米",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "研发类街区",
+      "attribute": "面积",
+      "constraint": {
+        "operator": "范围",
+        "value": [
+          1,
+          2
+        ],
+        "unit": "公顷",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "生产类街区",
+      "attribute": "边长",
+      "constraint": {
+        "operator": "范围",
+        "value": [
+          150,
+          300
+        ],
+        "unit": "米",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "生产类街区",
+      "attribute": "面积",
+      "constraint": {
+        "operator": "范围",
+        "value": [
+          4,
+          5
+        ],
+        "unit": "公顷",
+        "strictness": "宜"
+      }
+    }
+  ],
+  "5.3.2": [
+    {
+      "object": "道路等级高于次干路的现状沿河道路",
+      "attribute": "断面改造方式",
+      "constraint": {
+        "operator": "包括",
+        "value": "缩减车行道、拓宽慢行道",
+        "unit": "",
+        "strictness": "条件允许时"
+      }
+    },
+    {
+      "object": "腹地空间封闭的滨水地区",
+      "attribute": "滨水界面开放方式",
+      "constraint": {
+        "operator": "优先",
+        "value": "沟通协商打开",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "腹地空间不足或难以协商开放的滨水地区",
+      "attribute": "慢行空间创造方式",
+      "constraint": {
+        "operator": "可采用",
+        "value": "架设栈道",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "慢行道路",
+      "attribute": "过桥贯通方式",
+      "constraint": {
+        "operator": "包括",
+        "value": "单独设置慢行道、下穿或横跨增设慢行桥梁",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "滨水空间",
+      "attribute": "功能植入类型",
+      "constraint": {
+        "operator": "包括",
+        "value": "商业、文化、公共服务",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "滨水空间",
+      "attribute": "全龄友好设施",
+      "constraint": {
+        "operator": "包括",
+        "value": "儿童游乐场地、老人休憩座椅、无障碍设施、安全扶手、急救点、照明、遮阳避雨设施、饮水点",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "滨水小微空间",
+      "attribute": "更新改造方式",
+      "constraint": {
+        "operator": "包括",
+        "value": "开阔的广场、亲水平台",
+        "unit": "",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.3.6": [
+    {
+      "object": "工业遗产",
+      "attribute": "保护等级",
+      "constraint": {
+        "operator": "分为",
+        "value": [
+          "一级/重点保护",
+          "二级/重要保护",
+          "三级/一般保护"
+        ],
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "一级/重点保护工业遗产",
+      "attribute": "保护要求",
+      "constraint": {
+        "operator": "=",
+        "value": "严格保护，最小干预。不得改变原有格局、结构、材料和风貌，核心物项严禁拆除或损毁，以原状保护、研究与展示为主。",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "二级/重要保护工业遗产",
+      "attribute": "保护要求",
+      "constraint": {
+        "operator": "=",
+        "value": "保护为主，有限利用。保持主体结构和风貌，允许在不影响核心价值的前提下进行适应性改造，鼓励文化展示与公益利用。",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "三级/一般保护工业遗产",
+      "attribute": "保护要求",
+      "constraint": {
+        "operator": "=",
+        "value": "保护与利用平衡。在保留关键特征的前提下，允许功能置换和适度改造，支持创造性转化与合理利用。",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "工业遗产活化利用",
+      "attribute": "主要利用方向",
+      "constraint": {
+        "operator": "包括",
+        "value": [
+          "工业博物馆",
+          "工业旅游",
+          "文创产业集聚区",
+          "工业教育基地"
+        ],
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "能源矿产类遗产",
+      "attribute": "活化方向",
+      "constraint": {
+        "operator": "=",
+        "value": "国家文化公园建设、沉浸式研学基地、极限运动与艺术场地",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "轻纺食品类遗产",
+      "attribute": "活化方向",
+      "constraint": {
+        "operator": "=",
+        "value": "非遗工坊+体验式零售、特色主题街区、农业工业化展示",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "交通水利类遗产",
+      "attribute": "活化方向",
+      "constraint": {
+        "operator": "=",
+        "value": "线性遗产廊道、基础设施艺术、边疆交通博物馆",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "机械制造与军工类遗产",
+      "attribute": "活化方向",
+      "constraint": {
+        "operator": "=",
+        "value": "创意产业园、国防教育主题基地、机械主题乐园",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "屯垦戍边类遗产",
+      "attribute": "活化方向",
+      "constraint": {
+        "operator": "=",
+        "value": "兵团记忆活态社区、智慧农业展示中心、粮仓艺术聚落",
+        "unit": "",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.5.1": [
+    {
+      "object": "关键门户节点的设计",
+      "attribute": "文化符号引用",
+      "constraint": {
+        "operator": ">",
+        "value": "表层",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "门户标志形象",
+      "attribute": "地域特色与时代精神",
+      "constraint": {
+        "operator": "=",
+        "value": "兼具",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "门户形象设计",
+      "attribute": "追求形式",
+      "constraint": {
+        "operator": "!=",
+        "value": "怪异",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "城市门户地区布局",
+      "attribute": "布局方式",
+      "constraint": {
+        "operator": "=",
+        "value": "中轴对称或有一定方向性",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "机场起降区域",
+      "attribute": "第五立面管控",
+      "constraint": {
+        "operator": "=",
+        "value": "严格",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "机场起降区域中高空",
+      "attribute": "大地景观",
+      "constraint": {
+        "operator": "=",
+        "value": "标志性",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "机场起降区域低空",
+      "attribute": "建筑贴线率",
+      "constraint": {
+        "operator": "=",
+        "value": "提升",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "高铁廊道及场站区域",
+      "attribute": "环境整治",
+      "constraint": {
+        "operator": "=",
+        "value": "加强",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "场站核心区",
+      "attribute": "屋顶轮廓线",
+      "constraint": {
+        "operator": "=",
+        "value": "有韵律和标志性",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "铁路沿线进站滑行段",
+      "attribute": "建筑界面",
+      "constraint": {
+        "operator": "=",
+        "value": "整洁有序",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "铁路沿线低速行使段",
+      "attribute": "自然背景协调",
+      "constraint": {
+        "operator": "=",
+        "value": "与戈壁、绿洲、雪山相协调",
+        "unit": "",
+        "strictness": "应"
+      }
+    }
+  ]
+}

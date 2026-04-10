@@ -1,0 +1,5614 @@
+{
+  "1.0.1": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "符合当今新的社会现实需求",
+        "strictness": "应",
+        "condition": "在机械式机动车库方面"
+      }
+    },
+    {
+      "object": "车库建筑",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "制定并实施绿色环保与节能减排",
+        "strictness": "应",
+        "condition": "全生命周期中为实现国家节约能源和保护环境的战略"
+      }
+    }
+  ],
+  "1.0.2": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "纳入",
+        "value": "非机动车车库",
+        "strictness": "应",
+        "condition": "作为单独章节"
+      }
+    },
+    {
+      "object": "车库",
+      "attribute": "停放车辆类型",
+      "constraint": {
+        "operator": "应",
+        "value": [
+          "轿车",
+          "客车",
+          "货车",
+          "自行车",
+          "电动自行车",
+          "小型三轮车"
+        ],
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "不纳入",
+        "value": [
+          "修车库",
+          "特种车型机动车库",
+          "低层住宅",
+          "工厂及仓库等专用车库"
+        ],
+        "strictness": "不应",
+        "condition": "类型特殊，不具有广泛代表性"
+      }
+    }
+  ],
+  "1.0.3": [
+    {
+      "object": "车库建筑",
+      "attribute": "分类",
+      "constraint": {
+        "operator": "应分为",
+        "value": [
+          "机动车库",
+          "非机动车库"
+        ],
+        "strictness": "应",
+        "condition": "由于非机动车纳入规范增补且两种车型差异大，实际中往往分开设置"
+      }
+    },
+    {
+      "object": "车库",
+      "attribute": "建设方式分类",
+      "constraint": {
+        "operator": "应分为",
+        "value": [
+          "独立式",
+          "附建式"
+        ],
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "附建式车库",
+      "attribute": "总平面设置",
+      "constraint": {
+        "operator": "应结合",
+        "value": "附属主体建筑物的情况",
+        "strictness": "应"
+      }
+    }
+  ],
+  "1.0.4": [
+    {
+      "object": "机动车库",
+      "attribute": "建筑规模划分依据",
+      "constraint": {
+        "operator": "应",
+        "value": "以小型车为标准当量",
+        "strictness": "应",
+        "condition": "其他车型需按当量换算系数折算"
+      }
+    },
+    {
+      "object": "非机动车库",
+      "attribute": "建筑规模划分依据",
+      "constraint": {
+        "operator": "应",
+        "value": "以自行车为标准当量",
+        "strictness": "应",
+        "condition": "其他非机动车辆需按当量换算系数折算"
+      }
+    },
+    {
+      "object": "特大型、大型机动车库",
+      "attribute": "数量划分依据",
+      "constraint": {
+        "operator": "≥",
+        "value": 1000,
+        "strictness": "应",
+        "unit": "辆"
+      }
+    },
+    {
+      "object": "其他规模机动车库",
+      "attribute": "数量划分依据",
+      "constraint": {
+        "operator": "应",
+        "value": "符合原规范及防火规范中300辆和50辆的界限",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "非机动车库",
+      "attribute": "停车当量数划分依据",
+      "constraint": {
+        "operator": "应",
+        "value": 250,
+        "strictness": "应",
+        "unit": "辆",
+        "condition": "地下室一个防火分区不设喷淋时为500m²，每个停车位综合面积2m²"
+      }
+    }
+  ],
+  "1.0.5": [
+    {
+      "object": "车库建筑",
+      "attribute": "安全要求",
+      "constraint": {
+        "operator": "应",
+        "value": "符合安全、技术先进等要求",
+        "strictness": "应",
+        "condition": "在适用、经济的基础上"
+      }
+    },
+    {
+      "object": "进出车运行",
+      "attribute": "安全要求",
+      "constraint": {
+        "operator": "应",
+        "value": "安全",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "油、汽防火",
+      "attribute": "安全要求",
+      "constraint": {
+        "operator": "应",
+        "value": "较高安全要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "车库建筑",
+      "attribute": "尾气排放控制",
+      "constraint": {
+        "operator": "应",
+        "value": "防止尾气污染环境",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "机动车库火灾应对",
+      "attribute": "疏散策略",
+      "constraint": {
+        "operator": "应",
+        "value": "以人员及时疏散为主",
+        "strictness": "应",
+        "condition": "发生火灾时"
+      }
+    },
+    {
+      "object": "机动车库火灾应对",
+      "attribute": "车辆疏散",
+      "constraint": {
+        "operator": "不应",
+        "value": "考虑机动车辆疏散",
+        "strictness": "不应",
+        "condition": "发生火灾时"
+      }
+    },
+    {
+      "object": "车库建筑管理",
+      "attribute": "技术应用",
+      "constraint": {
+        "operator": "应",
+        "value": "采用先进管理技术",
+        "strictness": "应",
+        "condition": "节省运行成本并保证建筑物安全"
+      }
+    }
+  ],
+  "1.0.6": [
+    {
+      "object": "本条",
+      "attribute": "引用标准",
+      "constraint": {
+        "operator": "应引用",
+        "value": "住房和城乡建设部印发的《工程建设标准编写规定》（建标［2008］182号）",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "相关规范",
+      "constraint": {
+        "operator": "应符合",
+        "value": [
+          "《建筑给水排水设计规范》GB50015",
+          "《建筑设计防火规范》GB50016",
+          "《建筑照明设计标准》GB50034",
+          "《供配电系统设计规范》GB50052",
+          "《汽车库、修车库、停车场设计防火规范》GB50067",
+          "《民用建筑设计通则》GB50352",
+          "《智能建筑设计标准》GB50314",
+          "《工业企业设计卫生标准》GBZ1",
+          "《城市道路设计规范》CJJ37",
+          "《机械式停车库工程技术规范》JGJ/T326"
+        ],
+        "strictness": "应",
+        "condition": "与本规范有较大联系的现行规范"
+      }
+    }
+  ],
+  "2.0.11": [
+    {
+      "object": "机械式机动车库",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "应",
+        "value": "采用机械式停车设备存取、停放机动车的车库",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.0.12": [
+    {
+      "object": "全自动机动车库",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "应",
+        "value": "室内无车道",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "全自动机动车库",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "应",
+        "value": "无驾驶员进出",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.0.13": [
+    {
+      "object": "停车当量",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "用于",
+        "value": "协调各种不同车型，便于统计与计算停车数量、停车位大小等数据而设定的标准参考车型单元",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.0.14": [
+    {
+      "object": "停车位",
+      "attribute": "组成",
+      "constraint": {
+        "operator": "应",
+        "value": "车辆本身的尺寸加四周所需的距离",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.0.15": [
+    {
+      "object": "停车区域",
+      "attribute": "组成",
+      "constraint": {
+        "operator": "应",
+        "value": "停车位与通车道",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.0.16": [
+    {
+      "object": "坡道式出入口",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "应",
+        "value": "机动车库中通过坡道进行室内外车辆交通联系的部位",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.0.17": [
+    {
+      "object": "升降梯式出入口",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "应",
+        "value": "机动车库中通过升降梯进行室内外车辆交通联系的部位",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.0.18": [
+    {
+      "object": "平入式出入口",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "应",
+        "value": "机动车库中由室外场地直接出入停车区域的部位",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.0.19": [
+    {
+      "object": "车道",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "定义为",
+        "value": "车行道路上供单一纵列车辆行驶的部分",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.0.20": [
+    {
+      "object": "缓坡段",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应设置",
+        "value": "避免机动车的底部在坡道两端碰擦地面",
+        "strictness": "应",
+        "condition": "坡道坡度较大时"
+      }
+    }
+  ],
+  "2.0.21": [
+    {
+      "object": "弯道",
+      "attribute": "超高",
+      "constraint": {
+        "operator": "应",
+        "value": "为平衡机动车在弯道上行驶所产生的离心力所设置的弯道横向坡度而形成的高差",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.0.22": [
+    {
+      "object": "机动车最小转弯半径",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "定义为",
+        "value": "机动车回转时，当转向盘转到极限位置，机动车以最低稳定车速转向行驶时，外侧转向轮的中心平面在支承平面上滚过的轨迹圆半径",
+        "strictness": "应",
+        "unit": null,
+        "condition": "表示机动车能够通过狭窄弯曲地带或绕过不可越过的障碍物的能力"
+      }
+    }
+  ],
+  "2.0.23": [
+    {
+      "object": "机动车环形外半径",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "定义为",
+        "value": "以回转圆心为参考点，机动车回转时其外侧最远端循圆曲线行走轨迹的半径",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.0.24": [],
+  "2.0.25": [
+    {
+      "object": "环形车道外半径",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "等于",
+        "value": [
+          "轨迹半径",
+          "安全距离"
+        ],
+        "strictness": "应",
+        "unit": "m",
+        "condition": "以回转圆心为参考点，机动车回转时其外侧最远端循圆曲线行走"
+      }
+    }
+  ],
+  "2.0.26": [
+    {
+      "object": "环形车道内半径",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "定义为",
+        "value": "回转圆心为参考点，机动车回转时其内侧最近端循圆曲线行走的轨迹半径减去机动车最近端至环形车道外边的安全距离",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.0.27": [
+    {
+      "object": "机动车道路转弯半径",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "应符合",
+        "value": "弯道内侧道路边缘处半径，且该半径能够保持机动车辆正常行驶与转弯状态",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.0.28": [
+    {
+      "object": "机械式停车设备",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "应",
+        "value": "采用机械方法存取、停放机动车的机械装置或设备系统",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "机械式停车设备",
+      "attribute": "简称",
+      "constraint": {
+        "operator": "简称",
+        "value": "停车设备",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.0.29": [
+    {
+      "object": "车位",
+      "attribute": "载车板的设置",
+      "constraint": {
+        "operator": "应",
+        "value": "载车板",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "载车板",
+      "attribute": "运动方式",
+      "constraint": {
+        "operator": "应",
+        "value": "通过升、降、横移运动到达地面层",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "驾驶员",
+      "attribute": "操作流程",
+      "constraint": {
+        "operator": "应",
+        "value": "进入车库并完成存取车辆过程",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.0.30": [
+    {
+      "object": "垂直循环类停车设备",
+      "attribute": "结构与工作方式",
+      "constraint": {
+        "operator": "应",
+        "value": "通过链条牵引，每隔一定距离安装一个存车托架，当电机启动时，存车托架随链条一起作循环运动",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "包含垂直循环类停车设备的结构设计要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.0.31": [
+    {
+      "object": "停车设备",
+      "attribute": "载车板运动形式",
+      "constraint": {
+        "operator": "可分为",
+        "value": [
+          "圆形循环式",
+          "方形循环式"
+        ],
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "适用于",
+        "value": "载车板移动到出入口处由驾驶员存取车辆的停车设备分类",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.0.32": [
+    {
+      "object": "多层循环类停车设备",
+      "attribute": "运动形式",
+      "constraint": {
+        "operator": "应",
+        "value": "载车板在上下层交换时按圆形轨迹运动或沿直线上下升降",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    }
+  ],
+  "2.0.33": [
+    {
+      "object": "平面移动类停车设备",
+      "attribute": "运行方式",
+      "constraint": {
+        "operator": "应",
+        "value": "升降机从出入口处搬运车辆作垂直升降动作至不同层，搬运车辆的搬运器沿巷道在轨道上高速运行到不同的停车位或升降机附近，由搬运器将车辆送进停车位，实现存取车",
+        "strictness": "应",
+        "condition": "本规范适用范围"
+      }
+    }
+  ],
+  "2.0.34": [
+    {
+      "object": "本停车设备",
+      "attribute": "操作流程",
+      "constraint": {
+        "operator": "应",
+        "value": "驾驶员将车辆驶入出入口后，升降机将车辆降到地下，堆垛机上的搬运器将入库车辆移至堆垛机中，堆垛机水平和升降同时运行至就近存车位，由搬运器将车辆送至停车位实现存取车",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "升降机",
+      "attribute": "操作要求",
+      "constraint": {
+        "operator": "应",
+        "value": "将车辆降到地下",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "堆垛机搬运器",
+      "attribute": "操作要求",
+      "constraint": {
+        "operator": "应",
+        "value": "将入库车辆移至堆垛机中",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "堆垛机",
+      "attribute": "运行方式",
+      "constraint": {
+        "operator": "应",
+        "value": "水平和升降同时运行至就近存车位",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "堆垛机搬运器",
+      "attribute": "操作要求",
+      "constraint": {
+        "operator": "应",
+        "value": "将车辆送至停车位以实现存取车",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.0.35": [
+    {
+      "object": "提升机构",
+      "attribute": "功能",
+      "constraint": {
+        "operator": "应",
+        "value": "将车辆或载车板升降到指定层",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "横移机构",
+      "attribute": "功能",
+      "constraint": {
+        "operator": "应",
+        "value": "将车辆或载车板送入存车位",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.0.36": [
+    {
+      "object": "简易升降类停车设备",
+      "attribute": "分类",
+      "constraint": {
+        "operator": "可分为",
+        "value": [
+          "垂直升降地上两层",
+          "垂直升降半地下两层",
+          "垂直升降半地下三层",
+          "俯仰升降地上两层"
+        ],
+        "strictness": "应",
+        "unit": null,
+        "condition": "按具体构造或配置关系"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "术语修改",
+      "constraint": {
+        "operator": "改为",
+        "value": "基地",
+        "strictness": "应",
+        "unit": null,
+        "condition": "原规范中的术语“库址”"
+      }
+    }
+  ],
+  "2.0.37": [
+    {
+      "object": "机动车专用升降机",
+      "attribute": "用途",
+      "constraint": {
+        "operator": "应",
+        "value": "用于停车库出入口至不同停车楼层间升降搬运汽车的机械装置",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.0.38": [
+    {
+      "object": "自行车停车架",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "应",
+        "value": "停放自行车以便于管理、存取的构架",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.0.39": [
+    {
+      "object": "复式自行车停车架",
+      "attribute": "定义",
+      "constraint": {
+        "operator": "应",
+        "value": "在同一楼层内停放两层或两层以上自行车的构架",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.1.1": [
+    {
+      "object": "车库基地",
+      "attribute": "选址要求",
+      "constraint": {
+        "operator": "符合",
+        "value": "城镇的总体规划",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "车库基地",
+      "attribute": "选址要求",
+      "constraint": {
+        "operator": "符合",
+        "value": "道路交通规划",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "车库基地",
+      "attribute": "选址要求",
+      "constraint": {
+        "operator": "符合",
+        "value": "环境保护要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "车库基地",
+      "attribute": "选址要求",
+      "constraint": {
+        "operator": "符合",
+        "value": "防火要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.1.2": [
+    {
+      "object": "车库基地的选择",
+      "attribute": "方针",
+      "constraint": {
+        "operator": "应",
+        "value": "注重节地、节能、节材的方针",
+        "strictness": "应",
+        "condition": "以利于节约建设投资，实现绿色设计"
+      }
+    },
+    {
+      "object": "新建车库",
+      "attribute": "利用现有城市人防工程设施",
+      "constraint": {
+        "operator": "应",
+        "value": "充分利用现有城市人防工程设施",
+        "strictness": "应",
+        "condition": "城市原有人防工程设施已广泛与城市建设相结合"
+      }
+    },
+    {
+      "object": "车库基地的选择",
+      "attribute": "结合要求",
+      "constraint": {
+        "operator": "应",
+        "value": "与城镇规划中拟建的人防工程设施及地下空间开发相结合",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.1.3": [
+    {
+      "object": "公共车库的基地",
+      "attribute": "布局",
+      "constraint": {
+        "operator": "应",
+        "value": "结合城镇规划布局和道路交通组织需要，合理分布",
+        "strictness": "应",
+        "condition": "为城市公共设施服务"
+      }
+    },
+    {
+      "object": "公共车库",
+      "attribute": "布置位置",
+      "constraint": {
+        "operator": "应",
+        "value": "布置在大型公共建筑、大型交通枢纽、集中居住区、公共汽车以及轨道交通首、末站等处",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "车库",
+      "attribute": "位置",
+      "constraint": {
+        "operator": "位于",
+        "value": "城市道路的同侧",
+        "strictness": "宜",
+        "condition": "与服务对象位于城市道路的同侧以利于使用方便及交通安全"
+      }
+    }
+  ],
+  "3.1.4": [
+    {
+      "object": "机动车库",
+      "attribute": "服务半径",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 500,
+        "strictness": "应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "机动车库",
+      "attribute": "服务半径",
+      "constraint": {
+        "operator": "可控制在",
+        "value": 200,
+        "strictness": "可",
+        "unit": "m",
+        "condition": "城市中心地区"
+      }
+    },
+    {
+      "object": "机动车库",
+      "attribute": "服务半径",
+      "constraint": {
+        "operator": "可适当增加",
+        "value": "可适当增加",
+        "strictness": "可",
+        "condition": "风景名胜区或大型公共交通枢纽"
+      }
+    },
+    {
+      "object": "机动车库",
+      "attribute": "服务半径",
+      "constraint": {
+        "operator": "可不作规定",
+        "value": "可不作规定",
+        "strictness": "可",
+        "condition": "大型厂区内的专用车库难以达到500m要求时"
+      }
+    },
+    {
+      "object": "非机动车库",
+      "attribute": "服务半径",
+      "constraint": {
+        "operator": "不应超过",
+        "value": 2,
+        "strictness": "应",
+        "unit": "min",
+        "condition": "最远距离按步行时间计算"
+      }
+    },
+    {
+      "object": "非机动车库",
+      "attribute": "服务半径",
+      "constraint": {
+        "operator": "不应超过",
+        "value": 200,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "大型公共交通枢纽等场所"
+      }
+    },
+    {
+      "object": "非机动车库",
+      "attribute": "服务设施",
+      "constraint": {
+        "operator": "应考虑增设",
+        "value": "摆渡运输设施",
+        "strictness": "应",
+        "condition": "距离较大时"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应符合",
+        "value": "现行行业标准《城市道路交通规划设计规范》GB50220",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.1.5": [
+    {
+      "object": "城市道路分级",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "分为",
+        "value": [
+          "快、主、次、支四级",
+          "主、次、支三级",
+          "干、支两级"
+        ],
+        "strictness": "应",
+        "condition": "大城市/中等城市/小城市"
+      }
+    },
+    {
+      "object": "中型及中型以上机动车库基地",
+      "attribute": "位置设置",
+      "constraint": {
+        "operator": "应",
+        "value": "临近城市道路",
+        "strictness": "应",
+        "unit": "无",
+        "condition": "减少对功能分区内环境干扰和影响"
+      }
+    },
+    {
+      "object": "机动车库基地出入口",
+      "attribute": "缓冲通道设置",
+      "constraint": {
+        "operator": "宜",
+        "value": "设置缓冲通道",
+        "strictness": "宜",
+        "unit": "无",
+        "condition": "为保证车辆行驶安全且减少对城市交通影响"
+      }
+    },
+    {
+      "object": "连接通道",
+      "attribute": "宽度尺寸",
+      "constraint": {
+        "operator": "应",
+        "value": "按照GB50352和GB50220确定",
+        "strictness": "应",
+        "unit": "无",
+        "condition": "基地与城市道路不相邻时"
+      }
+    },
+    {
+      "object": "基地出入口宽度",
+      "attribute": "尺寸",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 4,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "至少有一个出入口满足《民用建筑设计通则》要求"
+      }
+    },
+    {
+      "object": "基地出入口宽度",
+      "attribute": "尺寸",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 7,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "机动车双向行驶时"
+      }
+    },
+    {
+      "object": "基地出入口宽度",
+      "attribute": "尺寸",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 4,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "机动车单向行驶时"
+      }
+    },
+    {
+      "object": "混合设置的非机动车道",
+      "attribute": "宽度增加",
+      "constraint": {
+        "operator": "应增加",
+        "value": 1.5,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "在机动车道宽度基础上单向增加"
+      }
+    },
+    {
+      "object": "车辆出入等候空间",
+      "attribute": "面积",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 2.0,
+        "strictness": "应",
+        "unit": "m²",
+        "condition": "自行车等候空间按车十人计算"
+      }
+    },
+    {
+      "object": "通视范围",
+      "attribute": "遮挡物限制",
+      "constraint": {
+        "operator": "不应有",
+        "value": "遮挡视线障碍物",
+        "strictness": "不应",
+        "unit": "无",
+        "condition": "距离出入口边线以内2m处作视点的120°范围内"
+      }
+    },
+    {
+      "object": "基地出入口坡度",
+      "attribute": "最大坡度",
+      "constraint": {
+        "operator": "不应超过",
+        "value": 5,
+        "strictness": "应",
+        "unit": "%",
+        "condition": "保证机动车不溜车及视线要求"
+      }
+    },
+    {
+      "object": "两出入口之间的最小距离",
+      "attribute": "尺寸",
+      "constraint": {
+        "operator": "应满足",
+        "value": "两倍道路转弯半径",
+        "strictness": "应",
+        "unit": "无",
+        "condition": "小型、中型车辆通行时"
+      }
+    },
+    {
+      "object": "两出入口之间的最小距离",
+      "attribute": "尺寸",
+      "constraint": {
+        "operator": "应按",
+        "value": "道路转弯半径之和",
+        "strictness": "应",
+        "unit": "无",
+        "condition": "有大型车停放时"
+      }
+    },
+    {
+      "object": "出入口设置",
+      "attribute": "合并要求",
+      "constraint": {
+        "operator": "应",
+        "value": "采用合并出入口设计",
+        "strictness": "应",
+        "unit": "无",
+        "condition": "当出入口距离过近时"
+      }
+    }
+  ],
+  "3.1.6": [
+    {
+      "object": "车库基地出入口设计",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "符合现行国家标准《民用建筑设计通则》GB50352的规定及城市交通规划和管理的有关规定",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "车库基地出入口",
+      "attribute": "位置",
+      "constraint": {
+        "operator": "不应",
+        "value": "直接与城市快速路相连接",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "车库基地出入口",
+      "attribute": "位置",
+      "constraint": {
+        "operator": "不宜",
+        "value": "直接与城市主干路相连接",
+        "strictness": "不宜"
+      }
+    },
+    {
+      "object": "车库基地主要出入口",
+      "attribute": "宽度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 4,
+        "strictness": "不应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "车库基地出入口",
+      "attribute": "衔接顺畅",
+      "constraint": {
+        "operator": "应",
+        "value": "保证出入口与内部通道衔接的顺畅",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "机动车候车道",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "设置候车道且不应占用城市道路",
+        "strictness": "应",
+        "condition": "当需在基地出入口办理车辆出入手续时"
+      }
+    },
+    {
+      "object": "机动车候车道",
+      "attribute": "宽度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 4,
+        "strictness": "不应",
+        "unit": "m",
+        "condition": "当需在基地出入口办理车辆出入手续时"
+      }
+    },
+    {
+      "object": "机动车候车道",
+      "attribute": "长度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 10,
+        "strictness": "不应",
+        "unit": "m",
+        "condition": "当需在基地出入口办理车辆出入手续时"
+      }
+    },
+    {
+      "object": "非机动车",
+      "attribute": "等候空间",
+      "constraint": {
+        "operator": "应",
+        "value": "留有等候空间",
+        "strictness": "应",
+        "condition": "当需在基地出入口办理车辆出入手续时"
+      }
+    },
+    {
+      "object": "机动车库基地出入口",
+      "attribute": "地面坡度",
+      "constraint": {
+        "operator": "不宜大于",
+        "value": 5,
+        "strictness": "不宜",
+        "unit": "%"
+      }
+    },
+    {
+      "object": "机动车库基地出入口处的机动车道路",
+      "attribute": "转弯半径",
+      "constraint": {
+        "operator": "不宜小于",
+        "value": 6,
+        "strictness": "不宜",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "机动车库基地出入口处的机动车道路",
+      "attribute": "转弯半径",
+      "constraint": {
+        "operator": "应",
+        "value": "满足基地通行车辆最小转弯半径的要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "相邻机动车库基地出入口",
+      "attribute": "最小距离",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 15,
+        "strictness": "不应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "相邻机动车库基地出入口",
+      "attribute": "最小距离",
+      "constraint": {
+        "operator": "不应小于",
+        "value": "两出入口道路转弯半径之和",
+        "strictness": "不应"
+      }
+    }
+  ],
+  "3.2.1": [
+    {
+      "object": "管理区和服务设施区",
+      "attribute": "设计",
+      "constraint": {
+        "operator": "应",
+        "value": "根据车库规模及实际需求合理选择，适度配置",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "车库区",
+      "attribute": "组成",
+      "constraint": {
+        "operator": "包括",
+        "value": [
+          "停车位",
+          "行车通道",
+          "人行通道",
+          "停车基本设施"
+        ],
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "管理区",
+      "attribute": "组成",
+      "constraint": {
+        "operator": "包括",
+        "value": [
+          "管理办公室",
+          "值班室",
+          "监控室"
+        ],
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "服务设施",
+      "attribute": "组成",
+      "constraint": {
+        "operator": "包括",
+        "value": [
+          "卫生间",
+          "休息室",
+          "清洗保养设施"
+        ],
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "辅助设施",
+      "attribute": "组成",
+      "constraint": {
+        "operator": "包括",
+        "value": [
+          "给水排水",
+          "采暖通风",
+          "电气系统",
+          "交通工程设施"
+        ],
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.2.2": [],
+  "3.2.3": [
+    {
+      "object": "总平面的布置",
+      "attribute": "布置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "满足管理要求，并争取实现各类车辆在不同时段交叉停车",
+        "strictness": "应",
+        "condition": "在满足管理要求的基础上"
+      }
+    },
+    {
+      "object": "住宅停车",
+      "attribute": "停车时间特点",
+      "constraint": {
+        "operator": "应",
+        "value": "以晚间为主",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "办公机关附近的公共停车库",
+      "attribute": "停车时间特点",
+      "constraint": {
+        "operator": "应",
+        "value": "停车时间长，白天停车较多",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "商场购物停车",
+      "attribute": "停车时间特点",
+      "constraint": {
+        "operator": "应",
+        "value": "在非工作时间较多",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "体育设施的停车",
+      "attribute": "停车时间特点",
+      "constraint": {
+        "operator": "应",
+        "value": "取决于比赛或演出情况",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.2.4": [
+    {
+      "object": "机动车库",
+      "attribute": "适用的防火规范",
+      "constraint": {
+        "operator": "符合",
+        "value": "现行国家标准《汽车库、修车库、停车场设计防火规范》GB50067",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "机动车库基地总平面布局",
+      "attribute": "执行的防火规范",
+      "constraint": {
+        "operator": "符合",
+        "value": "现行国家标准《建筑设计防火规范》GB50016",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "非机动车库",
+      "attribute": "适用的防火规范",
+      "constraint": {
+        "operator": "执行",
+        "value": "现行国家标准《建筑设计防火规范》GB50016",
+        "strictness": "可"
+      }
+    },
+    {
+      "object": "附建式车库",
+      "attribute": "执行的防火规范",
+      "constraint": {
+        "operator": "符合",
+        "value": "主体建筑相应的防火设计规范",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.2.5": [
+    {
+      "object": "机动车道",
+      "attribute": "宽度",
+      "constraint": {
+        "operator": "符合",
+        "value": "现行国家标准《民用建筑设计通则》GB50352",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "机动车道",
+      "attribute": "宽度",
+      "constraint": {
+        "operator": "符合",
+        "value": "现行国家标准《城市居住区规划设计规范》GB50180",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "小型车双向行驶机动车道",
+      "attribute": "宽度",
+      "constraint": {
+        "operator": "不小于",
+        "value": 6,
+        "strictness": "应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "非机动车道",
+      "attribute": "宽度",
+      "constraint": {
+        "operator": "符合",
+        "value": "现行国家标准《城市道路交通规划设计规范》GB50220",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "机动车和非机动车混行道路",
+      "attribute": "非机动车道宽度",
+      "constraint": {
+        "operator": "增加不小于",
+        "value": 1.5,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "在机动车道路宽度基础上单向增加"
+      }
+    },
+    {
+      "object": "车辆通行较频繁的人车混行道路",
+      "attribute": "人行通道宽度",
+      "constraint": {
+        "operator": "增加不小于",
+        "value": 1.5,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "在车行道宽度基础上增加"
+      }
+    },
+    {
+      "object": "消防车道",
+      "attribute": "宽度",
+      "constraint": {
+        "operator": "满足",
+        "value": "消防规范的宽度要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.2.6": [
+    {
+      "object": "场地内道路",
+      "attribute": "最小转弯半径",
+      "constraint": {
+        "operator": "应依据",
+        "value": "通行的机动车最小转弯半径",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "小型车辆",
+      "attribute": "最小转弯半径",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 6.0,
+        "strictness": "不应",
+        "unit": "m",
+        "condition": null
+      }
+    },
+    {
+      "object": "机动车环形时最内点至环道内边安全距离",
+      "attribute": "安全距离",
+      "constraint": {
+        "operator": "大于等于",
+        "value": 250,
+        "strictness": "宜",
+        "unit": "mm",
+        "condition": null
+      }
+    },
+    {
+      "object": "场地内道路内侧转弯半径",
+      "attribute": "最小转弯半径",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 3.5,
+        "strictness": "应",
+        "unit": "m",
+        "condition": null
+      }
+    },
+    {
+      "object": "道路宽度/道路外侧转弯半径",
+      "attribute": "应适当加大",
+      "constraint": {
+        "operator": "应",
+        "value": "保证车辆行驶的舒适度和安全性",
+        "strictness": "应",
+        "unit": null,
+        "condition": "当转弯角度大于90°或道路两侧有较高的连续障碍物（如花池、挡土墙等）时"
+      }
+    },
+    {
+      "object": "消防车道转弯半径",
+      "attribute": "最小转弯半径",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 7.0,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "轻型消防车"
+      }
+    },
+    {
+      "object": "消防车道转弯半径",
+      "attribute": "最小转弯半径",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 8.5,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "中型消防车"
+      }
+    },
+    {
+      "object": "消防车道转弯半径",
+      "attribute": "最小转弯半径",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 12.0,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "重型消防车"
+      }
+    },
+    {
+      "object": "消防车道转弯最外侧控制半径",
+      "attribute": "控制半径",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 8.5,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "轻型消防车"
+      }
+    },
+    {
+      "object": "消防车道转弯最外侧控制半径",
+      "attribute": "控制半径",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 11.5,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "中型消防车"
+      }
+    },
+    {
+      "object": "消防车道转弯最外侧控制半径",
+      "attribute": "控制半径",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 14.5,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "重型消防车"
+      }
+    },
+    {
+      "object": "控制范围内",
+      "attribute": "不允许修建构筑物",
+      "constraint": {
+        "operator": "应",
+        "value": "不允许修建任何地面构筑物",
+        "strictness": "应",
+        "unit": null,
+        "condition": "当小型车道内侧转弯半径最小为3.5m时"
+      }
+    },
+    {
+      "object": "控制范围内",
+      "attribute": "管线布置",
+      "constraint": {
+        "operator": "不应",
+        "value": "布置重要管线",
+        "strictness": "不应",
+        "unit": null,
+        "condition": "当小型车道内侧转弯半径最小为3.5m时"
+      }
+    },
+    {
+      "object": "控制范围内",
+      "attribute": "植物种植",
+      "constraint": {
+        "operator": "不应",
+        "value": "种植灌木和乔木",
+        "strictness": "不应",
+        "unit": null,
+        "condition": "当小型车道内侧转弯半径最小为3.5m时"
+      }
+    },
+    {
+      "object": "道路缘石高度",
+      "attribute": "最大高度",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 12,
+        "strictness": "应",
+        "unit": "cm",
+        "condition": "当小型车道内侧转弯半径最小为3.5m时"
+      }
+    }
+  ],
+  "3.2.7": [
+    {
+      "object": "道路弯道内侧",
+      "attribute": "边坡、绿化及建（构）筑物",
+      "constraint": {
+        "operator": "不应",
+        "value": "成为遮挡视线的障碍物",
+        "strictness": "应",
+        "condition": "妨碍行车视距时"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "保证场地内行车安全，驾驶员行车时必须看清行驶前方一定距离的物体，以便有充分的时间和距离采取适当措施防止事故发生",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.2.8": [
+    {
+      "object": "地下机动车库排风口",
+      "attribute": "位置、朝向及高度",
+      "constraint": {
+        "operator": "应",
+        "value": "妥善选择",
+        "strictness": "应",
+        "condition": "防止或减少排风对人员的影响，尤其应避免排风口排出的风直接吹人"
+      }
+    },
+    {
+      "object": "排风口底部高度",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "不应",
+        "value": "要求",
+        "strictness": "不应",
+        "condition": "当排风口不朝向人员活动场所或周围为绿地等非人员活动场所时"
+      }
+    },
+    {
+      "object": "排风口底部高度较低时",
+      "attribute": "防排水措施",
+      "constraint": {
+        "operator": "应",
+        "value": "采取适当的建筑防、排水措施",
+        "strictness": "应",
+        "condition": "防止地面水从排风口倒灌进入建筑"
+      }
+    }
+  ],
+  "3.2.9": [
+    {
+      "object": "有机动车通行的道路和广场",
+      "attribute": "结构强度",
+      "constraint": {
+        "operator": "应",
+        "value": "根据车辆的荷载确定",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "有机动车通行的道路和广场",
+      "attribute": "面层厚度",
+      "constraint": {
+        "operator": "应",
+        "value": "根据车辆的荷载确定",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.2.10": [
+    {
+      "object": "道路",
+      "attribute": "最小纵坡度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 0.2,
+        "strictness": "不应",
+        "unit": "%"
+      }
+    },
+    {
+      "object": "广场",
+      "attribute": "最小坡度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 0.3,
+        "strictness": "不应",
+        "unit": "%"
+      }
+    },
+    {
+      "object": "场地竖向设计",
+      "attribute": "其他设计要求",
+      "constraint": {
+        "operator": "应符合",
+        "value": "国家现行标准《民用建筑设计通则》GB50352和《城市用地竖向规划规范》CJJ83的相关规定",
+        "strictness": "应",
+        "condition": "原规范未作规定"
+      }
+    }
+  ],
+  "3.2.11": [
+    {
+      "object": "车库内的坡道",
+      "attribute": "坡度处理",
+      "constraint": {
+        "operator": "当达到",
+        "value": 10,
+        "strictness": "应",
+        "unit": "%",
+        "condition": "坡道两端"
+      }
+    },
+    {
+      "object": "室外场地的坡道",
+      "attribute": "坡度限值",
+      "constraint": {
+        "operator": "不应超过",
+        "value": 8,
+        "strictness": "不应",
+        "unit": "%",
+        "condition": "考虑场地内尺度更大且车速更快"
+      }
+    },
+    {
+      "object": "缓坡长度",
+      "attribute": "长度",
+      "constraint": {
+        "operator": "应采用",
+        "value": 4,
+        "strictness": "应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应符合",
+        "value": "《城市居住区规划设计规范》GB50180",
+        "strictness": "应",
+        "condition": "当居住区内道路与城市道路相接时坡度较大"
+      }
+    }
+  ],
+  "3.2.12": [
+    {
+      "object": "车库场地",
+      "attribute": "照明设施",
+      "constraint": {
+        "operator": "应",
+        "value": "良好",
+        "strictness": "应",
+        "unit": "",
+        "condition": "方便运行管理，保证交通安全，满足安全防卫（防抢劫、防盗等）需要"
+      }
+    }
+  ],
+  "3.2.13": [
+    {
+      "object": "场地内",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "设置充电桩等辅助充电设施",
+        "strictness": "可",
+        "condition": "宜考虑"
+      }
+    }
+  ],
+  "3.2.14": [
+    {
+      "object": "标识系统",
+      "attribute": "特点",
+      "constraint": {
+        "operator": "应",
+        "value": "明显、便于识别",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "标识系统",
+      "attribute": "交通安全保证",
+      "constraint": {
+        "operator": "应",
+        "value": "完善",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.1.1": [
+    {
+      "object": "机动车库",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "不应包括",
+        "value": "机械式机动车库",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "机动车库设计车型",
+      "attribute": "外廓尺寸",
+      "constraint": {
+        "operator": "应采用",
+        "value": "微型车、小型车、轻型车、中型车、大型客车和大型货车六类的统计数据",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "自卸车、半挂车、牵引车及专用车车库",
+      "attribute": "设计要求",
+      "constraint": {
+        "operator": "应按",
+        "value": "实际存放车型的外廓尺寸进行设计",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "微型车",
+      "attribute": "总长",
+      "constraint": {
+        "operator": "应调整为",
+        "value": 3.8,
+        "strictness": "应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "轻型车",
+      "attribute": "总宽",
+      "constraint": {
+        "operator": "应调整为",
+        "value": 2.25,
+        "strictness": "应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "轻型车",
+      "attribute": "总高度",
+      "constraint": {
+        "operator": "应调整为",
+        "value": 2.75,
+        "strictness": "应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "大型客车",
+      "attribute": "总高度",
+      "constraint": {
+        "operator": "应调整为",
+        "value": 3.5,
+        "strictness": "应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "大型货车",
+      "attribute": "总长",
+      "constraint": {
+        "operator": "应调整为",
+        "value": 11.5,
+        "strictness": "应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "建筑师",
+      "attribute": "设计调整",
+      "constraint": {
+        "operator": "应",
+        "value": "根据设计项目的具体情况调整具体车型外廓尺寸",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.1.2": [
+    {
+      "object": "车位计算换算当量系数",
+      "attribute": "规定目的",
+      "constraint": {
+        "operator": "是",
+        "value": "界定车库的规模",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "车位计算换算当量系数",
+      "attribute": "参考依据",
+      "constraint": {
+        "operator": "参考了",
+        "value": "上海市工程建设规范《建筑工程交通设计及停车库（场）设置标准》等资料",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.1.3": [
+    {
+      "object": "小型车",
+      "attribute": "最小转弯半径",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 6,
+        "strictness": "应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "轻型车",
+      "attribute": "最小转弯半径",
+      "constraint": {
+        "operator": "between",
+        "value": [
+          10.5,
+          12.5
+        ],
+        "strictness": "可",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "设计师",
+      "attribute": "设计要求",
+      "constraint": {
+        "operator": "采取",
+        "value": "根据实际情况与具体车型的技术数据通过计算取得不同车型的最小转弯半径",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "微型乘用车(V≤1.0)",
+      "attribute": "最小转弯半径",
+      "constraint": {
+        "operator": "between",
+        "value": [
+          3.5,
+          5.0
+        ],
+        "strictness": "应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "普通级乘用车(1.0<V≤1.6)",
+      "attribute": "最小转弯半径",
+      "constraint": {
+        "operator": "between",
+        "value": [
+          4.5,
+          6.0
+        ],
+        "strictness": "应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "中级乘用车(1.6<V≤2.5)",
+      "attribute": "最小转弯半径",
+      "constraint": {
+        "operator": "between",
+        "value": [
+          5.0,
+          6.5
+        ],
+        "strictness": "应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "中高级乘用车(2.5<V≤4.0)",
+      "attribute": "最小转弯半径",
+      "constraint": {
+        "operator": "between",
+        "value": [
+          5.0,
+          7.0
+        ],
+        "strictness": "应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "高级乘用车(V>4.0)",
+      "attribute": "最小转弯半径",
+      "constraint": {
+        "operator": "between",
+        "value": [
+          5.5,
+          7.5
+        ],
+        "strictness": "应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "微型商用货车(La≤3.5)",
+      "attribute": "最小转弯半径",
+      "constraint": {
+        "operator": "between",
+        "value": [
+          4.0,
+          5.5
+        ],
+        "strictness": "应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "轻型商用客车(3.7<La≤7.0)",
+      "attribute": "最小转弯半径",
+      "constraint": {
+        "operator": "between",
+        "value": [
+          5.0,
+          6.5
+        ],
+        "strictness": "应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "中型商用客车(7.0<La≤10.0)",
+      "attribute": "最小转弯半径",
+      "constraint": {
+        "operator": "between",
+        "value": [
+          7.0,
+          10.0
+        ],
+        "strictness": "应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "大型商用客车(La>10.0)",
+      "attribute": "最小转弯半径",
+      "constraint": {
+        "operator": "between",
+        "value": [
+          8.5,
+          11.0
+        ],
+        "strictness": "应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "微型商用货车(Ma≤1.8)",
+      "attribute": "最小转弯半径",
+      "constraint": {
+        "operator": "between",
+        "value": [
+          4.0,
+          6.0
+        ],
+        "strictness": "应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "轻型商用货车(1.8<Ma≤6.0)",
+      "attribute": "最小转弯半径",
+      "constraint": {
+        "operator": "between",
+        "value": [
+          5.0,
+          9.5
+        ],
+        "strictness": "应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "中型商用货车(6.0<Ma≤14.0)",
+      "attribute": "最小转弯半径",
+      "constraint": {
+        "operator": "between",
+        "value": [
+          6.0,
+          10.0
+        ],
+        "strictness": "应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "重型商用货车(Ma>14.0)",
+      "attribute": "最小转弯半径",
+      "constraint": {
+        "operator": "between",
+        "value": [
+          6.5,
+          10.5
+        ],
+        "strictness": "应",
+        "unit": "m"
+      }
+    }
+  ],
+  "4.1.4": [
+    {
+      "object": "机动车库内机动车环形车道",
+      "attribute": "最小尺寸",
+      "constraint": {
+        "operator": "应",
+        "value": "根据不同车型的技术参数计算确定",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "原规范图4.1.10中的环道内半径标注",
+      "attribute": "标注",
+      "constraint": {
+        "operator": "不应",
+        "value": "r_i",
+        "strictness": "应",
+        "unit": null,
+        "condition": "应更正为r_0"
+      }
+    }
+  ],
+  "4.1.6": [
+    {
+      "object": "辅助面积",
+      "attribute": "面积比例",
+      "constraint": {
+        "operator": "不应超过",
+        "value": 10,
+        "strictness": "不应",
+        "unit": "%"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "仅提出应设置的房间，不提出具体面积指标",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "附设住宿和餐饮用房",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "可",
+        "value": "按有关规范规定",
+        "strictness": "可"
+      }
+    },
+    {
+      "object": "机动车库",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "设置相应的控制室",
+        "strictness": "应",
+        "condition": "设置智能化系统时"
+      }
+    }
+  ],
+  "4.1.7": [
+    {
+      "object": "车库",
+      "attribute": "车辆进出便捷性",
+      "constraint": {
+        "operator": "应",
+        "value": "便捷",
+        "strictness": "应",
+        "condition": "直坡道式、错层式及斜楼板式车库"
+      }
+    },
+    {
+      "object": "各层楼面通车道",
+      "attribute": "连续畅通性",
+      "constraint": {
+        "operator": "应",
+        "value": "连续畅通无阻",
+        "strictness": "应",
+        "condition": "兼作回转通道时"
+      }
+    }
+  ],
+  "4.1.8": [
+    {
+      "object": "机动车停车库和坡道墙",
+      "attribute": "开窗",
+      "constraint": {
+        "operator": "不应",
+        "value": "开窗",
+        "strictness": "不应",
+        "condition": "会产生眩光影响司机的视觉"
+      }
+    },
+    {
+      "object": "人工采光",
+      "attribute": "照明方式",
+      "constraint": {
+        "operator": "应",
+        "value": "漫射光照明",
+        "strictness": "应",
+        "condition": "否则亦会影响司机视觉"
+      }
+    }
+  ],
+  "4.1.9": [
+    {
+      "object": "建筑",
+      "attribute": "设置电梯的要求",
+      "constraint": {
+        "operator": "应",
+        "value": "地上四层及以上（含四层）及地下三层及以下（含地下三层）",
+        "strictness": "应",
+        "condition": "楼层高度"
+      }
+    },
+    {
+      "object": "电梯",
+      "attribute": "服务半径",
+      "constraint": {
+        "operator": "不应超过",
+        "value": 60,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "参照卫生建设标准和消防规范规定服务半径"
+      }
+    }
+  ],
+  "4.1.10": [
+    {
+      "object": "停车场",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "设必要的行车标志和指示灯",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "停车场",
+      "attribute": "管理要求",
+      "constraint": {
+        "operator": "应",
+        "value": "划定每车位的位置并编号",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "大型停车场",
+      "attribute": "标识设置",
+      "constraint": {
+        "operator": "建议",
+        "value": "设置明显标识",
+        "strictness": "可"
+      }
+    }
+  ],
+  "4.1.11": [
+    {
+      "object": "车库内道闸",
+      "attribute": "位置设计",
+      "constraint": {
+        "operator": "应",
+        "value": "合理设计位置",
+        "strictness": "应",
+        "condition": "避免交通阻滞"
+      }
+    }
+  ],
+  "4.2.1": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "以入库方式为划分标准",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "平入式",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "机动车由室外场地直接进入停车空间的形式",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.2.2": [
+    {
+      "object": "车辆出入口",
+      "attribute": "最小间距",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 15,
+        "strictness": "不应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "车辆出入口",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "与基地内部道路相接通",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "车辆出入口",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应符合",
+        "value": "本规范第3.1.6条",
+        "strictness": "应",
+        "condition": "直接通向城市道路时"
+      }
+    }
+  ],
+  "4.2.3": [
+    {
+      "object": "机动车库出入口",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "现行国家标准《民用建筑设计通则》GB50352的有关规定",
+        "strictness": "应",
+        "condition": "与基地道路连通"
+      }
+    }
+  ],
+  "4.2.4": [
+    {
+      "object": "本规范",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "保证出入口的畅通和安全",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "出入口",
+      "attribute": "单向行驶最小宽度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 4,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "结合坡道最小宽度要求及车辆出入口与外部场地道路关系"
+      }
+    },
+    {
+      "object": "出入口",
+      "attribute": "双向行驶最小宽度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 7,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "结合坡道最小宽度要求及车辆出入口与外部场地道路关系"
+      }
+    }
+  ],
+  "4.2.6": [
+    {
+      "object": "机动车库车道",
+      "attribute": "出、入方向设置",
+      "constraint": {
+        "operator": "应",
+        "value": "根据建筑的具体使用性质均衡设置",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "机动车库的车辆出入口和车道数量",
+      "attribute": "确定依据",
+      "constraint": {
+        "operator": "应",
+        "value": "与车库规模、高峰小时车流量和车辆进出的等候时间相关",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "高峰小时车流量",
+      "attribute": "与建筑类别关系",
+      "constraint": {
+        "operator": "应",
+        "value": "交通类建筑最大，居住类建筑最小",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "表4.2.6数据",
+      "attribute": "计算依据",
+      "constraint": {
+        "operator": "应",
+        "value": "等候车辆小于（或等于）3辆时运用排队理论建模计算，并根据相关实际工程实践经验确定",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "车道数量",
+      "attribute": "大于等于5时的出入口数量",
+      "constraint": {
+        "operator": "可",
+        "value": "采用交通模拟软件计算确定",
+        "strictness": "可",
+        "condition": "车道数量≥5"
+      }
+    },
+    {
+      "object": "多层车库每层的出入口及车道数量",
+      "attribute": "累计计算",
+      "constraint": {
+        "operator": "应",
+        "value": "按其所承受的机动车数量累计计算",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "共用车库的出入口设置",
+      "attribute": "适用建筑类别",
+      "constraint": {
+        "operator": "应",
+        "value": "按非居住类建筑设置",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "坡道式地下车库",
+      "attribute": "停车当量",
+      "constraint": {
+        "operator": "between",
+        "value": [
+          501,
+          1000
+        ],
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "坡道式地下车库",
+      "attribute": "机动车出入口数量",
+      "constraint": {
+        "operator": "≥",
+        "value": 2,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "非居住类建筑出入口车道数量",
+      "attribute": "数量要求",
+      "constraint": {
+        "operator": "≥",
+        "value": 4,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "居住类建筑出入口车道数量",
+      "attribute": "数量要求",
+      "constraint": {
+        "operator": "≥",
+        "value": 2,
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.2.7": [
+    {
+      "object": "小型车库",
+      "attribute": "出入口设置",
+      "constraint": {
+        "operator": "可设",
+        "value": "一个单车道",
+        "strictness": "可",
+        "condition": "停车当量小于25辆"
+      }
+    },
+    {
+      "object": "小型车库",
+      "attribute": "避让措施",
+      "constraint": {
+        "operator": "应采取",
+        "value": "进出车辆的避让措施",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.2.8": [
+    {
+      "object": "机动车库的人员出入口与车辆出入口",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应分开独立设置",
+        "value": "独立设置",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "采用升降梯作为车辆出入口的机动车库",
+      "attribute": "乘客电梯设置要求",
+      "constraint": {
+        "operator": "必须单独设置",
+        "value": "乘客电梯",
+        "strictness": "必须"
+      }
+    },
+    {
+      "object": "机动车升降梯",
+      "attribute": "人员使用限制",
+      "constraint": {
+        "operator": "应设置",
+        "value": "禁止人员单独进入警示牌等标识",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "机动车升降梯",
+      "attribute": "使用权限",
+      "constraint": {
+        "operator": "可以",
+        "value": "驾驶员和乘客随车进入",
+        "strictness": "可"
+      }
+    }
+  ],
+  "4.2.9": [
+    {
+      "object": "平入式机动车库",
+      "attribute": "室内外地坪高差",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 150,
+        "strictness": "应",
+        "unit": "mm",
+        "condition": "防止雨水倒灌"
+      }
+    },
+    {
+      "object": "平入式机动车库",
+      "attribute": "室内外地坪高差",
+      "constraint": {
+        "operator": "建议小于",
+        "value": 300,
+        "strictness": "建议",
+        "unit": "mm",
+        "condition": "避免设置超过2m长的坡道"
+      }
+    },
+    {
+      "object": "平入式机动车库出入口",
+      "attribute": "与室外道路的距离",
+      "constraint": {
+        "operator": "应",
+        "value": "一个车长的距离",
+        "strictness": "应",
+        "condition": "保证安全"
+      }
+    },
+    {
+      "object": "平入式出入口车库大门",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "独立设置",
+        "strictness": "应",
+        "condition": "使用上的舒适性要求"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "针对地面平入式机动车库设计中的问题",
+        "strictness": "应",
+        "condition": "在坡道式机动车库一节的基础上"
+      }
+    }
+  ],
+  "4.2.11": [
+    {
+      "object": "升降梯机动车库",
+      "attribute": "设计选用",
+      "constraint": {
+        "operator": "应",
+        "value": "根据机动车的外形尺寸、重量及停车要求和特点，并考虑使用的安全性，选用不同的类别与型号",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "小型机动车库",
+      "attribute": "停车数量",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 50,
+        "unit": "辆",
+        "strictness": "不应",
+        "condition": "设置机动车坡道有困难时"
+      }
+    },
+    {
+      "object": "出入口类型",
+      "attribute": "符合",
+      "constraint": {
+        "operator": "应",
+        "value": "防火规范",
+        "strictness": "应",
+        "condition": "设置机动车坡道有困难时"
+      }
+    },
+    {
+      "object": "升降梯式车库",
+      "attribute": "出入车辆交通组织",
+      "constraint": {
+        "operator": "应",
+        "value": "合理组织交通，避免交叉",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "升降梯式出入口",
+      "attribute": "操纵按钮设置",
+      "constraint": {
+        "operator": "应设置",
+        "value": "在驾驶室内可触及的部位设置控制升降梯的操纵按钮",
+        "strictness": "应",
+        "condition": "为节省进出库的时间要求车内驾驶员不下车就可操纵电梯"
+      }
+    },
+    {
+      "object": "升降梯平台",
+      "attribute": "安全措施",
+      "constraint": {
+        "operator": "应设置",
+        "value": "护栏和防坠落措施",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.3.1": [
+    {
+      "object": "车库",
+      "attribute": "划分",
+      "constraint": {
+        "operator": "应",
+        "value": "分为出入口和停车区域两部分",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "停车区域",
+      "attribute": "划分",
+      "constraint": {
+        "operator": "应",
+        "value": "分为停车位和通车道两部分",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.3.2": [
+    {
+      "object": "停车区域的停车方式",
+      "attribute": "排列方式",
+      "constraint": {
+        "operator": "应",
+        "value": "紧凑",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "停车区域的停车方式",
+      "attribute": "通道设计",
+      "constraint": {
+        "operator": "应",
+        "value": "短捷",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "停车区域的停车方式",
+      "attribute": "出入效率",
+      "constraint": {
+        "operator": "应",
+        "value": "迅速",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "停车区域的停车方式",
+      "attribute": "安全性",
+      "constraint": {
+        "operator": "应",
+        "value": "保证安全",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "停车区域的停车方式",
+      "attribute": "与柱网协调性",
+      "constraint": {
+        "operator": "应",
+        "value": "与柱网相协调",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "停车区域的停车方式",
+      "attribute": "进出要求",
+      "constraint": {
+        "operator": "应",
+        "value": "满足一次进出停车位要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.3.3": [
+    {
+      "object": "斜列式停车方式",
+      "attribute": "角度选择",
+      "constraint": {
+        "operator": "可选择",
+        "value": [
+          "30°",
+          "45°",
+          "60°"
+        ],
+        "strictness": "可",
+        "unit": "度",
+        "condition": "常用且具有代表性"
+      }
+    },
+    {
+      "object": "停车方式设计",
+      "attribute": "车位与柱子间距",
+      "constraint": {
+        "operator": "应",
+        "value": "间距",
+        "strictness": "应",
+        "condition": "各种停车方式设计时"
+      }
+    },
+    {
+      "object": "斜列式停车方式",
+      "attribute": "停放方式",
+      "constraint": {
+        "operator": "可采用",
+        "value": "图14所示的可能性布局",
+        "strictness": "可",
+        "condition": "根据具体情况"
+      }
+    }
+  ],
+  "4.3.5": [
+    {
+      "object": "环形通车道",
+      "attribute": "最小内半径",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 3.0,
+        "strictness": "不应",
+        "unit": "m",
+        "condition": "适用于微型车和小型车"
+      }
+    }
+  ],
+  "4.3.6": [
+    {
+      "object": "停车区域",
+      "attribute": "净高",
+      "constraint": {
+        "operator": "不应小于",
+        "value": "本规范第4.2.5条规定的出入口及坡道处净高要求",
+        "strictness": "不应"
+      }
+    }
+  ],
+  "4.3.7": [
+    {
+      "object": "多层车库停车区域",
+      "attribute": "类型划分",
+      "constraint": {
+        "operator": "应",
+        "value": [
+          "平楼板式",
+          "错层式",
+          "斜楼板式"
+        ],
+        "strictness": "应",
+        "condition": "根据基地形状和尺寸及停车要求和特点"
+      }
+    },
+    {
+      "object": "错层式停车区域",
+      "attribute": "楼板标高错开方式",
+      "constraint": {
+        "operator": "应",
+        "value": "垂直错开半层",
+        "strictness": "应",
+        "condition": "形成两部分停车区域"
+      }
+    },
+    {
+      "object": "斜楼板式停车区域",
+      "attribute": "楼面倾斜和坡道功能",
+      "constraint": {
+        "operator": "应",
+        "value": "倾斜并兼作楼层间行驶坡道",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.3.8": [
+    {
+      "object": "两坡道间中心距",
+      "attribute": "尺寸",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 13.7,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "适用于小型车，中型、大型车需按车型加大"
+      }
+    },
+    {
+      "object": "三段错层式停车区域",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "设行车标志并采取具体措施",
+        "strictness": "应",
+        "condition": "中段与左右均有坡道且通车道较多"
+      }
+    },
+    {
+      "object": "楼面叠交",
+      "attribute": "高度",
+      "constraint": {
+        "operator": "不应超过",
+        "value": 1.5,
+        "strictness": "不应",
+        "unit": "m",
+        "condition": "仅适用于小轿车，方形面包车不适用"
+      }
+    }
+  ],
+  "4.3.9": [
+    {
+      "object": "斜楼板停车区域",
+      "attribute": "坡道坡度",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 5,
+        "strictness": "不应",
+        "unit": "%"
+      }
+    },
+    {
+      "object": "停车位与通车道",
+      "attribute": "夹角",
+      "constraint": {
+        "operator": "应大于等于",
+        "value": 60,
+        "strictness": "应",
+        "unit": "°"
+      }
+    }
+  ],
+  "4.3.10": [
+    {
+      "object": "斜楼板式停车区域",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应设",
+        "value": "转向中间通车道",
+        "strictness": "应",
+        "condition": "当为特大、大型车库时"
+      }
+    },
+    {
+      "object": "斜楼板式停车区域",
+      "attribute": "构造措施",
+      "constraint": {
+        "operator": "可设",
+        "value": "螺旋式坡道",
+        "strictness": "可",
+        "condition": "当行车高峰有堵车现象时"
+      }
+    }
+  ],
+  "4.3.11": [
+    {
+      "object": "修理车位",
+      "attribute": "布置方式",
+      "constraint": {
+        "operator": "应",
+        "value": "集中布置",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "修理车位",
+      "attribute": "符合标准",
+      "constraint": {
+        "operator": "应",
+        "value": "现行国家标准《汽车库、修车库、停车场设计防火规范》GB50067的规定",
+        "strictness": "应",
+        "condition": "设有修理车位时"
+      }
+    }
+  ],
+  "4.4.1": [
+    {
+      "object": "车库出入口和坡道处",
+      "attribute": "构造措施",
+      "constraint": {
+        "operator": "应",
+        "value": "多种",
+        "strictness": "应",
+        "condition": "防止雨水倒灌"
+      }
+    }
+  ],
+  "4.4.2": [
+    {
+      "object": "截水沟",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "宜设置",
+        "value": "截水沟",
+        "strictness": "宜",
+        "condition": "通往地下的坡道低端"
+      }
+    },
+    {
+      "object": "截水沟",
+      "attribute": "增设要求",
+      "constraint": {
+        "operator": "应增设",
+        "value": "截水沟",
+        "strictness": "应",
+        "condition": "地下坡道的敞开段无遮雨设施且位于坡道敞开段的较低处"
+      }
+    }
+  ],
+  "4.4.3": [
+    {
+      "object": "机动车库内楼地面",
+      "attribute": "面层材料",
+      "constraint": {
+        "operator": "应",
+        "value": "经久耐用和易于清洗",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "机动车库内楼地面",
+      "attribute": "排水设计",
+      "constraint": {
+        "operator": "应",
+        "value": "做排水设计",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "一般车库",
+      "attribute": "排水坡度",
+      "constraint": {
+        "operator": "不应",
+        "value": "硬性规定",
+        "strictness": "不应",
+        "condition": "考虑到1%的坡度实施有难度且地面有水情况非经常出现"
+      }
+    },
+    {
+      "object": "敞开式车库、洗车区域的停车区域",
+      "attribute": "排水坡度",
+      "constraint": {
+        "operator": "应",
+        "value": "满足排水坡度的规定",
+        "strictness": "应",
+        "condition": "有排水要求的情况下"
+      }
+    }
+  ],
+  "4.4.4": [
+    {
+      "object": "库内车辆行驶",
+      "attribute": "车速",
+      "constraint": {
+        "operator": "应",
+        "value": "限制车速",
+        "strictness": "应",
+        "unit": "",
+        "condition": "为确保行车安全，控制车速"
+      }
+    }
+  ],
+  "4.4.5": [
+    {
+      "object": "车库内通车道与坡道面层",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "防滑措施",
+        "strictness": "应",
+        "condition": "为使机动车安全行驶并防止滑坡"
+      }
+    },
+    {
+      "object": "柱子、扶栏等",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "必要时应",
+        "value": "防撞措施",
+        "strictness": "应",
+        "condition": "为保障行车安全和结构安全"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "设置必要的行车标志",
+        "strictness": "应",
+        "condition": "为了行车安全和便于管理"
+      }
+    }
+  ],
+  "4.4.6": [
+    {
+      "object": "车轮挡",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "宜",
+        "value": "设置",
+        "strictness": "可"
+      }
+    },
+    {
+      "object": "车轮挡",
+      "attribute": "位置与尺寸",
+      "constraint": {
+        "operator": "应",
+        "value": "与机动车前悬或后悬的尺寸有关",
+        "strictness": "应",
+        "condition": "较典型存放机动车的上述尺寸"
+      }
+    },
+    {
+      "object": "车轮挡",
+      "attribute": "结构设置",
+      "constraint": {
+        "operator": "应",
+        "value": "断开或下部漏空",
+        "strictness": "应",
+        "condition": "当在每一个车位内通长时会阻碍地面排水"
+      }
+    }
+  ],
+  "4.4.7": [
+    {
+      "object": "通往地下的机动车坡道",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "设置防雨和防止雨水倒灌至地下车库的设施",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "敞开式车库及有排水要求的停车区域楼地面",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "采取防水措施",
+        "strictness": "应",
+        "condition": "有排水要求的停车区域"
+      }
+    }
+  ],
+  "4.4.8": [
+    {
+      "object": "通往车库的出入口和坡道的上方",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "防坠落物设施",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.4.9": [
+    {
+      "object": "库外直坡道",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "采用防雪和防滑措施",
+        "strictness": "应",
+        "condition": "严寒地区"
+      }
+    },
+    {
+      "object": "库外直坡道",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "可",
+        "value": "采取地埋融雪融冰措施",
+        "strictness": "可",
+        "condition": "严寒地区"
+      }
+    }
+  ],
+  "4.4.10": [
+    {
+      "object": "坡道两侧",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "设护栏",
+        "strictness": "应",
+        "condition": "如无墙体"
+      }
+    },
+    {
+      "object": "护栏",
+      "attribute": "高度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 1.2,
+        "strictness": "不应",
+        "unit": "m",
+        "condition": "除保证行车安全外，还应遮挡驾驶者对车库外四周建筑物的视线"
+      }
+    }
+  ],
+  "5.1.1": [
+    {
+      "object": "机械式机动车库",
+      "attribute": "分类",
+      "constraint": {
+        "operator": "分为",
+        "value": [
+          "全自动机动车库",
+          "复式机动车库"
+        ],
+        "strictness": "应",
+        "unit": "",
+        "condition": ""
+      }
+    },
+    {
+      "object": "全自动机动车库",
+      "attribute": "特征",
+      "constraint": {
+        "operator": "应为",
+        "value": "室内无车道且无人员停留",
+        "strictness": "应",
+        "unit": "",
+        "condition": ""
+      }
+    },
+    {
+      "object": "全自动机动车库",
+      "attribute": "子分类",
+      "constraint": {
+        "operator": "包括",
+        "value": [
+          "垂直循环式（汽车上、下移动）",
+          "电梯提升式（汽车上、下、左、右移动）",
+          "高架仓储式（汽车上、下、左、右、前、后移动）"
+        ],
+        "strictness": "应",
+        "unit": "",
+        "condition": ""
+      }
+    },
+    {
+      "object": "复式机动车库",
+      "attribute": "特征",
+      "constraint": {
+        "operator": "应为",
+        "value": "室内有车道且有人员停留",
+        "strictness": "应",
+        "unit": "",
+        "condition": ""
+      }
+    },
+    {
+      "object": "复式机动车库",
+      "attribute": "子分类",
+      "constraint": {
+        "operator": "包括",
+        "value": [
+          "二层杠杆式",
+          "三层升降式",
+          "二/三层升降横移式"
+        ],
+        "strictness": "应",
+        "unit": "",
+        "condition": ""
+      }
+    }
+  ],
+  "5.1.2": [
+    {
+      "object": "机械式机动车库",
+      "attribute": "设计依据",
+      "constraint": {
+        "operator": "应",
+        "value": "根据建筑总布局和各种机械停车设备的运行特点及现行的有关规范进行设计",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "机械停车设备",
+      "attribute": "对建筑的要求",
+      "constraint": {
+        "operator": "应",
+        "value": "取得机械设备的供应单位提供的条件（包括建筑空间大小、荷载大小、连接方式、荷载作用位置、留沟、埋管等）",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑设计",
+      "attribute": "主要依据",
+      "constraint": {
+        "operator": "应",
+        "value": "根据机械设备的供应单位提供的条件",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "设计人员",
+      "attribute": "更改条件要求",
+      "constraint": {
+        "operator": "不应",
+        "value": "自行更改机械设备的供应单位提供的条件",
+        "strictness": "不应",
+        "condition": "当需要更改这些条件时"
+      }
+    }
+  ],
+  "5.1.3": [
+    {
+      "object": "规范表5.1.3",
+      "attribute": "组别代号来源",
+      "constraint": {
+        "operator": "应",
+        "value": "GB/T26559",
+        "strictness": "应",
+        "unit": null,
+        "condition": "机械停车设备行业分类"
+      }
+    },
+    {
+      "object": "机械停车库车辆类型",
+      "attribute": "分类标准",
+      "constraint": {
+        "operator": "应",
+        "value": "行业分类标准",
+        "strictness": "应",
+        "unit": null,
+        "condition": "与本规范表4.1.1的机动车型分类标准不同"
+      }
+    }
+  ],
+  "5.1.4": [
+    {
+      "object": "安全标志",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "现行国家标准《安全标志及其使用导则》GB2894的规定",
+        "strictness": "应",
+        "condition": "按现行国家标准"
+      }
+    }
+  ],
+  "5.1.5": [
+    {
+      "object": "操作位置",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应设于",
+        "value": "能观察到人及车的进出之处",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "操作位置",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应采取",
+        "value": "补救措施",
+        "strictness": "应",
+        "unit": null,
+        "condition": "当无法观察到人及车的进出时"
+      }
+    }
+  ],
+  "5.3.2": [],
+  "5.4.1": [
+    {
+      "object": "附建式机械式机动车库的支撑结构",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "宜",
+        "value": "与主体建筑的结构分开",
+        "strictness": "宜",
+        "unit": "",
+        "condition": ""
+      }
+    },
+    {
+      "object": "附建式机械式机动车库的支撑结构",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应采取",
+        "value": "减震、隔声措施",
+        "strictness": "应",
+        "unit": "",
+        "condition": "未与主体建筑结构分开时"
+      }
+    }
+  ],
+  "5.4.2": [
+    {
+      "object": "机械式停车设备",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "不得设置",
+        "value": "与车库无关的管线",
+        "strictness": "应",
+        "condition": "在机械式停车设备中"
+      }
+    },
+    {
+      "object": "车库通道等区域",
+      "attribute": "管线穿越要求",
+      "constraint": {
+        "operator": "可以穿越",
+        "value": "其他管线",
+        "strictness": "可",
+        "condition": "车库中的通道等区域"
+      }
+    }
+  ],
+  "6.1.1": [
+    {
+      "object": "电动轮椅车",
+      "attribute": "最高设计车速",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 18,
+        "strictness": "不应",
+        "unit": "km/h"
+      }
+    },
+    {
+      "object": "电动轮椅车",
+      "attribute": "车辆外廓尺寸",
+      "constraint": {
+        "operator": "不应大于",
+        "value": [
+          1.6,
+          0.75,
+          1.15
+        ],
+        "strictness": "不应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "轻便机动轮椅车",
+      "attribute": "汽油机名义排量",
+      "constraint": {
+        "operator": "小于等于",
+        "value": 50,
+        "strictness": "应",
+        "unit": "mL"
+      }
+    },
+    {
+      "object": "轻便机动轮椅车",
+      "attribute": "车辆外廓尺寸",
+      "constraint": {
+        "operator": "不应大于",
+        "value": [
+          2,
+          1,
+          1.2
+        ],
+        "strictness": "不应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "轻便机动轮椅车",
+      "attribute": "使用对象",
+      "constraint": {
+        "operator": "应",
+        "value": "专门供下肢残疾人使用",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "燃油、电动驱动的残疾人专用车",
+      "attribute": "发动机排量",
+      "constraint": {
+        "operator": "不超过",
+        "value": 50,
+        "strictness": "应",
+        "unit": "mL"
+      }
+    },
+    {
+      "object": "燃油、电动驱动的残疾人专用车",
+      "attribute": "设计最高时速",
+      "constraint": {
+        "operator": "不超过",
+        "value": 20,
+        "strictness": "应",
+        "unit": "km/h"
+      }
+    },
+    {
+      "object": "燃油、电动驱动的残疾人专用车",
+      "attribute": "车长",
+      "constraint": {
+        "operator": "不超过",
+        "value": 2,
+        "strictness": "应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "燃油、电动驱动的残疾人专用车",
+      "attribute": "车宽",
+      "constraint": {
+        "operator": "不超过",
+        "value": 0.8,
+        "strictness": "应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "燃油、电动驱动的残疾人专用车",
+      "attribute": "车高",
+      "constraint": {
+        "operator": "不超过",
+        "value": 1,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "不包括车篷"
+      }
+    }
+  ],
+  "6.1.2": [
+    {
+      "object": "二轮摩托车",
+      "attribute": "停放位置",
+      "constraint": {
+        "operator": "可",
+        "value": "非机动车库",
+        "strictness": "可",
+        "condition": "长宽高尺寸与非机动车相近且普遍存在停放情况"
+      }
+    },
+    {
+      "object": "二轮摩托车",
+      "attribute": "安全措施",
+      "constraint": {
+        "operator": "应采取",
+        "value": "通风及安全措施",
+        "strictness": "应",
+        "condition": "当停放在非机动车库时"
+      }
+    }
+  ],
+  "6.1.3": [
+    {
+      "object": "非机动车坡道",
+      "attribute": "设置位置",
+      "constraint": {
+        "operator": "不应小于",
+        "value": "地下二层",
+        "strictness": "不应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "地下停车层",
+      "attribute": "地坪与室外地坪高差",
+      "constraint": {
+        "operator": ">",
+        "value": 7,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "当高差大于7m时"
+      }
+    },
+    {
+      "object": "机械提升设施",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "电梯等机械提升设施",
+        "strictness": "应",
+        "unit": null,
+        "condition": "当地下停车层地坪与室外地坪高差大于7m时"
+      }
+    }
+  ],
+  "6.1.4": [
+    {
+      "object": "机动轮椅车、三轮车",
+      "attribute": "停放位置",
+      "constraint": {
+        "operator": "应",
+        "value": "地面层",
+        "strictness": "宜",
+        "unit": null,
+        "condition": "当条件允许时"
+      }
+    },
+    {
+      "object": "坡道",
+      "attribute": "最大纵坡",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 8,
+        "strictness": "应",
+        "unit": "%",
+        "condition": "当机动轮椅车需停放在其他楼层时"
+      }
+    },
+    {
+      "object": "坡道",
+      "attribute": "最大纵坡",
+      "constraint": {
+        "operator": "不应大于",
+        "value": 3,
+        "strictness": "应",
+        "unit": "%",
+        "condition": "当三轮车需停放在其他楼层时"
+      }
+    },
+    {
+      "object": "机械提升设施",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "设置电梯等机械提升设施",
+        "strictness": "应",
+        "unit": null,
+        "condition": "当条件限制需停放在其他楼层时"
+      }
+    }
+  ],
+  "6.2.1": [
+    {
+      "object": "地下室防火分区",
+      "attribute": "面积",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 500,
+        "strictness": "应",
+        "unit": "m²"
+      }
+    },
+    {
+      "object": "地下室防火分区",
+      "attribute": "面积",
+      "constraint": {
+        "operator": "可增加到",
+        "value": 1000,
+        "strictness": "可",
+        "unit": "m²",
+        "condition": "设有自动灭火系统时"
+      }
+    },
+    {
+      "object": "地下室可利用面积",
+      "attribute": "比例",
+      "constraint": {
+        "operator": "约为",
+        "value": 80,
+        "strictness": "应",
+        "unit": "%"
+      }
+    },
+    {
+      "object": "自行车公共停车场",
+      "attribute": "每个停车位面积",
+      "constraint": {
+        "operator": "between",
+        "value": [
+          1.5,
+          1.8
+        ],
+        "strictness": "宜",
+        "unit": "m²"
+      }
+    },
+    {
+      "object": "地下室防火分区",
+      "attribute": "计算基数",
+      "constraint": {
+        "operator": "采用",
+        "value": 500,
+        "strictness": "应",
+        "unit": "辆"
+      }
+    },
+    {
+      "object": "车辆出入口数量",
+      "attribute": "选取依据",
+      "constraint": {
+        "operator": "应按",
+        "value": "车库的非机动车总数量",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "多层车库每层出入口数量",
+      "attribute": "选取依据",
+      "constraint": {
+        "operator": "应按",
+        "value": "所承受的非机动车数量累计计算",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.2.2": [
+    {
+      "object": "合用坡道",
+      "attribute": "分隔措施",
+      "constraint": {
+        "operator": "应",
+        "value": "实体墙或隔离栏杆",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "合用坡道",
+      "attribute": "出地面后的分隔措施范围",
+      "constraint": {
+        "operator": "between",
+        "value": [
+          0,
+          7.5
+        ],
+        "strictness": "应",
+        "unit": "m"
+      }
+    }
+  ],
+  "6.2.3": [
+    {
+      "object": "自行车和电动自行车车库出入口",
+      "attribute": "净宽",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 1.8,
+        "strictness": "不应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "机动轮椅车和三轮车车库单向出入口",
+      "attribute": "净宽",
+      "constraint": {
+        "operator": "不应小于",
+        "value": "车宽+0.60",
+        "strictness": "不应",
+        "unit": "m",
+        "condition": "单向出入口"
+      }
+    }
+  ],
+  "6.2.4": [
+    {
+      "object": "自行车",
+      "attribute": "重量",
+      "constraint": {
+        "operator": "between",
+        "value": [
+          12,
+          16
+        ],
+        "strictness": "应",
+        "unit": "kg"
+      }
+    },
+    {
+      "object": "自行车",
+      "attribute": "出入口类型",
+      "constraint": {
+        "operator": "应",
+        "value": "踏步式出入口",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "其他非机动车",
+      "attribute": "重量",
+      "constraint": {
+        "operator": ">",
+        "value": 30,
+        "strictness": "应",
+        "unit": "kg"
+      }
+    },
+    {
+      "object": "其他非机动车",
+      "attribute": "出入口类型",
+      "constraint": {
+        "operator": "应",
+        "value": "坡道式出入口",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.2.5": [
+    {
+      "object": "自行车坡道梯级",
+      "attribute": "宽度",
+      "constraint": {
+        "operator": "等于",
+        "value": 0.4,
+        "strictness": "应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "自行车坡道梯级",
+      "attribute": "高度",
+      "constraint": {
+        "operator": "等于",
+        "value": 0.1,
+        "strictness": "应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "自行车坡道梯级",
+      "attribute": "步幅宽计算",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 0.6,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "b（宽）+2h（高）"
+      }
+    },
+    {
+      "object": "自行车坡道斜跑段",
+      "attribute": "梯级数量",
+      "constraint": {
+        "operator": "等于",
+        "value": 18,
+        "strictness": "应",
+        "unit": "个"
+      }
+    },
+    {
+      "object": "自行车坡道斜跑段",
+      "attribute": "水平长度",
+      "constraint": {
+        "operator": "等于",
+        "value": 6.8,
+        "strictness": "应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "符合",
+        "value": "《全国民用建筑工程设计技术措施/规划建筑景观》2009版第8.4.2条",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.2.6": [
+    {
+      "object": "本规范",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应",
+        "value": "参照国家标准《民用建筑设计通则》GB50352-2005第",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.3.1": [
+    {
+      "object": "大型非机动车库车辆",
+      "attribute": "分组设置",
+      "constraint": {
+        "operator": "应",
+        "value": "分组",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "大型非机动车库每组车辆",
+      "attribute": "当量停车数量",
+      "constraint": {
+        "operator": "<=",
+        "value": 500,
+        "strictness": "不应"
+      }
+    }
+  ],
+  "6.3.2": [
+    {
+      "object": "小型非机动车停车库",
+      "attribute": "设置管理用房",
+      "constraint": {
+        "operator": "不超过",
+        "value": 250,
+        "strictness": "可",
+        "unit": "辆",
+        "condition": "停车人相对固定，对车库很熟悉"
+      }
+    },
+    {
+      "object": "小型非机动车停车库",
+      "attribute": "设置管理用房",
+      "constraint": {
+        "operator": "超过",
+        "value": 250,
+        "strictness": "应",
+        "unit": "辆",
+        "condition": "容易产生停车混乱的情况"
+      }
+    },
+    {
+      "object": "车站、码头等客流量大的站点",
+      "attribute": "设置管理用房",
+      "constraint": {
+        "operator": "应",
+        "value": "必须设置",
+        "strictness": "应",
+        "condition": "人员流动较多"
+      }
+    },
+    {
+      "object": "医院、学校、商场等场所",
+      "attribute": "设置管理用房",
+      "constraint": {
+        "operator": "应",
+        "value": "必须设置",
+        "strictness": "应",
+        "condition": "人员流动较多"
+      }
+    },
+    {
+      "object": "管理用房",
+      "attribute": "设置打气设施",
+      "constraint": {
+        "operator": "宜",
+        "value": "设置",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.3.3": [
+    {
+      "object": "自行车停车方式",
+      "attribute": "停车方式",
+      "constraint": {
+        "operator": "可采取",
+        "value": "垂直式和斜列式",
+        "strictness": "可"
+      }
+    },
+    {
+      "object": "自行车停车位",
+      "attribute": "停车位宽度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 2.0,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "垂直排列且单排停车"
+      }
+    },
+    {
+      "object": "自行车停车位",
+      "attribute": "停车位宽度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 3.2,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "垂直排列且双排停车"
+      }
+    },
+    {
+      "object": "自行车停车位",
+      "attribute": "车辆横向间距",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 0.6,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "垂直排列"
+      }
+    },
+    {
+      "object": "自行车停车位",
+      "attribute": "停车位宽度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 1.7,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "斜排列且60°夹角单排停车"
+      }
+    },
+    {
+      "object": "自行车停车位",
+      "attribute": "停车位宽度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 3.0,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "斜排列且60°夹角双排停车"
+      }
+    },
+    {
+      "object": "自行车停车位",
+      "attribute": "停车位宽度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 1.4,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "斜排列且45°夹角单排停车"
+      }
+    },
+    {
+      "object": "自行车停车位",
+      "attribute": "停车位宽度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 2.4,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "斜排列且45°夹角双排停车"
+      }
+    },
+    {
+      "object": "自行车停车位",
+      "attribute": "停车位宽度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 1.0,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "斜排列且30°夹角单排停车"
+      }
+    },
+    {
+      "object": "自行车停车位",
+      "attribute": "停车位宽度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 1.8,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "斜排列且30°夹角双排停车"
+      }
+    },
+    {
+      "object": "通道宽度",
+      "attribute": "通道宽度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 1.5,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "垂直排列或斜排列且一侧停车"
+      }
+    },
+    {
+      "object": "通道宽度",
+      "attribute": "通道宽度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 2.6,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "垂直排列且两侧停车"
+      }
+    },
+    {
+      "object": "通道宽度",
+      "attribute": "通道宽度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 2.0,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "斜排列且30°或45°夹角两侧停车"
+      }
+    },
+    {
+      "object": "其他类型非机动车",
+      "attribute": "调整要求",
+      "constraint": {
+        "operator": "应",
+        "value": "按本表相应调整",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.3.4": [
+    {
+      "object": "自行车停车架",
+      "attribute": "净高",
+      "constraint": {
+        "operator": "应根据",
+        "value": "厂家和现行国家标准提供的数据",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "采用复式停车架的车库",
+      "attribute": "设计",
+      "constraint": {
+        "operator": "应",
+        "value": "根据厂家和现行国家标准提供的数据进行设计",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "不作",
+        "value": "统一规定",
+        "strictness": "不应"
+      }
+    }
+  ],
+  "6.4.1": [
+    {
+      "object": "非机动车库出入口上方",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "宜设有",
+        "value": "防坠落设施",
+        "strictness": "宜"
+      }
+    }
+  ],
+  "6.4.2": [
+    {
+      "object": "坡道",
+      "attribute": "形式",
+      "constraint": {
+        "operator": "不应",
+        "value": "开式",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "坡道",
+      "attribute": "反坡尺寸",
+      "constraint": {
+        "operator": "不应",
+        "value": "较小",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "防止雨水灌入地下室",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.4.3": [
+    {
+      "object": "多雨地区通往地下的坡道底端",
+      "attribute": "设置截水沟",
+      "constraint": {
+        "operator": "应",
+        "value": "截水沟",
+        "strictness": "应",
+        "condition": "多雨地区"
+      }
+    },
+    {
+      "object": "地下坡道敞开段的较低处",
+      "attribute": "设置截水沟",
+      "constraint": {
+        "operator": "应增加",
+        "value": "截水沟",
+        "strictness": "应",
+        "condition": "敞开段无遮雨设施时"
+      }
+    }
+  ],
+  "6.4.4": [
+    {
+      "object": "非机动车库出入口的坡道",
+      "attribute": "防滑措施",
+      "constraint": {
+        "operator": "应",
+        "value": "防滑措施",
+        "strictness": "应"
+      }
+    }
+  ],
+  "6.4.5": [
+    {
+      "object": "非机动车库室外坡道",
+      "attribute": "防雪和防滑措施",
+      "constraint": {
+        "operator": "应采取",
+        "value": "防雪和防滑措施",
+        "strictness": "应",
+        "condition": "严寒和寒冷地区"
+      }
+    }
+  ],
+  "6.4.6": [
+    {
+      "object": "非机动车库出入口",
+      "attribute": "设置措施",
+      "constraint": {
+        "operator": "可采用",
+        "value": "设双道门或热风幕",
+        "strictness": "可",
+        "condition": "严寒地区有采暖设施"
+      }
+    }
+  ],
+  "7.1.1": [
+    {
+      "object": "车库",
+      "attribute": "吊顶设置",
+      "constraint": {
+        "operator": "不应",
+        "value": "设置吊顶",
+        "strictness": "不应",
+        "condition": "一般情况"
+      }
+    },
+    {
+      "object": "设备管道",
+      "attribute": "敷设位置",
+      "constraint": {
+        "operator": "可",
+        "value": "敷设于吊顶内",
+        "strictness": "可",
+        "condition": "当车库有吊顶时"
+      }
+    },
+    {
+      "object": "管道及电气线槽",
+      "attribute": "布置方式",
+      "constraint": {
+        "operator": "应",
+        "value": "排列整齐",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "管道及电气线槽",
+      "attribute": "布置方式",
+      "constraint": {
+        "operator": "宜",
+        "value": "明设",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "管道",
+      "attribute": "标识要求",
+      "constraint": {
+        "operator": "应",
+        "value": "用不同颜色和符号标明管道种类和介质流向",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "各专业管道",
+      "attribute": "布置管理",
+      "constraint": {
+        "operator": "应",
+        "value": "汇总协调，按序排列整齐并做标识",
+        "strictness": "应",
+        "condition": "当车库有吊顶时"
+      }
+    }
+  ],
+  "7.2.1": [
+    {
+      "object": "机动车库",
+      "attribute": "是否设置建筑给水排水",
+      "constraint": {
+        "operator": "应",
+        "value": "设置给水排水设施",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "小型非机动车库",
+      "attribute": "是否设置建筑给水排水",
+      "constraint": {
+        "operator": "不应",
+        "value": "设置给水排水设施",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "车库",
+      "attribute": "灭火设施的设置",
+      "constraint": {
+        "operator": "应",
+        "value": "包括消火栓、自动喷水设施及建筑灭火器等",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "车库用水",
+      "attribute": "用水量",
+      "constraint": {
+        "operator": "根据",
+        "value": "现行国家标准《建筑给水排水设计规范》GB50015",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "冲洗用水",
+      "attribute": "优先采用",
+      "constraint": {
+        "operator": "宜",
+        "value": "中水",
+        "strictness": "可"
+      }
+    }
+  ],
+  "7.2.2": [
+    {
+      "object": "机动车库",
+      "attribute": "消防用水及灭火设施",
+      "constraint": {
+        "operator": "执行",
+        "value": "现行国家标准《汽车库、修车库、停车场设计防火规范》GB50067的规定",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "独立存放摩托车的非机动车库",
+      "attribute": "消防用水及灭火设施",
+      "constraint": {
+        "operator": "执行",
+        "value": "现行国家标准《汽车库、修车库、停车场设计防火规范》GB50067的规定",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "非机动车库内",
+      "attribute": "消防用水及灭火设施",
+      "constraint": {
+        "operator": "执行",
+        "value": "其他现行国家相关规范的规定",
+        "strictness": "应"
+      }
+    }
+  ],
+  "7.2.3": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应符合",
+        "value": "可能产生冰冻的车库（包括敞开式车库、严寒地区、寒冷地区无采暖车库及南方非采暖地区车库入口等部位）",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "给水排水管道",
+      "attribute": "防冻措施",
+      "constraint": {
+        "operator": "应采取",
+        "value": "防冻措施",
+        "strictness": "应",
+        "unit": null,
+        "condition": "在可能产生冰冻的车库敷设时"
+      }
+    },
+    {
+      "object": "消防给水管",
+      "attribute": "防冻措施",
+      "constraint": {
+        "operator": "应采取",
+        "value": "防冻措施",
+        "strictness": "应",
+        "unit": null,
+        "condition": "在可能产生冰冻的车库设置时"
+      }
+    }
+  ],
+  "7.2.4": [
+    {
+      "object": "排水设施",
+      "attribute": "能力",
+      "constraint": {
+        "operator": "应满足",
+        "value": "排放落入的雨水流量",
+        "strictness": "应",
+        "condition": "否则会造成最底层停车位积水，影响使用"
+      }
+    }
+  ],
+  "7.2.5": [
+    {
+      "object": "机动车库楼地面排水系统",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "按停车层设置",
+        "strictness": "应",
+        "condition": "防止排水通过坡道进入下层"
+      }
+    },
+    {
+      "object": "排水点",
+      "attribute": "服务半径",
+      "constraint": {
+        "operator": "不应超过",
+        "value": 20,
+        "strictness": "不应",
+        "unit": "m"
+      }
+    },
+    {
+      "object": "车库排水方式",
+      "attribute": "选择要求",
+      "constraint": {
+        "operator": "应",
+        "value": "根据车库建筑布局、地面做法、排水条件、使用要求和管理模式选择地漏、排水沟及集水坑等排水方式或混合采用",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "排水沟",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "不得",
+        "value": "跨越防火分区",
+        "strictness": "不应",
+        "condition": "采用排水沟排水时"
+      }
+    },
+    {
+      "object": "地漏管径",
+      "attribute": "尺寸",
+      "constraint": {
+        "operator": "不应小于",
+        "value": "DN100",
+        "strictness": "不应",
+        "condition": "采用地漏排水时"
+      }
+    },
+    {
+      "object": "大型非机动车库",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "可",
+        "value": "参照本条执行",
+        "strictness": "可",
+        "condition": "设有给水排水及消防给水设施时"
+      }
+    }
+  ],
+  "7.2.6": [
+    {
+      "object": "洗车排水",
+      "attribute": "排水处理",
+      "constraint": {
+        "operator": "应",
+        "value": "设隔油沉淀池处理",
+        "strictness": "应",
+        "condition": "排入室外污水管网前"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "适用于",
+        "value": "机动车清洗区域排水系统设计",
+        "strictness": "应"
+      }
+    }
+  ],
+  "7.2.7": [
+    {
+      "object": "机械式立体车库",
+      "attribute": "排水设施设置",
+      "constraint": {
+        "operator": "应",
+        "value": "地漏、排水沟、集水坑及排水泵等",
+        "strictness": "应",
+        "condition": "最下层托板底部"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "符合",
+        "value": "机械式停车库内存在管道事故排水、试验排水及检修排水的情况",
+        "strictness": "应",
+        "condition": "当设置消防给水管道时"
+      }
+    }
+  ],
+  "7.3.1": [
+    {
+      "object": "特大、大、中型机动车库",
+      "attribute": "采暖系统设置",
+      "constraint": {
+        "operator": "应",
+        "value": "集中采暖系统",
+        "strictness": "应",
+        "condition": "位于严寒地区"
+      }
+    },
+    {
+      "object": "寒冷地区车库",
+      "attribute": "采暖设施设置",
+      "constraint": {
+        "operator": "宜",
+        "value": "采暖设施",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "停车库",
+      "attribute": "温度",
+      "constraint": {
+        "operator": "不低于",
+        "value": 5,
+        "unit": "°C",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "小型机动车库",
+      "attribute": "采暖方式",
+      "constraint": {
+        "operator": "可",
+        "value": "分散采暖",
+        "strictness": "可",
+        "condition": "有明显经济效益"
+      }
+    },
+    {
+      "object": "小型机动车库",
+      "attribute": "采暖方式",
+      "constraint": {
+        "operator": "不应",
+        "value": "明火采暖",
+        "strictness": "不应"
+      }
+    }
+  ],
+  "7.3.2": [
+    {
+      "object": "热空气幕",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "宜设",
+        "value": "热空气幕",
+        "strictness": "宜",
+        "condition": "采暖车库出入口处冷风侵入、冷风渗透容易造成车库内及出入口附近低于要求的温度"
+      }
+    },
+    {
+      "object": "热空气幕",
+      "attribute": "热源类型",
+      "constraint": {
+        "operator": "宜结合",
+        "value": "集中热源",
+        "strictness": "宜",
+        "condition": "由于电热空气幕耗电量大，且电能为高品位能源"
+      }
+    }
+  ],
+  "7.3.3": [
+    {
+      "object": "机动车库及非机动车库摩托车停车区域",
+      "attribute": "稀释废气的标准",
+      "constraint": {
+        "operator": "应",
+        "value": "以一氧化碳为主",
+        "strictness": "应",
+        "unit": null,
+        "condition": "当一氧化碳稀释到安全浓度时，其他有害成分亦达到安全浓度"
+      }
+    },
+    {
+      "object": "一氧化碳浓度",
+      "attribute": "平均浓度",
+      "constraint": {
+        "operator": "不超过",
+        "value": 50,
+        "strictness": "应",
+        "unit": "ppm",
+        "condition": "美国工业卫生局许可标准"
+      }
+    },
+    {
+      "object": "一氧化碳浓度",
+      "attribute": "最大浓度",
+      "constraint": {
+        "operator": "不超过",
+        "value": 100,
+        "strictness": "应",
+        "unit": "ppm",
+        "condition": "持续时间不超过1小时（美国工业卫生局许可标准）"
+      }
+    },
+    {
+      "object": "一氧化碳浓度",
+      "attribute": "短时间接触容许浓度",
+      "constraint": {
+        "operator": "不超过",
+        "value": 30,
+        "strictness": "应",
+        "unit": "mg/m³",
+        "condition": "依据我国《工业企业设计卫生标准》GBZ1"
+      }
+    },
+    {
+      "object": "机械式机动车库内",
+      "attribute": "局部排风设置",
+      "constraint": {
+        "operator": "应设",
+        "value": "局部排风",
+        "strictness": "应",
+        "unit": null,
+        "condition": "存在积留废气和汽油蒸汽时"
+      }
+    }
+  ],
+  "7.3.4": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "针对",
+        "value": "机动车库",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "机动车库机械排风量",
+      "attribute": "换气次数法",
+      "constraint": {
+        "operator": "按",
+        "value": "6次/h",
+        "strictness": "应",
+        "unit": "次/h",
+        "condition": "机动车出入较频繁的商业类等建筑"
+      }
+    },
+    {
+      "object": "机动车库机械排风量",
+      "attribute": "换气次数法",
+      "constraint": {
+        "operator": "按",
+        "value": "5次/h",
+        "strictness": "应",
+        "unit": "次/h",
+        "condition": "机动车出入一般的普通建筑"
+      }
+    },
+    {
+      "object": "机动车库机械排风量",
+      "attribute": "换气次数法",
+      "constraint": {
+        "operator": "按",
+        "value": "4次/h",
+        "strictness": "应",
+        "unit": "次/h",
+        "condition": "机动车出入频率较低的住宅类等建筑"
+      }
+    },
+    {
+      "object": "机动车库机械排风量",
+      "attribute": "换气体积计算",
+      "constraint": {
+        "operator": "按",
+        "value": "实际高度",
+        "strictness": "应",
+        "unit": "m",
+        "condition": "层高<3m"
+      }
+    },
+    {
+      "object": "机动车库机械排风量",
+      "attribute": "换气体积计算",
+      "constraint": {
+        "operator": "按",
+        "value": "3m",
+        "strictness": "可",
+        "unit": "m",
+        "condition": "层高≥3m"
+      }
+    },
+    {
+      "object": "双层停放机动车的机动车库",
+      "attribute": "排风量计算方法",
+      "constraint": {
+        "operator": "宜采用",
+        "value": "单车排风量法",
+        "strictness": "可"
+      }
+    },
+    {
+      "object": "双层停放机动车的机动车库",
+      "attribute": "单车排风量",
+      "constraint": {
+        "operator": "按",
+        "value": "500m³/h",
+        "strictness": "应",
+        "unit": "m³/h",
+        "condition": "商业类等建筑"
+      }
+    },
+    {
+      "object": "双层停放机动车的机动车库",
+      "attribute": "单车排风量",
+      "constraint": {
+        "operator": "按",
+        "value": "400m³/h",
+        "strictness": "应",
+        "unit": "m³/h",
+        "condition": "普通建筑"
+      }
+    },
+    {
+      "object": "双层停放机动车的机动车库",
+      "attribute": "单车排风量",
+      "constraint": {
+        "operator": "按",
+        "value": "300m³/h",
+        "strictness": "应",
+        "unit": "m³/h",
+        "condition": "住宅类等建筑"
+      }
+    },
+    {
+      "object": "机动车库机械排风量",
+      "attribute": "计算方法",
+      "constraint": {
+        "operator": "应符合",
+        "value": "GB50736",
+        "strictness": "应"
+      }
+    }
+  ],
+  "7.3.5": [
+    {
+      "object": "机动车库内摩托车停车区域",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "本条规定",
+        "strictness": "应",
+        "condition": "摩托车按非机动车管理时"
+      }
+    },
+    {
+      "object": "摩托车停车区域",
+      "attribute": "通风量",
+      "constraint": {
+        "operator": "between",
+        "value": [
+          2,
+          4
+        ],
+        "strictness": "宜",
+        "unit": "次/h",
+        "condition": "综合考虑摩托车车型比例、车辆出入频率等因素"
+      }
+    }
+  ],
+  "7.3.6": [
+    {
+      "object": "机动车库送、排风系统",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "独立设置",
+        "strictness": "应",
+        "condition": "避免有害气体或火灾从通风系统引入主体建筑部分"
+      }
+    },
+    {
+      "object": "机动车库通风系统",
+      "attribute": "与其他通风系统合用时的设置要求",
+      "constraint": {
+        "operator": "应满足",
+        "value": "防火及安全卫生要求",
+        "strictness": "应",
+        "condition": "当与其他通风系统合用时"
+      }
+    }
+  ],
+  "7.3.7": [
+    {
+      "object": "车库的送排风系统",
+      "attribute": "气流分布",
+      "constraint": {
+        "operator": "应",
+        "value": "均匀",
+        "strictness": "应",
+        "condition": "由于机动车排出的大部分废气密度较空气大"
+      }
+    },
+    {
+      "object": "新鲜空气的送风口",
+      "attribute": "设置位置",
+      "constraint": {
+        "operator": "设在",
+        "value": "主要通道",
+        "strictness": "可"
+      }
+    }
+  ],
+  "7.3.8": [
+    {
+      "object": "送、排风机",
+      "attribute": "选用方式",
+      "constraint": {
+        "operator": "应",
+        "value": "多台并联或变频调速",
+        "strictness": "应",
+        "condition": "当车辆出入频率小于设计时"
+      }
+    }
+  ],
+  "7.4.1": [
+    {
+      "object": "特大型和大型车库",
+      "attribute": "负荷等级",
+      "constraint": {
+        "operator": "应",
+        "value": "一级负荷供电",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "附建式车库",
+      "attribute": "设置范围",
+      "constraint": {
+        "operator": "应",
+        "value": "包括停车位、行车道、管理室等",
+        "strictness": "应",
+        "unit": null,
+        "condition": "仅设置零星停车间时，不在此列"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "结合各类车库特点，对特大型和大型车库提出负荷等级要求",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "车库内各类用电设备",
+      "attribute": "负荷等级",
+      "constraint": {
+        "operator": "应",
+        "value": "根据供电可靠性要求确定",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    }
+  ],
+  "7.4.2": [
+    {
+      "object": "车库",
+      "attribute": "低压配电室设置",
+      "constraint": {
+        "operator": "建议设置",
+        "value": "低压配电室",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "车库",
+      "attribute": "低压配电室与管理室合用",
+      "constraint": {
+        "operator": "可",
+        "value": "与管理室合用",
+        "strictness": "可"
+      }
+    },
+    {
+      "object": "车库供电系统设计",
+      "attribute": "符合规范",
+      "constraint": {
+        "operator": "符合",
+        "value": "《民用建筑电气设计规范》JGJ16",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "照明回路划分",
+      "attribute": "设计要求",
+      "constraint": {
+        "operator": "应",
+        "value": "方便使用、具备灵活性、为节能创造条件",
+        "strictness": "应"
+      }
+    }
+  ],
+  "7.4.3": [
+    {
+      "object": "本规范",
+      "attribute": "基本原则",
+      "constraint": {
+        "operator": "应",
+        "value": "亮度均匀和避免眩光",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "通道上灯具的长轴方向",
+      "attribute": "方向",
+      "constraint": {
+        "operator": "应",
+        "value": "与车辆行驶方向相一致",
+        "strictness": "应",
+        "condition": "避免行车时的眩光干扰"
+      }
+    },
+    {
+      "object": "主要使用空间的照明标准值",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应",
+        "value": "《建筑照明设计标准》GB50034表7.4.3",
+        "strictness": "应"
+      }
+    }
+  ],
+  "7.4.4": [
+    {
+      "object": "应急照明",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "设置",
+        "strictness": "应",
+        "condition": "事故状况下人员顺利疏散"
+      }
+    },
+    {
+      "object": "应急照明设计",
+      "attribute": "符合条款",
+      "constraint": {
+        "operator": "应",
+        "value": [
+          "现行国家标准《汽车库、修车库、停车库设计防火规范》GB50067",
+          "现行国家标准《建筑设计防火规范》GB50016"
+        ],
+        "strictness": "应"
+      }
+    }
+  ],
+  "7.4.5": [
+    {
+      "object": "地下的坡道式机动车库出入口处",
+      "attribute": "过渡照明设计",
+      "constraint": {
+        "operator": "应",
+        "value": "符合《地下建筑照明设计标准》CECS45的相关规定",
+        "strictness": "应",
+        "condition": "因从亮到暗和从暗到亮的视觉适应过程"
+      }
+    },
+    {
+      "object": "地下的坡道式机动车库",
+      "attribute": "出入口照明设置",
+      "constraint": {
+        "operator": "应",
+        "value": "设置过渡照明",
+        "strictness": "应",
+        "condition": "在出入口处"
+      }
+    }
+  ],
+  "7.4.6": [
+    {
+      "object": "车库内停车区域",
+      "attribute": "控制方式",
+      "constraint": {
+        "operator": "应",
+        "value": "集中控制",
+        "strictness": "应",
+        "condition": "方便维护、管理及节能"
+      }
+    },
+    {
+      "object": "特大型和大型车库",
+      "attribute": "控制方式",
+      "constraint": {
+        "operator": "应",
+        "value": "智能控制",
+        "strictness": "应",
+        "condition": "节能效果明显"
+      }
+    }
+  ],
+  "7.4.7": [
+    {
+      "object": "机械式车库",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应设",
+        "value": "相应的灯和插座",
+        "strictness": "应",
+        "condition": "为了方便检查和维修"
+      }
+    }
+  ],
+  "7.4.8": [
+    {
+      "object": "机动车库",
+      "attribute": "电源插座配置",
+      "constraint": {
+        "operator": "可配置",
+        "value": [
+          "36V",
+          "220V",
+          "380V"
+        ],
+        "strictness": "可",
+        "unit": "V",
+        "condition": "根据业主的保养工艺要求"
+      }
+    },
+    {
+      "object": "非机动车库",
+      "attribute": "电源插座设置",
+      "constraint": {
+        "operator": "应设置",
+        "value": "电源插座",
+        "strictness": "应",
+        "condition": "为方便使用"
+      }
+    },
+    {
+      "object": "机动车库",
+      "attribute": "停放电动汽车",
+      "constraint": {
+        "operator": "不应",
+        "value": "停放电动汽车",
+        "strictness": "不应",
+        "condition": "由于电动汽车目前尚未普遍使用"
+      }
+    },
+    {
+      "object": "运营非机动车库",
+      "attribute": "充电服务",
+      "constraint": {
+        "operator": "不应",
+        "value": "提供充电服务",
+        "strictness": "不应",
+        "condition": "由于电动自行车、电动三轮车防盗（特别是电池）和计费问题"
+      }
+    },
+    {
+      "object": "充电设施",
+      "attribute": "规范符合性",
+      "constraint": {
+        "operator": "应符合",
+        "value": "《爆炸和火灾危险环境电力装置设计规范》GB50058等其他现行国家相关规范",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "不考虑",
+        "value": "电动汽车停放",
+        "strictness": "不应",
+        "condition": "本次规范修编"
+      }
+    }
+  ],
+  "7.4.9": [
+    {
+      "object": "特大、大、中型机动车库",
+      "attribute": "消防控制中心设置",
+      "constraint": {
+        "operator": "应",
+        "value": "设消防控制中心",
+        "strictness": "应",
+        "condition": "为利于管理"
+      }
+    },
+    {
+      "object": "机动车库火灾自动报警和自动灭火系统",
+      "attribute": "执行标准",
+      "constraint": {
+        "operator": "应",
+        "value": "现行国家标准《汽车库、修车库、停车场设计防火规范》GB50067",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "机动车库火灾自动报警和自动灭火系统",
+      "attribute": "执行标准",
+      "constraint": {
+        "operator": "应",
+        "value": "现行国家标准《建筑设计防火规范》GB50016",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "机动车库火灾自动报警和自动灭火系统",
+      "attribute": "执行标准",
+      "constraint": {
+        "operator": "应",
+        "value": "现行国家标准《火灾自动报警系统设计规范》GB50116",
+        "strictness": "应"
+      }
+    }
+  ],
+  "7.4.10": [
+    {
+      "object": "附建式车库",
+      "attribute": "系统集成",
+      "constraint": {
+        "operator": "可",
+        "value": "集成在建筑物内的各智能化管理系统",
+        "strictness": "可",
+        "unit": null,
+        "condition": null
+      }
+    },
+    {
+      "object": "独立设置的车库",
+      "attribute": "智能化系统设置",
+      "constraint": {
+        "operator": "应",
+        "value": "根据停车数量和使用要求适当选择设置",
+        "strictness": "应",
+        "unit": null,
+        "condition": "停车数量和使用要求"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "适用于",
+        "value": [
+          "附建式车库",
+          "独立设置的车库"
+        ],
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    }
+  ],
+  "7.4.11": [
+    {
+      "object": "机动车库管理系统",
+      "attribute": "配置要求",
+      "constraint": {
+        "operator": "应",
+        "value": "根据建筑类型不同进行差异化配置",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "机动车库内",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "应设置",
+        "value": "标志灯、导向灯",
+        "strictness": "应",
+        "condition": "根据行车需要"
+      }
+    },
+    {
+      "object": "机动车库出入口",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "宜设置",
+        "value": "指示机动车出入的信号灯和停车位指示灯",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "标志灯、导向灯、信号灯及停车位指示灯",
+      "attribute": "系统归属",
+      "constraint": {
+        "operator": "应纳入",
+        "value": "停车引导系统一并考虑",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.1.7": [
+    {
+      "object": "机动车库基地出入口",
+      "attribute": "交通组织和管理",
+      "constraint": {
+        "operator": "应",
+        "value": "设置减速安全设施",
+        "strictness": "应",
+        "unit": null,
+        "condition": "车流集中且容易发生交通事故"
+      }
+    },
+    {
+      "object": "道闸",
+      "attribute": "作用",
+      "constraint": {
+        "operator": "应",
+        "value": "起到减速安全设施的作用",
+        "strictness": "应",
+        "unit": null,
+        "condition": null
+      }
+    }
+  ],
+  "4.1.5": [
+    {
+      "object": "机动车与机动车、墙、柱、扶栏之间的净距",
+      "attribute": "确定依据",
+      "constraint": {
+        "operator": "应",
+        "value": "满足一次出车和防火要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "机动车",
+      "attribute": "平行停车时的纵向间距",
+      "constraint": {
+        "operator": "不应小于",
+        "value": [
+          1200,
+          2400
+        ],
+        "strictness": "不应",
+        "unit": "mm",
+        "condition": "平行停车时"
+      }
+    },
+    {
+      "object": "机动车",
+      "attribute": "横向间距",
+      "constraint": {
+        "operator": "不应小于",
+        "value": [
+          600,
+          800,
+          1000
+        ],
+        "strictness": "不应",
+        "unit": "mm",
+        "condition": "驾驶员开门进出需求"
+      }
+    },
+    {
+      "object": "其他尺寸",
+      "attribute": "要求",
+      "constraint": {
+        "operator": "应",
+        "value": "符合行车安全要求的最小尺寸",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "本规范",
+      "attribute": "与防火规范的关系",
+      "constraint": {
+        "operator": "应",
+        "value": "不发生矛盾",
+        "strictness": "应",
+        "condition": "与防火规范不一致时"
+      }
+    }
+  ],
+  "4.2.5": [
+    {
+      "object": "净高",
+      "attribute": "最小值",
+      "constraint": {
+        "operator": "不应小于",
+        "value": "表中值",
+        "strictness": "不应",
+        "condition": "未考虑设备和管道空间"
+      }
+    },
+    {
+      "object": "车高",
+      "attribute": "修改要求",
+      "constraint": {
+        "operator": "应",
+        "value": "符合车型尺寸的修改",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.2.10": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "适用于机动车停车库的设计",
+        "strictness": "应",
+        "condition": "包括单层、多层、高层和地上、地下停车库"
+      }
+    },
+    {
+      "object": "机动车停车库出入口",
+      "attribute": "坡道形式分类",
+      "constraint": {
+        "operator": "应",
+        "value": "采用直线坡道式、曲线坡道式（螺旋坡道式为其特殊形式）或组合式",
+        "strictness": "应",
+        "condition": "根据基地形状和尺寸及停车要求和特点由设计人员选用"
+      }
+    },
+    {
+      "object": "坡道上通车道",
+      "attribute": "最小净宽",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 3.6,
+        "strictness": "不应",
+        "unit": "m",
+        "condition": "单车道"
+      }
+    },
+    {
+      "object": "坡道上通车道",
+      "attribute": "最小净宽",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 6.7,
+        "strictness": "不应",
+        "unit": "m",
+        "condition": "双车道"
+      }
+    },
+    {
+      "object": "坡道上通车道",
+      "attribute": "最小净宽",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 3.82,
+        "strictness": "不应",
+        "unit": "m",
+        "condition": "环形坡道单车道"
+      }
+    },
+    {
+      "object": "坡道上通车道",
+      "attribute": "最小净宽",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 7.86,
+        "strictness": "不应",
+        "unit": "m",
+        "condition": "环形坡道双车道（含0.6m中间道牙）"
+      }
+    },
+    {
+      "object": "机动车停车库坡道",
+      "attribute": "最大坡度",
+      "constraint": {
+        "operator": "不宜超过",
+        "value": 15,
+        "strictness": "不宜",
+        "unit": "%",
+        "condition": "一般情况"
+      }
+    },
+    {
+      "object": "机动车停车库坡道",
+      "attribute": "最大坡度",
+      "constraint": {
+        "operator": "应",
+        "value": 20,
+        "strictness": "应",
+        "unit": "%",
+        "condition": "由专职司机进出车辆且为轻型车、小型车"
+      }
+    },
+    {
+      "object": "坡道",
+      "attribute": "缓坡设置",
+      "constraint": {
+        "operator": "应",
+        "value": "设置缓坡",
+        "strictness": "应",
+        "condition": "当坡道坡度超过10%时"
+      }
+    },
+    {
+      "object": "坡道最小环形车道转弯内半径（r0）",
+      "attribute": "最小值",
+      "constraint": {
+        "operator": "应",
+        "value": "符合表4.2.10-3的要求",
+        "strictness": "应",
+        "condition": "根据车型确定"
+      }
+    },
+    {
+      "object": "坡道横向坡度",
+      "attribute": "超高计算",
+      "constraint": {
+        "operator": "应",
+        "value": "符合公式i_c = V²/(127R) - μ",
+        "strictness": "应",
+        "condition": "最急转弯处每米坡道宽度抬高40mm"
+      }
+    },
+    {
+      "object": "坡道横向坡度",
+      "attribute": "超高范围",
+      "constraint": {
+        "operator": "宜",
+        "value": [
+          2,
+          6
+        ],
+        "strictness": "宜",
+        "unit": "%"
+      }
+    }
+  ],
+  "4.3.4": [
+    {
+      "object": "通车道宽度",
+      "attribute": "最小宽度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 3.0,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "当计算值小于机动车宽度加两侧安全距离（500mm~1000mm）时"
+      }
+    },
+    {
+      "object": "停车倾角",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "60°~90°",
+        "strictness": "应",
+        "unit": "°"
+      }
+    },
+    {
+      "object": "停车倾角",
+      "attribute": "计算方法",
+      "constraint": {
+        "operator": "应",
+        "value": "45°及以下采用作图法",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "安全距离S",
+      "attribute": "取值要求",
+      "constraint": {
+        "operator": "应取",
+        "value": 300,
+        "strictness": "应",
+        "unit": "mm"
+      }
+    },
+    {
+      "object": "安全距离Z",
+      "attribute": "取值范围",
+      "constraint": {
+        "operator": "应取",
+        "value": [
+          500,
+          1000
+        ],
+        "strictness": "应",
+        "unit": "mm"
+      }
+    },
+    {
+      "object": "微型车",
+      "attribute": "最小每停车位面积",
+      "constraint": {
+        "operator": "应",
+        "value": 17.4,
+        "strictness": "应",
+        "unit": "m²/辆",
+        "condition": "平行式前进停车"
+      }
+    },
+    {
+      "object": "小型车",
+      "attribute": "最小每停车位面积",
+      "constraint": {
+        "operator": "应",
+        "value": 25.8,
+        "strictness": "应",
+        "unit": "m²/辆",
+        "condition": "平行式前进停车"
+      }
+    },
+    {
+      "object": "环形车道",
+      "attribute": "最小转弯内半径",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 3.0,
+        "strictness": "应",
+        "unit": "m"
+      }
+    }
+  ],
+  "5.2.1": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "机械式机动车库出入口特殊要求",
+        "strictness": "应",
+        "condition": "候车位、出入口宽度、高度及安全保护设施"
+      }
+    },
+    {
+      "object": "机械式机动车库出入口",
+      "attribute": "候车位设置",
+      "constraint": {
+        "operator": "应",
+        "value": "特殊要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "机械式机动车库出入口",
+      "attribute": "宽度",
+      "constraint": {
+        "operator": "应",
+        "value": "特殊要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "机械式机动车库出入口",
+      "attribute": "高度",
+      "constraint": {
+        "operator": "应",
+        "value": "特殊要求",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "机械式机动车库出入口",
+      "attribute": "安全保护设施",
+      "constraint": {
+        "operator": "应",
+        "value": "特殊要求",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.3.1": [],
+  "5.3.4": [
+    {
+      "object": "升降横移类车库组合单元",
+      "attribute": "横向最小尺寸",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 7400,
+        "strictness": "不应",
+        "unit": "mm",
+        "condition": "当平面停3辆车且单车位装置宽度为2400mm时"
+      }
+    }
+  ],
+  "5.3.5": [
+    {
+      "object": "本规范",
+      "attribute": "适用范围",
+      "constraint": {
+        "operator": "应",
+        "value": "复式机动车库停车设备组合单元车位数量的计算",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "升降横移类停车设备",
+      "attribute": "组合单元车位数量",
+      "constraint": {
+        "operator": "等于",
+        "value": "3×2 - (2 - 1)",
+        "strictness": "应",
+        "unit": "辆",
+        "condition": "平面停3辆车且设备停车层数为2层时"
+      }
+    },
+    {
+      "object": "升降横移类停车设备",
+      "attribute": "组合单元车位数量",
+      "constraint": {
+        "operator": "等于",
+        "value": "3×3 - (3 - 1)",
+        "strictness": "应",
+        "unit": "辆",
+        "condition": "平面停3辆车且设备停车层数为3层时"
+      }
+    },
+    {
+      "object": "升降横移类停车设备",
+      "attribute": "计算公式",
+      "constraint": {
+        "operator": "不应",
+        "value": "包含底坑式数量",
+        "strictness": "不应"
+      }
+    },
+    {
+      "object": "简易升降类停车设备",
+      "attribute": "组合单元车位数量",
+      "constraint": {
+        "operator": "等于",
+        "value": "1×2",
+        "strictness": "应",
+        "unit": "辆",
+        "condition": "平面停1辆车且设备停车层数为2层时"
+      }
+    }
+  ],
+  "5.3.6": [
+    {
+      "object": "机械式车库",
+      "attribute": "防火分区和设防的计算",
+      "constraint": {
+        "operator": "应",
+        "value": "按连通后的机动车容量计算",
+        "strictness": "应",
+        "condition": "当多套并联的机械式车库不设内隔墙且库容量加大时"
+      }
+    }
+  ],
+  "6.7.2": [
+    {
+      "object": "推车斜坡",
+      "attribute": "宽度",
+      "constraint": {
+        "operator": "不应小于",
+        "value": 0.35,
+        "strictness": "不应",
+        "unit": "m",
+        "condition": "双手推行自行车时，人的肩部稍偏向一侧"
+      }
+    },
+    {
+      "object": "斜坡净宽",
+      "attribute": "净宽",
+      "constraint": {
+        "operator": "应为",
+        "value": 1.8,
+        "strictness": "应",
+        "unit": "m",
+        "condition": "按每股人流0.55m与推车斜坡宽度0.35m叠加计算"
+      }
+    },
+    {
+      "object": "每股人流",
+      "attribute": "宽度",
+      "constraint": {
+        "operator": "应为",
+        "value": "0.55m + (0~0.15m)",
+        "strictness": "应",
+        "unit": "m"
+      }
+    }
+  ],
+  "7.3.9": [
+    {
+      "object": "车库的机械通风系统",
+      "attribute": "设置要求",
+      "constraint": {
+        "operator": "可",
+        "value": "消防排烟系统",
+        "strictness": "可",
+        "condition": "当车库需设置机械排烟系统时"
+      }
+    }
+  ]
+}

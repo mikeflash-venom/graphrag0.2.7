@@ -1,0 +1,2489 @@
+{
+  "5.2.4": [
+    {
+      "object": "柱顶面",
+      "attribute": "与柱顶标高的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "钢筋混凝土结构和普通钢结构厂房框架横梁的定位",
+      "attribute": "符合规定",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "梁的纵向中心线",
+      "attribute": "与横向定位轴线的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "梁的两端面",
+      "attribute": "与纵向定位轴线的距离",
+      "constraint": {
+        "operator": "=",
+        "value": 3,
+        "unit": "M或其整数倍数",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "梁的两端面",
+      "attribute": "与顶层柱中心线或下柱的侧面的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "梁的顶面或底面",
+      "attribute": "与相应的设计标高的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": "",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.8.9": [],
+  "4.4.4": [
+    {
+      "object": "起重机梁",
+      "attribute": "纵向中心线与纵向定位轴线间的距离",
+      "constraint": {
+        "operator": "=",
+        "value": 750,
+        "unit": "mm",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "起重机梁",
+      "attribute": "纵向中心线与纵向定位轴线间的距离",
+      "constraint": {
+        "operator": "=",
+        "value": 1000,
+        "unit": "mm",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "起重机梁",
+      "attribute": "纵向中心线与纵向定位轴线间的距离",
+      "constraint": {
+        "operator": "=",
+        "value": 500,
+        "unit": "mm",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "起重机梁",
+      "attribute": "两端面标志尺寸与横向定位轴线的重合",
+      "constraint": {
+        "operator": "=",
+        "value": true,
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "起重机梁",
+      "attribute": "两端底面与柱子牛腿面标高的重合",
+      "constraint": {
+        "operator": "=",
+        "value": true,
+        "unit": "",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.2.9": [
+    {
+      "object": "柱顶面",
+      "attribute": "与柱顶标高的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "柱的截面尺寸",
+      "attribute": "尺寸类型",
+      "constraint": {
+        "operator": "=",
+        "value": "技术尺寸",
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "柱的长度",
+      "attribute": "尺寸类型",
+      "constraint": {
+        "operator": "=",
+        "value": "模数化尺寸",
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "框架横梁的截面尺寸",
+      "attribute": "尺寸类型",
+      "constraint": {
+        "operator": "=",
+        "value": "技术尺寸",
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "框架横梁的长度",
+      "attribute": "尺寸",
+      "constraint": {
+        "operator": "=",
+        "value": 50,
+        "unit": "mm的整数倍数",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "框架边柱和中柱处的纵梁的截面尺寸",
+      "attribute": "尺寸类型",
+      "constraint": {
+        "operator": "=",
+        "value": "技术尺寸",
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "框架边柱和中柱处的纵梁的长度",
+      "attribute": "尺寸类型",
+      "constraint": {
+        "operator": "=",
+        "value": "模数化尺寸或50mm的整数倍数",
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "楼板和屋面板的高度",
+      "attribute": "尺寸类型",
+      "constraint": {
+        "operator": "=",
+        "value": "技术尺寸",
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "楼板和屋面板的宽度",
+      "attribute": "尺寸类型",
+      "constraint": {
+        "operator": "=",
+        "value": "模数化尺寸",
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "楼板和屋面板的长度",
+      "attribute": "尺寸类型",
+      "constraint": {
+        "operator": "=",
+        "value": "模数化尺寸或50mm的整数倍数",
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "外墙墙板的厚度",
+      "attribute": "尺寸类型",
+      "constraint": {
+        "operator": "=",
+        "value": "技术尺寸",
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "外墙墙板的宽度和长度",
+      "attribute": "尺寸类型",
+      "constraint": {
+        "operator": "=",
+        "value": "模数化尺寸",
+        "unit": null,
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.3.1": [
+    {
+      "object": "柱顶面",
+      "attribute": "与柱顶标高的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "轻型钢结构厂房的跨度、柱距",
+      "attribute": "符合标准",
+      "constraint": {
+        "operator": "=",
+        "value": "第4.6.1和4.6.2条的规定",
+        "unit": null,
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "走廊跨度",
+      "attribute": "取值",
+      "constraint": {
+        "operator": "in",
+        "value": [
+          2.4,
+          2.7,
+          3.0
+        ],
+        "unit": "m",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "走廊的纵向定位轴线",
+      "attribute": "取值",
+      "constraint": {
+        "operator": "=",
+        "value": "柱中心线或靠走廊一侧的边缘",
+        "unit": null,
+        "strictness": "宜"
+      }
+    }
+  ],
+  "5.2.2": [
+    {
+      "object": "边柱的外缘",
+      "attribute": "与纵向定位轴线的定位尺寸",
+      "constraint": {
+        "operator": "=",
+        "value": 0,
+        "unit": "mm",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "边柱的外缘",
+      "attribute": "与纵向定位轴线的定位尺寸",
+      "constraint": {
+        "operator": "%",
+        "value": 50,
+        "unit": "mm",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "顶层中柱的中心线",
+      "attribute": "与纵向定位轴线的重合",
+      "constraint": {
+        "operator": "=",
+        "value": 1,
+        "unit": "是",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.4.1": [
+    {
+      "object": "柱顶面",
+      "attribute": "与柱顶标高的对齐",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "厂房纵横跨处的连接",
+      "attribute": "构造方式",
+      "constraint": {
+        "operator": "=",
+        "value": "双柱并设置含有变形缝的插人距",
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "插人距",
+      "attribute": "组成部分",
+      "constraint": {
+        "operator": "=",
+        "value": "变形缝、山墙处柱宽之半、纵向边柱浮动幅度、墙体厚度以及施工所需的净空尺寸",
+        "unit": null,
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.4.6": [
+    {
+      "object": "普通钢结构厂房大型屋面板",
+      "attribute": "第一块屋面板的标志尺寸的纵向侧面",
+      "constraint": {
+        "operator": "=",
+        "value": "",
+        "unit": "",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "屋面板的两端面",
+      "attribute": "标志尺寸",
+      "constraint": {
+        "operator": "=",
+        "value": "",
+        "unit": "",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.1.1": [
+    {
+      "object": "钢筋混凝土结构和普通钢结构厂房",
+      "attribute": "跨度",
+      "constraint": {
+        "operator": "<=",
+        "value": 12,
+        "unit": "m",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "钢筋混凝土结构和普通钢结构厂房",
+      "attribute": "模数数列",
+      "constraint": {
+        "operator": "=",
+        "value": 15,
+        "unit": "M",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "钢筋混凝土结构和普通钢结构厂房",
+      "attribute": "跨度",
+      "constraint": {
+        "operator": ">",
+        "value": 12,
+        "unit": "m",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "钢筋混凝土结构和普通钢结构厂房",
+      "attribute": "模数数列",
+      "constraint": {
+        "operator": "=",
+        "value": 30,
+        "unit": "M",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "钢筋混凝土结构和普通钢结构厂房",
+      "attribute": "推荐跨度",
+      "constraint": {
+        "operator": "in",
+        "value": [
+          6.0,
+          7.5,
+          9.0,
+          10.5,
+          12.0,
+          15.0,
+          18.0
+        ],
+        "unit": "m",
+        "strictness": "宜"
+      }
+    }
+  ],
+  "4.4.5": [
+    {
+      "object": "屋架或屋面梁的纵向中心线",
+      "attribute": "与横向定位轴线的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "端部变形缝处的屋架或屋面梁的纵向中心线",
+      "attribute": "与柱中心线的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "屋架或屋面梁的两端面的标志尺寸",
+      "attribute": "与纵向定位轴线的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "屋架或屋面梁的两端底面或顶面",
+      "attribute": "与柱顶标高的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "宜"
+      }
+    }
+  ],
+  "4.4.7": [
+    {
+      "object": "普通钢结构厂房外墙墙板",
+      "attribute": "内缘与边柱或抗风柱外缘的对齐",
+      "constraint": {
+        "operator": "=",
+        "value": "",
+        "unit": "",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "普通钢结构厂房外墙墙板",
+      "attribute": "两端面与横向定位轴线或抗风柱中心线的对齐",
+      "constraint": {
+        "operator": "=",
+        "value": "",
+        "unit": "",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "普通钢结构厂房外墙墙板",
+      "attribute": "竖向定位及转角处的处理",
+      "constraint": {
+        "operator": "=",
+        "value": "",
+        "unit": "",
+        "strictness": "宜"
+      }
+    }
+  ],
+  "4.5.1": [
+    {
+      "object": "单层厂房的构配件",
+      "attribute": "尺寸",
+      "constraint": {
+        "operator": "=",
+        "value": "技术尺寸或模数化尺寸",
+        "unit": "",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.5.3": [
+    {
+      "object": "屋架各杆件和屋面梁的截面尺寸",
+      "attribute": "尺寸类型",
+      "constraint": {
+        "operator": "=",
+        "value": "技术尺寸",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "屋架和屋面梁的长度",
+      "attribute": "尺寸类型",
+      "constraint": {
+        "operator": "=",
+        "value": "模数化尺寸",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "支承外挑天沟或檐口的外挑部分的长度",
+      "attribute": "尺寸类型",
+      "constraint": {
+        "operator": "=",
+        "value": "技术尺寸",
+        "unit": "",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.4.3": [],
+  "2.1.1": [],
+  "1.0.4": [
+    {
+      "object": "柱顶面",
+      "attribute": "与柱顶标高的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "厂房体形",
+      "attribute": "规则、简单",
+      "constraint": {
+        "operator": "",
+        "value": null,
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "厂房体形",
+      "attribute": "轴线正交",
+      "constraint": {
+        "operator": "",
+        "value": null,
+        "unit": "",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.6.1": [
+    {
+      "object": "轻型钢结构单层厂房",
+      "attribute": "柱距",
+      "constraint": {
+        "operator": "=",
+        "value": 6,
+        "unit": "m",
+        "strictness": "常用"
+      }
+    },
+    {
+      "object": "轻型钢结构单层厂房",
+      "attribute": "柱距",
+      "constraint": {
+        "operator": "=",
+        "value": 7.5,
+        "unit": "m",
+        "strictness": "常用"
+      }
+    },
+    {
+      "object": "轻型钢结构单层厂房",
+      "attribute": "柱距",
+      "constraint": {
+        "operator": "=",
+        "value": 8,
+        "unit": "m",
+        "strictness": "常用"
+      }
+    }
+  ],
+  "1.0.3": [
+    {
+      "object": "柱顶面",
+      "attribute": "与柱顶标高的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "厂房内建筑方案的构配件类型",
+      "attribute": "统一性",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    }
+  ],
+  "1.0.6": [],
+  "4.6.2": [
+    {
+      "object": "轻型钢结构厂房的柱距",
+      "attribute": "扩大模数数列",
+      "constraint": {
+        "operator": "=",
+        "value": 15,
+        "unit": "M",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "轻型钢结构厂房的柱距",
+      "attribute": "推荐数值",
+      "constraint": {
+        "operator": "in",
+        "value": [
+          6.0,
+          7.5,
+          9.0,
+          12.0
+        ],
+        "unit": "m",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "无起重机的中柱柱距",
+      "attribute": "推荐数值",
+      "constraint": {
+        "operator": "in",
+        "value": [
+          12,
+          15,
+          18,
+          24
+        ],
+        "unit": "m",
+        "strictness": "宜"
+      }
+    }
+  ],
+  "4.6.3": [
+    {
+      "object": "轻型钢结构厂房",
+      "attribute": "同方向柱距（跨度）尺寸",
+      "constraint": {
+        "operator": "=",
+        "value": "一致",
+        "unit": "",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "轻型钢结构厂房",
+      "attribute": "纵横向柱距",
+      "constraint": {
+        "operator": "扩大模数",
+        "value": 5,
+        "unit": "M",
+        "strictness": "可"
+      }
+    },
+    {
+      "object": "轻型钢结构厂房",
+      "attribute": "纵横向柱距相差",
+      "constraint": {
+        "operator": "<=",
+        "value": 25,
+        "unit": "%",
+        "strictness": "宜"
+      }
+    }
+  ],
+  "4.6.4": [
+    {
+      "object": "轻型钢结构厂房",
+      "attribute": "自室内地面至柱顶或房屋檐口的高度",
+      "constraint": {
+        "operator": "采用",
+        "value": 3,
+        "unit": "M数列",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "有起重机的厂房",
+      "attribute": "自室内地面至起重机梁的牛腿面高度",
+      "constraint": {
+        "operator": "采用",
+        "value": 3,
+        "unit": "M数列",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.5.4": [
+    {
+      "object": "托架各杆件和托架梁",
+      "attribute": "截面尺寸",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "托架和托架梁",
+      "attribute": "长度",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "托架和托架梁的端头",
+      "attribute": "高度",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "屋面板",
+      "attribute": "高度",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "屋面板",
+      "attribute": "宽度和长度",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "外墙墙板",
+      "attribute": "厚度",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "外墙墙板",
+      "attribute": "宽度和长度",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    }
+  ],
+  "1.0.5": [
+    {
+      "object": "柱顶面",
+      "attribute": "与柱顶标高的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑构配件",
+      "attribute": "可换性",
+      "constraint": {
+        "operator": "有助于",
+        "value": null,
+        "unit": null,
+        "strictness": null
+      }
+    }
+  ],
+  "4.6.5": [
+    {
+      "object": "轻型钢结构厂房山墙处抗风柱",
+      "attribute": "柱距",
+      "constraint": {
+        "operator": "=",
+        "value": 5,
+        "unit": "M",
+        "strictness": "宜"
+      }
+    }
+  ],
+  "2.1.3": [],
+  "1.0.1": [
+    {
+      "object": "柱顶面",
+      "attribute": "与柱顶标高的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "厂房建筑组合件",
+      "attribute": "几何尺寸",
+      "constraint": {
+        "operator": "达到",
+        "value": "标准化、系列化",
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "厂房建筑",
+      "attribute": "符合建筑模数",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.1.2": [],
+  "1.0.2": [
+    {
+      "object": "柱顶面",
+      "attribute": "与柱顶标高的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "钢结构厂房",
+      "attribute": "增加率",
+      "constraint": {
+        "operator": ">",
+        "value": 20,
+        "unit": "%",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑设计",
+      "attribute": "尺寸协调",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "厂房建筑设计",
+      "attribute": "执行本标准的规定",
+      "constraint": {
+        "operator": "!=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "建筑构配件",
+      "attribute": "包含对象",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.8.1": [],
+  "4.7.1": [
+    {
+      "object": "柱的中心线",
+      "attribute": "与横向定位轴线的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "横向变形缝处的柱的中心线",
+      "attribute": "向两侧的移动距离",
+      "constraint": {
+        "operator": "=",
+        "value": 600,
+        "unit": "mm",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "横向变形缝的宽度",
+      "attribute": "尺寸",
+      "constraint": {
+        "operator": "=",
+        "value": 50,
+        "unit": "mm的整数倍数",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "端部承重柱子的中心线与横向定位轴线间的尺寸",
+      "attribute": "尺寸",
+      "constraint": {
+        "operator": "=",
+        "value": 50,
+        "unit": "mm的整数倍数",
+        "strictness": "应"
+      }
+    }
+  ],
+  "2.1.5": [],
+  "2.1.4": [
+    {
+      "object": "模数化尺寸",
+      "attribute": "符合",
+      "constraint": {
+        "operator": "=",
+        "value": "模数数列规定的尺寸",
+        "unit": "",
+        "strictness": ""
+      }
+    }
+  ],
+  "2.1.6": [],
+  "4.8.2": [
+    {
+      "object": "等高厂房",
+      "attribute": "变形缝类型",
+      "constraint": {
+        "operator": "=",
+        "value": "伸缩缝",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "伸缩缝侧的屋架或屋面梁",
+      "attribute": "支座类型",
+      "constraint": {
+        "operator": "=",
+        "value": "活动支座",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "等高厂房",
+      "attribute": "变形缝类型",
+      "constraint": {
+        "operator": "=",
+        "value": "抗震缝",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "抗震缝",
+      "attribute": "插入距离",
+      "constraint": {
+        "operator": "=",
+        "value": "变形缝宽度或变形缝宽度与联系尺寸之和",
+        "unit": "",
+        "strictness": "宜"
+      }
+    }
+  ],
+  "4.7.2": [
+    {
+      "object": "轻型钢结构厂房墙、柱与纵向定位轴线的定位",
+      "attribute": "厂房纵向定位轴线与柱列中心线的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "轻型钢结构厂房墙、柱与纵向定位轴线的定位",
+      "attribute": "厂房纵向定位轴线在边跨处与边柱外缘的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "轻型钢结构厂房墙、柱与纵向定位轴线的定位",
+      "attribute": "双柱变形缝处柱子中心线与纵向定位轴线的重合及间距",
+      "constraint": {
+        "operator": "=",
+        "value": 50,
+        "unit": "mm的整数倍数",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "轻型钢结构厂房墙、柱与纵向定位轴线的定位",
+      "attribute": "单柱变形缝处柱子中心线与纵向定位轴线的关系",
+      "constraint": {
+        "operator": "在…内",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.8.3": [
+    {
+      "object": "低跨屋架或屋面梁",
+      "attribute": "支座类型",
+      "constraint": {
+        "operator": "=",
+        "value": "活动支座",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "高低跨处",
+      "attribute": "纵向定位轴线数量",
+      "constraint": {
+        "operator": "=",
+        "value": 2,
+        "unit": "条",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "图(a)",
+      "attribute": "尺寸a1",
+      "constraint": {
+        "operator": "=",
+        "value": "be+δ",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "图(b)",
+      "attribute": "尺寸a1",
+      "constraint": {
+        "operator": "=",
+        "value": "be+δ+ac",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "图(c)",
+      "attribute": "尺寸a1",
+      "constraint": {
+        "operator": "=",
+        "value": "be",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "图(d)",
+      "attribute": "尺寸a1",
+      "constraint": {
+        "operator": "=",
+        "value": "be+ac",
+        "unit": "",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.0.1": [
+    {
+      "object": "厂房建筑",
+      "attribute": "平面和竖向协调模数的基数值",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "轻钢结构",
+      "attribute": "柱距",
+      "constraint": {
+        "operator": "=",
+        "value": 8000,
+        "unit": "mm",
+        "strictness": "可"
+      }
+    }
+  ],
+  "4.8.5": [
+    {
+      "object": "厂房纵横跨处的连接",
+      "attribute": "变形缝设置",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "山墙比侧墙低且长度不大于侧墙的变形缝",
+      "attribute": "插入距",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "外墙为砌体的变形缝",
+      "attribute": "插入距",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "外墙为墙板的变形缝",
+      "attribute": "插入距",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "山墙比侧墙短而高的变形缝",
+      "attribute": "插入距",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "宜"
+      }
+    }
+  ],
+  "4.8.4": [
+    {
+      "object": "不等高厂房的纵向变形缝",
+      "attribute": "位置",
+      "constraint": {
+        "operator": "=",
+        "value": "高低跨处",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "不等高厂房的纵向变形缝",
+      "attribute": "结构要求",
+      "constraint": {
+        "operator": "=",
+        "value": "双柱及两条纵向定位轴线",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "机械结构",
+      "attribute": "a1的计算公式",
+      "constraint": {
+        "operator": "=",
+        "value": "be+δ",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "机械结构",
+      "attribute": "a1的计算公式",
+      "constraint": {
+        "operator": "=",
+        "value": "be+δ+ac",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "机械结构",
+      "attribute": "a1的计算公式",
+      "constraint": {
+        "operator": "=",
+        "value": "be",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "机械结构",
+      "attribute": "a1的计算公式",
+      "constraint": {
+        "operator": "=",
+        "value": "be+ac",
+        "unit": "",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.0.2": [
+    {
+      "object": "厂房建筑构件截面尺寸",
+      "attribute": "进级",
+      "constraint": {
+        "operator": "<=",
+        "value": 400,
+        "unit": "mm",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "厂房建筑构件截面尺寸",
+      "attribute": "进级",
+      "constraint": {
+        "operator": ">",
+        "value": 400,
+        "unit": "mm",
+        "strictness": "宜"
+      }
+    }
+  ],
+  "4.8.6": [
+    {
+      "object": "多跨厂房",
+      "attribute": "高差",
+      "constraint": {
+        "operator": "<=",
+        "value": 1.5,
+        "unit": "m",
+        "strictness": "不宜"
+      }
+    },
+    {
+      "object": "多跨厂房",
+      "attribute": "高差",
+      "constraint": {
+        "operator": "<=",
+        "value": 1.8,
+        "unit": "m",
+        "strictness": "不宜"
+      }
+    },
+    {
+      "object": "多跨厂房",
+      "attribute": "牛腿面标高",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "起重机梁面",
+      "attribute": "标高",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "起重机梁的端头",
+      "attribute": "高度",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "屋架或屋面梁的端头",
+      "attribute": "高度",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "宜"
+      }
+    }
+  ],
+  "5.1.2": [
+    {
+      "object": "钢筋混凝土结构和普通钢结构厂房",
+      "attribute": "柱距",
+      "constraint": {
+        "operator": "in",
+        "value": [
+          6.0,
+          6.6,
+          7.2,
+          7.8,
+          8.4,
+          9.0
+        ],
+        "unit": "m",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "钢筋混凝土结构和普通钢结构内廊式厂房",
+      "attribute": "跨度",
+      "constraint": {
+        "operator": "in",
+        "value": [
+          6.0,
+          6.6,
+          7.2
+        ],
+        "unit": "m",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "走廊",
+      "attribute": "跨度",
+      "constraint": {
+        "operator": "in",
+        "value": [
+          2.4,
+          2.7,
+          3.0
+        ],
+        "unit": "m",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.0.4": [],
+  "5.1.4": [
+    {
+      "object": "钢筋混凝土结构和普通钢结构厂房各层楼、地面间",
+      "attribute": "层高",
+      "constraint": {
+        "operator": "=",
+        "value": 3,
+        "unit": "M数列",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "层高大于4.8m的结构",
+      "attribute": "层高",
+      "constraint": {
+        "operator": "in",
+        "value": [
+          5.4,
+          6.0,
+          6.6,
+          7.2
+        ],
+        "unit": "m",
+        "strictness": "宜"
+      }
+    }
+  ],
+  "3.0.3": [
+    {
+      "object": "厂房建筑构件",
+      "attribute": "定位方式",
+      "constraint": {
+        "operator": "=",
+        "value": "单轴线",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "厂房建筑构件",
+      "attribute": "定位方式",
+      "constraint": {
+        "operator": "=",
+        "value": "双轴线",
+        "unit": "",
+        "strictness": "宜"
+      }
+    }
+  ],
+  "5.2.1": [
+    {
+      "object": "钢筋混凝土结构和普通钢结构厂房墙、柱",
+      "attribute": "与横向定位轴线的定位",
+      "constraint": {
+        "operator": "=",
+        "value": "中心线与横向定位轴线重合",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "横向变形缝处的双柱",
+      "attribute": "与横向定位轴线的定位",
+      "constraint": {
+        "operator": "=",
+        "value": "中心线与横向定位轴线重合",
+        "unit": "",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.0.6": [
+    {
+      "object": "钢筋混凝土结构和普通钢结构的多层厂房",
+      "attribute": "梁与柱子的连接处",
+      "constraint": {
+        "operator": "为",
+        "value": "横向刚接和纵向铰接或刚接",
+        "unit": "",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "轻型钢结构的多层厂房",
+      "attribute": "梁与柱子的连接处",
+      "constraint": {
+        "operator": "为",
+        "value": "横向刚接或铰接和纵向铰接",
+        "unit": "",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.0.5": [
+    {
+      "object": "轻型钢结构",
+      "attribute": "构件材料",
+      "constraint": {
+        "operator": "包括",
+        "value": "轻型型钢、冷弯薄壁型钢、薄壁管件、薄钢板焊成的构件",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "轻型钢结构",
+      "attribute": "受力构件截面",
+      "constraint": {
+        "operator": "为",
+        "value": "薄壁构件",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "轻型钢结构",
+      "attribute": "结构耗材指标",
+      "constraint": {
+        "operator": "范围",
+        "value": "25%~50%",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "轻型钢结构",
+      "attribute": "屋面和墙体材料",
+      "constraint": {
+        "operator": "为",
+        "value": "轻质材料",
+        "unit": "",
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.2.3": [
+    {
+      "object": "钢筋混凝土结构厂房柱",
+      "attribute": "竖向定位",
+      "constraint": {
+        "operator": "=",
+        "value": "层高",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "普通钢结构厂房柱",
+      "attribute": "竖向定位",
+      "constraint": {
+        "operator": "=",
+        "value": "层高",
+        "unit": "",
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.0.7": [
+    {
+      "object": "钢筋混凝土结构和普通钢结构单层厂房的屋盖",
+      "attribute": "结构体系",
+      "constraint": {
+        "operator": "=",
+        "value": "以板材铺设的无標条",
+        "unit": "",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "轻型钢结构的单层厂房的屋盖",
+      "attribute": "结构体系",
+      "constraint": {
+        "operator": "=",
+        "value": "以金属板材铺设的有標条",
+        "unit": "",
+        "strictness": "宜"
+      }
+    }
+  ],
+  "3.0.9": [],
+  "5.2.6": [
+    {
+      "object": "柱顶面",
+      "attribute": "与柱顶标高的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "钢筋混凝土结构和普通钢结构厂房框架中柱处纵梁",
+      "attribute": "与纵向定位轴线的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "梁的两端面",
+      "attribute": "与横向定位轴线的距离",
+      "constraint": {
+        "operator": "=",
+        "value": 3,
+        "unit": "M或其整数倍数",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "梁的两端面",
+      "attribute": "与柱的侧面的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.0.8": [
+    {
+      "object": "钢筋混凝土结构多层厂房的屋盖和楼盖",
+      "attribute": "结构体系",
+      "constraint": {
+        "operator": "=",
+        "value": "以板材铺设的无次梁结构体系",
+        "unit": "",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "普通钢结构多层厂房的屋盖和楼盖",
+      "attribute": "结构体系",
+      "constraint": {
+        "operator": "=",
+        "value": "以板材铺设的无次梁结构体系",
+        "unit": "",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "轻型钢结构的多层厂房的楼盖",
+      "attribute": "结构体系",
+      "constraint": {
+        "operator": "=",
+        "value": "平田钢承楼垢层羊宣平田川今届析材铺设的右檀结均休系",
+        "unit": "",
+        "strictness": "宜"
+      }
+    }
+  ],
+  "3.0.11": [
+    {
+      "object": "屋面工程",
+      "attribute": "坡度",
+      "constraint": {
+        "operator": "新增",
+        "value": "1:15, 1:20, 1:30",
+        "unit": "",
+        "strictness": ""
+      }
+    },
+    {
+      "object": "屋面工程",
+      "attribute": "坡度",
+      "constraint": {
+        "operator": "取消",
+        "value": "1:50, 1:100",
+        "unit": "",
+        "strictness": ""
+      }
+    }
+  ],
+  "5.2.7": [
+    {
+      "object": "柱顶面",
+      "attribute": "与柱顶标高的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "楼板或屋面板的两端面",
+      "attribute": "与横向定位轴线的距离",
+      "constraint": {
+        "operator": "=",
+        "value": 1.5,
+        "unit": "M",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "楼板或屋面板的两端面",
+      "attribute": "与框架横梁侧面的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "楼板或屋面板的纵向一侧面",
+      "attribute": "与纵向定位轴线的距离",
+      "constraint": {
+        "operator": "=",
+        "value": 3,
+        "unit": "M",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "楼板或屋面板的檐口顶面",
+      "attribute": "与设计标高的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    }
+  ],
+  "3.0.10": [
+    {
+      "object": "屋面荷载设计值",
+      "attribute": "不包括内容",
+      "constraint": {
+        "operator": "不包括",
+        "value": "屋架或屋面梁的自重、支撑重量、天窗重量及悬挂起重机荷载",
+        "unit": "",
+        "strictness": ""
+      }
+    },
+    {
+      "object": "轻型钢结构厂房屋面",
+      "attribute": "荷载设计值考虑情况",
+      "constraint": {
+        "operator": "包括",
+        "value": "采用压型钢板或夹芯板的有標屋面及采用发泡水泥复合板的无標屋面",
+        "unit": "",
+        "strictness": ""
+      }
+    }
+  ],
+  "5.2.5": [
+    {
+      "object": "柱顶面",
+      "attribute": "与柱顶标高的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "纵梁的上翼缘外侧和墙内缘",
+      "attribute": "与纵向定位轴线的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "纵梁的上翼缘内侧",
+      "attribute": "距纵向定位轴线",
+      "constraint": {
+        "operator": "=",
+        "value": 3,
+        "unit": "M或其整数倍数",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "纵梁的上翼缘内侧",
+      "attribute": "与纵向定位轴线的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "纵梁的上翼缘外侧",
+      "attribute": "与墙的内缘及边柱外缘的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "梁的内侧面",
+      "attribute": "距纵向定位轴线内侧",
+      "constraint": {
+        "operator": "=",
+        "value": 3,
+        "unit": "M或其整数倍数",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "梁的外侧面",
+      "attribute": "与纵向定位轴线或边柱外缘的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "宜"
+      }
+    }
+  ],
+  "4.1.2": [],
+  "5.2.8": [
+    {
+      "object": "柱顶面",
+      "attribute": "与柱顶标高的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "钢筋混凝土结构和普通钢结构厂房外墙墙板",
+      "attribute": "定位",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "外墙墙板内缘",
+      "attribute": "与边柱外缘的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "外墙墙板的两端面",
+      "attribute": "与横向定位轴线的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "外墙墙板的竖向定位及转角处的墙板处理",
+      "attribute": "结合个体设计确定",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "宜"
+      }
+    }
+  ],
+  "4.1.1": [],
+  "4.1.4": [
+    {
+      "object": "钢筋混凝土结构厂房山墙处抗风柱的柱距",
+      "attribute": "采用扩大模数",
+      "constraint": {
+        "operator": "=",
+        "value": 15,
+        "unit": "M",
+        "strictness": "宜"
+      }
+    }
+  ],
+  "5.3.2": [
+    {
+      "object": "柱顶面",
+      "attribute": "与柱顶标高的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "轻型钢结构厂房各层楼面、地面上表面",
+      "attribute": "层高",
+      "constraint": {
+        "operator": "=",
+        "value": 3,
+        "unit": "M",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "轻型钢结构厂房各层楼面、地面上表面",
+      "attribute": "层高",
+      "constraint": {
+        "operator": ">",
+        "value": 4.8,
+        "unit": "m",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "轻型钢结构厂房各层楼面、地面上表面",
+      "attribute": "层高",
+      "constraint": {
+        "operator": "in",
+        "value": [
+          5.4,
+          6.0,
+          6.6,
+          7.2
+        ],
+        "unit": "m",
+        "strictness": "宜"
+      }
+    }
+  ],
+  "5.4.2": [
+    {
+      "object": "柱顶面",
+      "attribute": "与柱顶标高的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "单体厂房的层高",
+      "attribute": "超过的种数",
+      "constraint": {
+        "operator": "<=",
+        "value": 2,
+        "unit": "种",
+        "strictness": "宜"
+      }
+    }
+  ],
+  "4.1.3": [
+    {
+      "object": "牛腿面的设计高度",
+      "attribute": "高度",
+      "constraint": {
+        "operator": "=",
+        "value": 3,
+        "unit": "M",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "柱顶高度",
+      "attribute": "高度",
+      "constraint": {
+        "operator": "%",
+        "value": 300,
+        "unit": "mm",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "室内地面下柱底标高",
+      "attribute": "高度",
+      "constraint": {
+        "operator": "模数化尺寸",
+        "value": null,
+        "unit": null,
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "起重机限界",
+      "attribute": "轨上尺寸（H）",
+      "constraint": {
+        "operator": "满足",
+        "value": "安全尺寸",
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "起重机限界",
+      "attribute": "侧方尺寸（B）",
+      "constraint": {
+        "operator": "满足",
+        "value": "安全尺寸",
+        "unit": null,
+        "strictness": "应"
+      }
+    }
+  ],
+  "5.4.3": [
+    {
+      "object": "柱顶面",
+      "attribute": "与柱顶标高的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "四层及以下的厂房柱截面尺寸",
+      "attribute": "种类数量",
+      "constraint": {
+        "operator": "<=",
+        "value": 2,
+        "unit": "种",
+        "strictness": "不宜"
+      }
+    },
+    {
+      "object": "四层以上的厂房柱截面尺寸",
+      "attribute": "种类数量",
+      "constraint": {
+        "operator": "<=",
+        "value": 3,
+        "unit": "种",
+        "strictness": "不宜"
+      }
+    }
+  ],
+  "4.2.1": [
+    {
+      "object": "单层厂房",
+      "attribute": "变形缝处理方式",
+      "constraint": {
+        "operator": "=",
+        "value": "双柱双轴线",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "单层厂房",
+      "attribute": "端部柱中心线向内移动尺寸",
+      "constraint": {
+        "operator": "=",
+        "value": 600,
+        "unit": "mm",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "单层厂房",
+      "attribute": "横向变形缝处柱的中心线向两侧移动尺寸",
+      "constraint": {
+        "operator": "=",
+        "value": 600,
+        "unit": "mm",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.2.2": [
+    {
+      "object": "单层厂房",
+      "attribute": "围护结构为砌体时的联系尺寸",
+      "constraint": {
+        "operator": "=",
+        "value": "1/2\\mathsf{M}",
+        "unit": "",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.2.4": [
+    {
+      "object": "钢筋混凝土结构厂房柱",
+      "attribute": "竖向定位",
+      "constraint": {
+        "operator": "=",
+        "value": "柱顶面与柱顶标高重合",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "钢筋混凝土结构厂房柱",
+      "attribute": "竖向定位",
+      "constraint": {
+        "operator": "=",
+        "value": "柱底面与柱底标高重合",
+        "unit": "",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.2.3": [],
+  "4.2.5": [],
+  "4.2.8": [
+    {
+      "object": "钢筋混凝土结构厂房屋面板",
+      "attribute": "第一块屋面板的纵向侧面标志尺寸",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "钢筋混凝土结构厂房屋面板",
+      "attribute": "屋面板的两端面标志尺寸",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.2.6": [
+    {
+      "object": "钢筋混凝土结构厂房屋架或屋面梁",
+      "attribute": "纵向中心线与横向定位轴线的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "端部、变形缝处的屋架或屋面梁",
+      "attribute": "纵向中心线与柱中心线的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "屋架或屋面梁的两端面",
+      "attribute": "标志尺寸与纵向定位轴线的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "屋架或屋面梁的两端底面",
+      "attribute": "与柱顶标高的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "设有托架或托架梁时的屋架或屋面梁的两端底面",
+      "attribute": "与托架或托架梁的顶面标高的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "宜"
+      }
+    }
+  ],
+  "4.2.9": [
+    {
+      "object": "外墙墙板",
+      "attribute": "竖向定位",
+      "constraint": {
+        "operator": "",
+        "value": "",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "转角处的墙板",
+      "attribute": "处理",
+      "constraint": {
+        "operator": "",
+        "value": "",
+        "unit": "",
+        "strictness": "宜"
+      }
+    }
+  ],
+  "1.1.4": [],
+  "4.2.7": [
+    {
+      "object": "托架或托架梁的两端顶面",
+      "attribute": "与柱顶标高的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "托架或托架梁的两端底面",
+      "attribute": "距柱顶标高",
+      "constraint": {
+        "operator": "=",
+        "value": 3,
+        "unit": "M",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.3.4": [
+    {
+      "object": "普通钢结构厂房山墙处抗风柱柱距",
+      "attribute": "采用扩大模数",
+      "constraint": {
+        "operator": "=",
+        "value": 15,
+        "unit": "M数列",
+        "strictness": "宜"
+      }
+    }
+  ],
+  "4.4.2": [
+    {
+      "object": "边柱外缘和墙内缘",
+      "attribute": "与纵向定位轴线的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "边柱外缘和纵向定位轴线间的联系尺寸",
+      "attribute": "大小",
+      "constraint": {
+        "operator": "%",
+        "value": 50,
+        "unit": "mm",
+        "strictness": "宜"
+      }
+    }
+  ],
+  "4.3.3": [
+    {
+      "object": "普通钢结构厂房",
+      "attribute": "自室内地面至柱顶的高度",
+      "constraint": {
+        "operator": "采用",
+        "value": "扩大模数3M数列",
+        "unit": "",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "有起重机的厂房",
+      "attribute": "自室内地面至支承起重机梁的牛腿面的高度",
+      "constraint": {
+        "operator": "采用",
+        "value": "基本模数数列",
+        "unit": "",
+        "strictness": "宜"
+      }
+    }
+  ],
+  "4.4.1": [
+    {
+      "object": "柱的中心线",
+      "attribute": "与横向定位轴线的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "横向变形缝处柱",
+      "attribute": "采用双柱及两条横向定位轴线",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "轴线间缝的宽度",
+      "attribute": "符合现行国家标准",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "柱的中心线",
+      "attribute": "向两侧移动距离",
+      "constraint": {
+        "operator": "=",
+        "value": 600,
+        "unit": "mm",
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "山墙内缘",
+      "attribute": "与横向定位轴线的重合",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "端部柱的中心线",
+      "attribute": "向内移动距离",
+      "constraint": {
+        "operator": "=",
+        "value": 600,
+        "unit": "mm",
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.3.1": [
+    {
+      "object": "普通钢结构厂房",
+      "attribute": "跨度",
+      "constraint": {
+        "operator": "<",
+        "value": 30,
+        "unit": "m",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "普通钢结构厂房",
+      "attribute": "模数数列",
+      "constraint": {
+        "operator": "=",
+        "value": 30,
+        "unit": "M",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "普通钢结构厂房",
+      "attribute": "跨度",
+      "constraint": {
+        "operator": ">=",
+        "value": 30,
+        "unit": "m",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "普通钢结构厂房",
+      "attribute": "模数数列",
+      "constraint": {
+        "operator": "=",
+        "value": 60,
+        "unit": "M",
+        "strictness": "宜"
+      }
+    }
+  ],
+  "4.8.7": [
+    {
+      "object": "起重机梁面",
+      "attribute": "标高",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    },
+    {
+      "object": "牛腿面",
+      "attribute": "标高",
+      "constraint": {
+        "operator": "=",
+        "value": null,
+        "unit": null,
+        "strictness": "应"
+      }
+    }
+  ],
+  "4.3.2": [
+    {
+      "object": "单层厂房内边柱列的柱距",
+      "attribute": "起重机起重量",
+      "constraint": {
+        "operator": "<=",
+        "value": 100,
+        "unit": "t",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "单层厂房内边柱列的柱距",
+      "attribute": "轨顶标高",
+      "constraint": {
+        "operator": "<=",
+        "value": 14,
+        "unit": "m",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "单层厂房内中柱列的柱距",
+      "attribute": "起重机起重量",
+      "constraint": {
+        "operator": "<=",
+        "value": 100,
+        "unit": "t",
+        "strictness": "可"
+      }
+    },
+    {
+      "object": "单层厂房内中柱列的柱距",
+      "attribute": "轨顶标高",
+      "constraint": {
+        "operator": "<=",
+        "value": 14,
+        "unit": "m",
+        "strictness": "可"
+      }
+    },
+    {
+      "object": "单层厂房内边柱列或中柱列的柱距",
+      "attribute": "起重机起重量",
+      "constraint": {
+        "operator": "<=",
+        "value": 125,
+        "unit": "t",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "单层厂房内边柱列或中柱列的柱距",
+      "attribute": "轨顶标高",
+      "constraint": {
+        "operator": "<=",
+        "value": 16,
+        "unit": "m",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "单层厂房内边柱列或中柱列的柱距",
+      "attribute": "地基条件",
+      "constraint": {
+        "operator": "=",
+        "value": "较差",
+        "unit": "",
+        "strictness": "宜"
+      }
+    },
+    {
+      "object": "单层厂房内边柱列或中柱列的柱距",
+      "attribute": "生产工艺要求",
+      "constraint": {
+        "operator": "=",
+        "value": "特殊",
+        "unit": "",
+        "strictness": "可"
+      }
+    }
+  ]
+}
